@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2 — November 30, 2026
+
+Updated project attribution.
+
 ## 1.0.1 — November 16, 2026
 
 Patch release for automated publishing. Version-tag pushes now validate the tagged snapshot and metadata, build the dataset ZIP/checksums, and publish through a dependent GitHub Actions job. Required branch CI and release-gate tests protect the review and publication paths. Release documentation now follows protected-main pull requests.
