@@ -2,10 +2,12 @@ cff-version: 1.2.0
 message: "Please cite this database and retain the ODbL attribution notice."
 type: dataset
 title: "Medicaid50 Data"
-version: "1.0.1"
-date-released: "2026-11-16"
+version: "1.0.2"
+date-released: "2026-11-30"
 authors:
-  - name: "Possumworks"
+  - given-names: "Victor"
+    family-names: "Broccoli"
+    name-suffix: "Esq."
 license: ODbL-1.0
 repository-code: "https://github.com/vbvbvbvsb/Medicaid50-Data"
 url: "https://github.com/vbvbvbvsb/Medicaid50-Data"

@@ -2,7 +2,7 @@
 
 A sourced research database of Medicaid casualty and third-party liability (TPL) reporting routes for personal injury (PI) and workers’ compensation (WC), covering all 50 U.S. states and the District of Columbia.
 
-**Version 1.0.1 · Snapshot packaged November 16, 2026 · [ODbL 1.0](LICENSE)**
+**Version 1.0.2 · Released November 30, 2026 · [ODbL 1.0](LICENSE)**
 
 | Collection | Records |
 | --- | ---: |
@@ -33,7 +33,7 @@ Each fact carries a value, evidence status, source IDs, verification date and sc
 
 ## Currency and evidence
 
-November 16 is the snapshot packaging date, not a re-verification date. Use each fact’s `verified_on`, each source’s `reviewed_on`, and the stated document/service dates. Older `metadata.as_of`, edition strings, historical audit records and dated promotion summaries are retained for provenance; use `metadata.public_release` for release identity. External links were not all rechecked for this release.
+The underlying research snapshot was packaged November 16, 2026. The attribution update does not change the evidence dates. Use each fact’s `verified_on`, each source’s `reviewed_on`, and the stated document/service dates. Older `metadata.as_of`, edition strings, historical audit records and dated promotion summaries are retained for provenance; use `metadata.public_release` for release identity. External links were not all rechecked for this release.
 
 The snapshot contains canonical bundled research. It does not include the private application, hosted database edits, saved reviews, case files, correspondence attachments, research captures, credentials or the private repository’s history. Six practitioner-evidence source records point to [public provenance notes](docs/source-provenance.md), which distinguish reported practice from independently accessible evidence. These notes do not republish the underlying private materials.
 
@@ -45,7 +45,7 @@ The database is made available under the [Open Data Commons Open Database Licens
 
 Suggested attribution:
 
-> Contains information from [Medicaid50 Data](https://github.com/vbvbvbvsb/Medicaid50-Data), Possumworks, version 1.0.1 (November 16, 2026), made available under the [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/).
+> Contains information from [Medicaid50 Data](https://github.com/vbvbvbvsb/Medicaid50-Data), Victor Broccoli, Esq., version 1.0.2 (November 30, 2026), made available under the [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/).
 
 ODbL licenses the database rights held by the licensor. It does not grant rights in third-party websites, forms, documents, correspondence, trademarks or independently copyrighted contents. Links and references identify evidence; they are not claims that the linked material is ODbL licensed. The small validation/export utilities are separately [MIT licensed](LICENSE-CODE).
 
