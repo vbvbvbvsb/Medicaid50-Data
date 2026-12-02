@@ -1,120 +1,179 @@
-"""Generate exports, validate the database and build deterministic release assets.
-
-SPDX-License-Identifier: MIT
-"""
+"""Validate the public dataset and build deterministic release assets. MIT licensed."""
 import argparse
-import csv
+import gzip
 import hashlib
-import io
 import json
 import re
 import zipfile
 from pathlib import Path
+from urllib.parse import urlsplit
+
 from schema_check import validate_schema
 
 ROOT = Path(__file__).resolve().parents[1]
-SECTIONS = ['identification','administration','personal_injury','workers_compensation','workflow']
-SUPPORTED = {'VERIFIED — PRIMARY', 'VERIFIED — CONTRACTOR'}
-EXPECTED_CODES = set('AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY'.split())
+PAYLOAD = (
+    'CHANGELOG.md', 'CITATION.cff', 'CONTRIBUTING.md', 'LICENSE', 'LICENSE-CODE',
+    'NOTICE', 'README.md', 'RELEASE_NOTES.md', 'datapackage.json', 'provenance.json',
+    'validation.json', 'docs/data-dictionary.md', 'docs/methodology.md',
+    'docs/releasing.md', 'docs/source-provenance.md',
+    'data/csv-manifest.json', 'data/csv.zip', 'data/instruction-wording.json',
+    'data/normalized.json.gz', 'data/public.schema.json', 'data/tables.json',
+    'data/website-view.json',
+)
+PRIVATE = re.compile(rb'workspace-439221|/Users/|file://|localhost|127\.0\.0\.1|\.sites-runtime/|gh[opusr]_[A-Za-z0-9]{20,}|\b\d{3}-\d{2}-\d{4}\b', re.I)
+CODES = set('AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY'.split())
 
-def read(path): return json.loads((ROOT / path).read_text())
-def dump(value): return json.dumps(value,ensure_ascii=False,indent=2)+'\n'
-def facts(s):
-    for section in SECTIONS:
-        for key,value in s[section].items(): yield section+'.'+key,value
-    yield 'clarification_contact',s['clarification_contact']
 
-def csv_text(rows):
-    keys = list(dict.fromkeys(k for row in rows for k in row))
-    def cell(v):
-        if v is None: return ''
-        value = json.dumps(v,ensure_ascii=False,sort_keys=True) if isinstance(v,(list,dict)) else str(v)
-        # Excel-safe exports. The JSON preserves the original value exactly.
-        return "'"+value if re.match(r'^[\s]*[=+@-]',value) else value
-    out=io.StringIO(newline=''); writer=csv.writer(out,lineterminator='\r\n')
-    writer.writerow(keys)
-    writer.writerows([[cell(row.get(k)) for k in keys] for row in rows])
-    return out.getvalue()
+def sha(data):
+    return hashlib.sha256(data).hexdigest()
 
-def exports(d):
-    result = {}
-    for section in ['states','managed_care_routes','portal_directory','candidate_portals','verification_queue','sources','vendor_matrix']:
-        result['data/csv/'+section+'.csv'] = csv_text(d[section])
-    result['data/csv/field_level_evidence.csv'] = csv_text([
-      {'state':s['state_code'],'field':p,**f} for s in d['states'] for p,f in facts(s)])
-    workflows=d['practitioner_workflows']
-    result['data/csv/practitioner_questions.csv']=csv_text(workflows['questions'])
-    result['data/csv/practitioner_answers.csv']=csv_text([
-      {'state':code,**a} for code,state in workflows['states'].items() for a in state['answers']])
-    return result
 
-def walk(value,path='$'):
-    if isinstance(value,dict):
-        for k,v in value.items(): yield from walk(v,path+'.'+k)
-    elif isinstance(value,list):
-        for i,v in enumerate(value): yield from walk(v,f'{path}[{i}]')
-    else: yield path,value
+def read(path):
+    return json.loads((ROOT / path).read_bytes())
 
-def validate(d):
-    validate_schema(d,read('data/medicaid_directory.schema.json'))
-    codes=[s['state_code'] for s in d['states']]
-    assert len(codes)==51 and set(codes)==EXPECTED_CODES,'Jurisdiction coverage'
-    ids=[s['source_id'] for s in d['sources']]
-    assert len(ids)==len(set(ids)),'Duplicate source IDs'
-    ids=set(ids)
-    def refs(x,path='$'):
-        if isinstance(x,dict):
-            for k,v in x.items():
-                if k in {'source_ids','canonical_source_ids'}:
-                    assert isinstance(v,list) and set(v)<=ids,(path,k,'unknown source IDs',set(v)-ids)
-                elif k=='source_id': assert v in ids,(path,k,v)
-                refs(v,path+'.'+k)
-        elif isinstance(x,list):
-            for i,v in enumerate(x):refs(v,f'{path}[{i}]')
-    refs(d)
-    for s in d['sources']: assert re.match(r'^https?://',s['url']),(s['source_id'],'source URL')
-    for s in d['states']:
-        for path,f in facts(s):
-            if f['status'] in SUPPORTED: assert f['value'] and f['source_ids'] and f['verified_on'],(s['state_code'],path)
-        for prefix,section in [('pi','personal_injury'),('wc','workers_compensation')]:
-            assert s['verification'][prefix+'_initial_status']==s[section]['initial_reporting_method']['status']
-    assert len({(r['state'],r['plan']) for r in d['managed_care_routes']})==len(d['managed_care_routes'])
-    assert len({r['portal_id'] for r in d['portal_directory']})==len(d['portal_directory'])
-    for p,v in walk(d):
-        if isinstance(v,str):
-            assert not re.search(r'workspace-439221|/Users/|file://|localhost|127\.0\.0\.1|gh[opusr]_[A-Za-z0-9]{20,}|\b\d{3}-\d{2}-\d{4}\b',v),(p,'private reference or sensitive-value pattern')
-    c=d['metadata']['coverage']
-    for key,actual in [('states',len(codes)),('sources',len(ids)),('plan_routes',len(d['managed_care_routes'])),('portals',len(d['portal_directory']))]: assert c[key]==actual,(key,'stale count')
-    for prefix,sec in [('pi','personal_injury'),('wc','workers_compensation')]:
-        assert c[prefix+'_initial_verified']==sum(s[sec]['initial_reporting_method']['status'] in SUPPORTED for s in d['states'])
-    return {'jurisdictions':len(codes),'managed_care_routes':len(d['managed_care_routes']),'sources':len(ids),'portals':len(d['portal_directory']),'practitioner_questions':len(d['practitioner_workflows']['questions']),'practitioner_answers':sum(len(s['answers']) for s in d['practitioner_workflows']['states'].values()),'schema':'PASS','source_references':'PASS','sensitive_pattern_scan':'PASS','external_links_reverified':False}
 
-def payload_files():
-    return sorted(p for p in ROOT.rglob('*') if p.is_file() and not any(part in {'.git','dist','__pycache__'} for part in p.relative_to(ROOT).parts) and p.name != 'SHA256SUMS')
+def revision(record):
+    return record['id'], record['revision']
+
+
+def public_bytes(raw, name):
+    assert not PRIVATE.search(raw), (name, 'private reference or sensitive-value pattern')
+
+
+def validate():
+    raw = gzip.decompress((ROOT / 'data/normalized.json.gz').read_bytes())
+    public_bytes(raw, 'normalized JSON')
+    graph = json.loads(raw)
+    provenance = read('provenance.json')
+    version = provenance['release_version']
+    graph_sha = sha(raw)
+    assert graph['datasetVersion'] == version == read('datapackage.json')['version']
+    assert graph['snapshot']['id'] == f'medicaid50-public:{version}'
+    assert graph_sha == provenance['normalized_sha256']
+    tables = read('data/tables.json')
+    index = {name: {revision(record): record for record in graph[name]} for name in tables['rootTables']}
+    assert all(len(by_ref) == len(graph[name]) == len({record['id'] for record in graph[name]})
+               for name, by_ref in index.items())
+    selected = [(ref['collection'], *revision(ref)) for ref in graph['snapshot']['selectedRevisions']]
+    assert sorted(selected) == sorted((name, *key) for name, records in index.items() for key in records)
+    codes = {row['code'] for row in graph['jurisdictions']}
+    assert len(graph['jurisdictions']) == len(CODES) and codes == CODES
+
+    def references(value, schema, path):
+        if 'x-ref-collection' in schema:
+            assert revision(value) in index[schema['x-ref-collection']], (path, 'unresolved reference')
+        if schema.get('x-any-ref'):
+            assert revision(value) in index[value['collection']], (path, 'unresolved collection reference')
+        if schema.get('x-jurisdiction-code'):
+            assert value in codes, (path, 'unknown jurisdiction')
+
+    validate_schema(graph, read('data/public.schema.json'), check=references)
+    for row in graph['sourceObservations']:
+        if row['url'] is not None:
+            url = urlsplit(row['url'])
+            assert url.scheme in {'http', 'https'} and url.hostname and not url.username and not url.password
+
+    views = read('data/website-view.json')
+    assert views['normalizedSha256'] == graph_sha
+    assert views['metadata']['public_release']['version'] == version
+    wording = read('data/instruction-wording.json')
+    assert wording['normalizedSha256'] == graph_sha and wording['edition'] == provenance['wording_edition']
+    display = {}
+    seen_ids = set()
+    seen_blocks = set()
+    for passage in wording['passages']:
+        assert passage['id'] not in seen_ids and passage['jurisdiction'] in codes and passage['text']
+        seen_ids.add(passage['id'])
+        for binding in passage['bindings']:
+            key = revision(binding['instructionRef'])
+            position = binding['blockIndex']
+            assert type(position) is int and position >= 0 and (key, position) not in seen_blocks
+            seen_blocks.add((key, position))
+            item = index['instructions'][key]
+            block = item['blocks'][position]
+            ref = binding['assertionRef']
+            assert block['kind'] == 'paragraph' and block['assertionRefs'] == [ref]
+            fact = index['assertions'][revision(ref)]
+            assert passage['jurisdiction'] in fact['scope']['jurisdictionCodes']
+            pointer = fact['fieldKey']
+            assert pointer not in display
+            display[pointer] = passage['text']
+            field = views
+            for token in pointer.split('/')[1:]:
+                field = field[int(token)] if isinstance(field, list) else field[token]
+            assert field.get('value', field.get('text')) == block['text']
+            assert field['displayText'] == passage['text']
+
+    def display_fields(value, path=''):
+        if isinstance(value, dict):
+            for key, item in value.items():
+                if key == 'displayText':
+                    yield path, item
+                else:
+                    yield from display_fields(item, f'{path}/{key}')
+        elif isinstance(value, list):
+            for position, item in enumerate(value):
+                yield from display_fields(item, f'{path}/{position}')
+
+    assert dict(display_fields(views)) == display
+    validation = read('validation.json')
+    assert validation['release_version'] == version
+    assert validation['instruction_wording'] == {'passages': len(seen_ids), 'bindings': len(display)}
+    assert validation['collections'] == {key: len(records) for key, records in index.items()}
+    manifest = read('data/csv-manifest.json')
+    assert (manifest['datasetVersion'], manifest['schemaVersion'], manifest['snapshotId'], manifest['audience']) == (
+        version, graph['schemaVersion'], graph['snapshot']['id'], 'public'
+    )
+    assert {entry['path'] for entry in manifest['files']} == {table['name']+'.csv' for table in tables['tables']}
+    with zipfile.ZipFile(ROOT / 'data/csv.zip') as archive:
+        assert sorted(archive.namelist()) == sorted(['manifest.json', *(entry['path'] for entry in manifest['files'])])
+        assert archive.read('manifest.json') == (ROOT / 'data/csv-manifest.json').read_bytes()
+        for entry in manifest['files']:
+            contents = archive.read(entry['path'])
+            assert len(contents) == entry['bytes'] and sha(contents) == entry['sha256'], entry['path']
+            public_bytes(contents, entry['path'])
+    for name in ('data/website-view.json', 'data/instruction-wording.json', 'provenance.json'):
+        public_bytes((ROOT / name).read_bytes(), name)
+    print(f'PASS: {version}, {len(codes)} jurisdictions, {len(seen_ids)} wording revisions, {len(display)} bindings, {len(manifest["files"])} CSV tables')
+    return version
+
 
 def checksums():
-    return ''.join(hashlib.sha256(p.read_bytes()).hexdigest()+'  '+p.relative_to(ROOT).as_posix()+'\n' for p in payload_files())
+    return ''.join(f'{sha((ROOT / name).read_bytes())}  {name}\n' for name in sorted(PAYLOAD))
+
+
+def build(version):
+    dist = ROOT / 'dist'
+    dist.mkdir(exist_ok=True)
+    asset = dist / f'Medicaid50-Data-v{version}.zip'
+    with zipfile.ZipFile(asset, 'w') as archive:
+        for name in sorted((*PAYLOAD, 'SHA256SUMS')):
+            entry = zipfile.ZipInfo(f'Medicaid50-Data-v{version}/{name}')
+            entry.compress_type = zipfile.ZIP_DEFLATED
+            entry.external_attr = 0o100644 << 16
+            archive.writestr(entry, (ROOT / name).read_bytes())
+    (dist / 'SHA256SUMS').write_text(f'{sha(asset.read_bytes())}  {asset.name}\n')
+    print(f'Built {asset.name}')
+
 
 def main():
-    parser=argparse.ArgumentParser();parser.add_argument('--check',action='store_true');parser.add_argument('--build',action='store_true');args=parser.parse_args()
-    assert not (args.check and args.build)
-    d=read('data/medicaid_reporting_directory.json'); report=validate(d)
-    for name,text in {**exports(d),'validation.json':dump(report)}.items():
-        p=ROOT/name
-        if args.check: assert p.read_bytes()==text.encode(),('Stale generated file',name)
-        else: p.parent.mkdir(parents=True,exist_ok=True);p.write_bytes(text.encode())
-    sums=checksums()
-    if args.check: assert (ROOT/'SHA256SUMS').read_text()==sums,'Checksum mismatch'
-    else: (ROOT/'SHA256SUMS').write_text(sums)
-    if args.build:
-        version=d['metadata']['public_release']['version']; dist=ROOT/'dist';dist.mkdir(exist_ok=True)
-        asset=dist/f'Medicaid50-Data-v{version}.zip'
-        with zipfile.ZipFile(asset,'w',compression=zipfile.ZIP_DEFLATED,compresslevel=9) as z:
-            for p in sorted(payload_files()+[ROOT/'SHA256SUMS']):
-                info=zipfile.ZipInfo(f'Medicaid50-Data-v{version}/'+p.relative_to(ROOT).as_posix(),date_time=(2026,11,16,0,0,0));info.compress_type=zipfile.ZIP_DEFLATED;info.external_attr=0o100644<<16
-                z.writestr(info,p.read_bytes())
-        (dist/'SHA256SUMS').write_text(hashlib.sha256(asset.read_bytes()).hexdigest()+'  '+asset.name+'\n')
-        print('Built',asset.name)
-    print(dump(report))
+    if not __debug__:
+        raise RuntimeError('Run without Python optimization')
+    parser = argparse.ArgumentParser(description=__doc__)
+    action = parser.add_mutually_exclusive_group(required=True)
+    action.add_argument('--check', action='store_true')
+    action.add_argument('--build', action='store_true')
+    action.add_argument('--refresh-checksums', action='store_true')
+    options = parser.parse_args()
+    version = validate()
+    sums = checksums()
+    if options.refresh_checksums:
+        (ROOT / 'SHA256SUMS').write_text(sums)
+    else:
+        assert (ROOT / 'SHA256SUMS').read_text() == sums, 'Checksum mismatch'
+    if options.build:
+        build(version)
 
-if __name__=='__main__':main()
+
+if __name__ == '__main__':
+    main()

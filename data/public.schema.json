@@ -1,0 +1,3431 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:medicaid50:public-normalized:0.2.0-draft",
+  "title": "Normalized Medicaid record and projection contracts — 0.2.0 draft",
+  "$ref": "#/$defs/dataset",
+  "$defs": {
+    "scope": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "jurisdictionState",
+        "jurisdictionCodes",
+        "claimState",
+        "claimTypes",
+        "programState",
+        "programRefs",
+        "purpose",
+        "caseStage",
+        "conditionState",
+        "conditionRefs",
+        "effectiveFrom",
+        "effectiveThrough",
+        "serviceFrom",
+        "serviceThrough",
+        "originalQualification"
+      ],
+      "properties": {
+        "jurisdictionState": {
+          "enum": [
+            "explicit",
+            "unknown",
+            "not_applicable"
+          ]
+        },
+        "jurisdictionCodes": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "AL",
+              "AK",
+              "AZ",
+              "AR",
+              "CA",
+              "CO",
+              "CT",
+              "DE",
+              "DC",
+              "FL",
+              "GA",
+              "HI",
+              "ID",
+              "IL",
+              "IN",
+              "IA",
+              "KS",
+              "KY",
+              "LA",
+              "ME",
+              "MD",
+              "MA",
+              "MI",
+              "MN",
+              "MS",
+              "MO",
+              "MT",
+              "NE",
+              "NV",
+              "NH",
+              "NJ",
+              "NM",
+              "NY",
+              "NC",
+              "ND",
+              "OH",
+              "OK",
+              "OR",
+              "PA",
+              "RI",
+              "SC",
+              "SD",
+              "TN",
+              "TX",
+              "UT",
+              "VT",
+              "VA",
+              "WA",
+              "WV",
+              "WI",
+              "WY"
+            ],
+            "x-jurisdiction-code": true
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "claimState": {
+          "enum": [
+            "explicit",
+            "unknown",
+            "not_applicable"
+          ]
+        },
+        "claimTypes": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "PI",
+              "WC"
+            ]
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "programState": {
+          "enum": [
+            "explicit",
+            "unknown",
+            "not_applicable"
+          ]
+        },
+        "programRefs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "revision"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1
+              }
+            },
+            "x-ref-collection": "programs"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "purpose": {
+          "enum": [
+            "reporting",
+            "documents",
+            "case_id",
+            "lien_figures",
+            "settlement",
+            "payment",
+            "recovery",
+            "notice_timing",
+            "unknown",
+            "not_applicable"
+          ]
+        },
+        "caseStage": {
+          "enum": [
+            "initial",
+            "existing",
+            "both_explicit",
+            "unknown",
+            "not_applicable"
+          ]
+        },
+        "conditionState": {
+          "enum": [
+            "explicit",
+            "unknown",
+            "explicitly_absent",
+            "not_applicable"
+          ]
+        },
+        "conditionRefs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "revision"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1
+              }
+            },
+            "x-ref-collection": "assertions"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "effectiveFrom": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "effectiveThrough": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "serviceFrom": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "serviceThrough": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "originalQualification": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "jurisdictionState": {
+                "const": "explicit"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "jurisdictionCodes": {
+                "type": "array",
+                "minItems": 1
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "jurisdictionCodes": {
+                "type": "array",
+                "maxItems": 0
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "claimState": {
+                "const": "explicit"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "claimTypes": {
+                "type": "array",
+                "minItems": 1
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "claimTypes": {
+                "type": "array",
+                "maxItems": 0
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "programState": {
+                "const": "explicit"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "programRefs": {
+                "type": "array",
+                "minItems": 1
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "programRefs": {
+                "type": "array",
+                "maxItems": 0
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "conditionState": {
+                "const": "explicit"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "conditionRefs": {
+                "type": "array",
+                "minItems": 1
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "conditionRefs": {
+                "type": "array",
+                "maxItems": 0
+              }
+            }
+          }
+        }
+      ]
+    },
+    "jurisdictions": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "revision",
+        "visibility",
+        "code",
+        "name"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "visibility": {
+          "const": "public"
+        },
+        "code": {
+          "enum": [
+            "AL",
+            "AK",
+            "AZ",
+            "AR",
+            "CA",
+            "CO",
+            "CT",
+            "DE",
+            "DC",
+            "FL",
+            "GA",
+            "HI",
+            "ID",
+            "IL",
+            "IN",
+            "IA",
+            "KS",
+            "KY",
+            "LA",
+            "ME",
+            "MD",
+            "MA",
+            "MI",
+            "MN",
+            "MS",
+            "MO",
+            "MT",
+            "NE",
+            "NV",
+            "NH",
+            "NJ",
+            "NM",
+            "NY",
+            "NC",
+            "ND",
+            "OH",
+            "OK",
+            "OR",
+            "PA",
+            "RI",
+            "SC",
+            "SD",
+            "TN",
+            "TX",
+            "UT",
+            "VT",
+            "VA",
+            "WA",
+            "WV",
+            "WI",
+            "WY"
+          ]
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "programs": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "revision",
+        "visibility",
+        "name",
+        "kind",
+        "jurisdictionCodes",
+        "operatorLabel",
+        "aliases",
+        "limitationRefs"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "visibility": {
+          "const": "public"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "kind": {
+          "enum": [
+            "state_medicaid",
+            "managed_care",
+            "local_program",
+            "unknown"
+          ]
+        },
+        "jurisdictionCodes": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "AL",
+              "AK",
+              "AZ",
+              "AR",
+              "CA",
+              "CO",
+              "CT",
+              "DE",
+              "DC",
+              "FL",
+              "GA",
+              "HI",
+              "ID",
+              "IL",
+              "IN",
+              "IA",
+              "KS",
+              "KY",
+              "LA",
+              "ME",
+              "MD",
+              "MA",
+              "MI",
+              "MN",
+              "MS",
+              "MO",
+              "MT",
+              "NE",
+              "NV",
+              "NH",
+              "NJ",
+              "NM",
+              "NY",
+              "NC",
+              "ND",
+              "OH",
+              "OK",
+              "OR",
+              "PA",
+              "RI",
+              "SC",
+              "SD",
+              "TN",
+              "TX",
+              "UT",
+              "VT",
+              "VA",
+              "WA",
+              "WV",
+              "WI",
+              "WY"
+            ],
+            "x-jurisdiction-code": true
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "operatorLabel": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "aliases": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "limitationRefs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "revision"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1
+              }
+            },
+            "x-ref-collection": "assertions"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        }
+      }
+    },
+    "assertions": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "revision",
+        "visibility",
+        "fieldKey",
+        "kind",
+        "valueState",
+        "value",
+        "scope",
+        "reviewDisposition",
+        "operationalTesting",
+        "operationalTestLimitation",
+        "reviewedOn"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "visibility": {
+          "const": "public"
+        },
+        "fieldKey": {
+          "type": "string",
+          "minLength": 1
+        },
+        "kind": {
+          "enum": [
+            "legacy_scoped_statement",
+            "atomic_statement"
+          ]
+        },
+        "valueState": {
+          "enum": [
+            "known",
+            "unknown",
+            "not_applicable",
+            "explicitly_absent"
+          ]
+        },
+        "value": {
+          "type": [
+            "string",
+            "number",
+            "boolean",
+            "null"
+          ]
+        },
+        "scope": {
+          "$ref": "#/$defs/scope"
+        },
+        "reviewDisposition": {
+          "enum": [
+            "unmapped_legacy",
+            "pending",
+            "accepted",
+            "rejected",
+            "superseded"
+          ]
+        },
+        "operationalTesting": {
+          "enum": [
+            "unknown",
+            "not_tested",
+            "tested_with_recorded_limits"
+          ]
+        },
+        "operationalTestLimitation": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "reviewedOn": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "valueState": {
+                "const": "known"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "value": {
+                "type": [
+                  "string",
+                  "number",
+                  "boolean"
+                ]
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "value": {
+                "type": "null"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "block": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "heading",
+        "text",
+        "assertionRefs",
+        "steps",
+        "contactRef",
+        "channelRef"
+      ],
+      "properties": {
+        "kind": {
+          "enum": [
+            "paragraph",
+            "steps",
+            "contact",
+            "address",
+            "prerequisite",
+            "limitation"
+          ]
+        },
+        "heading": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "text": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "assertionRefs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "revision"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1
+              }
+            },
+            "x-ref-collection": "assertions"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "steps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "text",
+              "assertionRefs"
+            ],
+            "properties": {
+              "text": {
+                "type": "string",
+                "minLength": 1
+              },
+              "assertionRefs": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "id",
+                    "revision"
+                  ],
+                  "properties": {
+                    "id": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "revision": {
+                      "type": "integer",
+                      "minimum": 1
+                    }
+                  },
+                  "x-ref-collection": "assertions"
+                },
+                "minItems": 1,
+                "uniqueItems": true
+              }
+            }
+          },
+          "minItems": 0
+        },
+        "contactRef": {
+          "anyOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "revision"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "revision": {
+                  "type": "integer",
+                  "minimum": 1
+                }
+              },
+              "x-ref-collection": "contacts"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "channelRef": {
+          "anyOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "revision"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "revision": {
+                  "type": "integer",
+                  "minimum": 1
+                }
+              },
+              "x-ref-collection": "channels"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "steps"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "steps": {
+                "type": "array",
+                "minItems": 1
+              },
+              "text": {
+                "type": "null"
+              },
+              "contactRef": {
+                "type": "null"
+              },
+              "channelRef": {
+                "type": "null"
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "steps": {
+                "type": "array",
+                "maxItems": 0
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "contact"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "contactRef": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "id",
+                  "revision"
+                ],
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "revision": {
+                    "type": "integer",
+                    "minimum": 1
+                  }
+                },
+                "x-ref-collection": "contacts"
+              },
+              "channelRef": {
+                "type": "null"
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "contactRef": {
+                "type": "null"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "address"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "channelRef": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "id",
+                  "revision"
+                ],
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "revision": {
+                    "type": "integer",
+                    "minimum": 1
+                  }
+                },
+                "x-ref-collection": "channels"
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "channelRef": {
+                "type": "null"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "enum": [
+                  "paragraph",
+                  "prerequisite",
+                  "limitation"
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "text": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        }
+      ]
+    },
+    "instructions": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "revision",
+        "visibility",
+        "heading",
+        "summary",
+        "summaryAssertionRefs",
+        "scope",
+        "prerequisiteState",
+        "prerequisiteRefs",
+        "limitationRefs",
+        "blocks"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "visibility": {
+          "const": "public"
+        },
+        "heading": {
+          "type": "string",
+          "minLength": 1
+        },
+        "summary": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "summaryAssertionRefs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "revision"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1
+              }
+            },
+            "x-ref-collection": "assertions"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "scope": {
+          "$ref": "#/$defs/scope"
+        },
+        "prerequisiteState": {
+          "enum": [
+            "explicit",
+            "unknown",
+            "explicitly_absent",
+            "not_applicable"
+          ]
+        },
+        "prerequisiteRefs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "revision"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1
+              }
+            },
+            "x-ref-collection": "assertions"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "limitationRefs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "revision"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1
+              }
+            },
+            "x-ref-collection": "assertions"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "blocks": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/block"
+          },
+          "minItems": 1
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "prerequisiteState": {
+                "const": "explicit"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "prerequisiteRefs": {
+                "type": "array",
+                "minItems": 1
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "prerequisiteRefs": {
+                "type": "array",
+                "maxItems": 0
+              }
+            }
+          }
+        }
+      ]
+    },
+    "channels": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "revision",
+        "visibility",
+        "kind",
+        "valueState",
+        "value",
+        "addressLines",
+        "scope",
+        "assertionRefs"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "visibility": {
+          "const": "public"
+        },
+        "kind": {
+          "enum": [
+            "phone",
+            "fax",
+            "email",
+            "url",
+            "postal_address"
+          ]
+        },
+        "valueState": {
+          "enum": [
+            "known",
+            "unknown",
+            "not_applicable",
+            "explicitly_absent"
+          ]
+        },
+        "value": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "addressLines": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 0
+        },
+        "scope": {
+          "$ref": "#/$defs/scope"
+        },
+        "assertionRefs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "revision"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1
+              }
+            },
+            "x-ref-collection": "assertions"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "postal_address"
+              },
+              "valueState": {
+                "const": "known"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "addressLines": {
+                "type": "array",
+                "minItems": 1
+              },
+              "value": {
+                "type": "null"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "enum": [
+                  "phone",
+                  "fax",
+                  "email",
+                  "url"
+                ]
+              },
+              "valueState": {
+                "const": "known"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "addressLines": {
+                "type": "array",
+                "maxItems": 0
+              },
+              "value": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "valueState": {
+                "enum": [
+                  "unknown",
+                  "not_applicable",
+                  "explicitly_absent"
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "addressLines": {
+                "type": "array",
+                "maxItems": 0
+              },
+              "value": {
+                "type": "null"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "contacts": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "revision",
+        "visibility",
+        "recipientLabel",
+        "recipientState",
+        "role",
+        "scope",
+        "assertionRefs",
+        "channels",
+        "limitationRefs"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "visibility": {
+          "const": "public"
+        },
+        "recipientLabel": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "recipientState": {
+          "enum": [
+            "known",
+            "unknown",
+            "not_applicable"
+          ]
+        },
+        "role": {
+          "enum": [
+            "reporting",
+            "existing_case",
+            "payment",
+            "general_contact",
+            "unknown"
+          ]
+        },
+        "scope": {
+          "$ref": "#/$defs/scope"
+        },
+        "assertionRefs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "revision"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1
+              }
+            },
+            "x-ref-collection": "assertions"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "channels": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "channelRef",
+              "assertionRefs"
+            ],
+            "properties": {
+              "channelRef": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "id",
+                  "revision"
+                ],
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "revision": {
+                    "type": "integer",
+                    "minimum": 1
+                  }
+                },
+                "x-ref-collection": "channels"
+              },
+              "assertionRefs": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "id",
+                    "revision"
+                  ],
+                  "properties": {
+                    "id": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "revision": {
+                      "type": "integer",
+                      "minimum": 1
+                    }
+                  },
+                  "x-ref-collection": "assertions"
+                },
+                "minItems": 1,
+                "uniqueItems": true
+              }
+            }
+          },
+          "minItems": 0
+        },
+        "limitationRefs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "revision"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1
+              }
+            },
+            "x-ref-collection": "assertions"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        }
+      }
+    },
+    "routes": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "revision",
+        "visibility",
+        "label",
+        "scope",
+        "disposition",
+        "heldReason",
+        "instructionRefs",
+        "contactRefs",
+        "assertionRefs",
+        "limitationRefs"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "visibility": {
+          "const": "public"
+        },
+        "label": {
+          "type": "string",
+          "minLength": 1
+        },
+        "scope": {
+          "$ref": "#/$defs/scope"
+        },
+        "disposition": {
+          "enum": [
+            "qualified",
+            "held",
+            "unknown",
+            "superseded"
+          ]
+        },
+        "heldReason": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "instructionRefs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "revision"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1
+              }
+            },
+            "x-ref-collection": "instructions"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "contactRefs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "revision"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1
+              }
+            },
+            "x-ref-collection": "contacts"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "assertionRefs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "revision"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1
+              }
+            },
+            "x-ref-collection": "assertions"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "limitationRefs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "revision"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1
+              }
+            },
+            "x-ref-collection": "assertions"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        }
+      }
+    },
+    "sources": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "revision",
+        "visibility",
+        "nativeSourceId",
+        "identityLabel",
+        "disposition"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "visibility": {
+          "const": "public"
+        },
+        "nativeSourceId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "identityLabel": {
+          "type": "string",
+          "minLength": 1
+        },
+        "disposition": {
+          "enum": [
+            "retained",
+            "superseded",
+            "unknown"
+          ]
+        }
+      }
+    },
+    "sourceObservations": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "revision",
+        "visibility",
+        "sourceRef",
+        "title",
+        "url",
+        "urlRole",
+        "sourceTypeOriginal",
+        "evidenceOrigin",
+        "publishedOn",
+        "reviewedOn",
+        "observedOn",
+        "accessObservation",
+        "captureSha256",
+        "reconciliation"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "visibility": {
+          "const": "public"
+        },
+        "sourceRef": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "revision"
+          ],
+          "properties": {
+            "id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 1
+            }
+          },
+          "x-ref-collection": "sources"
+        },
+        "title": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "url": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "urlRole": {
+          "enum": [
+            "source_document",
+            "provenance_note",
+            "unknown"
+          ]
+        },
+        "sourceTypeOriginal": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "evidenceOrigin": {
+          "enum": [
+            "agency_publication",
+            "contractor_publication",
+            "practitioner_confirmation",
+            "authenticated_observation",
+            "unknown"
+          ]
+        },
+        "publishedOn": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "reviewedOn": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "observedOn": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "accessObservation": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "captureSha256": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "reconciliation": {
+          "enum": [
+            "exact",
+            "abbreviated_reference",
+            "distinct_snapshot_observation",
+            "conflict_retained"
+          ]
+        }
+      }
+    },
+    "evidenceLinks": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "revision",
+        "visibility",
+        "assertionRef",
+        "sourceObservationRef",
+        "role",
+        "origin",
+        "locator",
+        "passage",
+        "limitation"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "visibility": {
+          "const": "public"
+        },
+        "assertionRef": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "revision"
+          ],
+          "properties": {
+            "id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 1
+            }
+          },
+          "x-ref-collection": "assertions"
+        },
+        "sourceObservationRef": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "revision"
+          ],
+          "properties": {
+            "id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 1
+            }
+          },
+          "x-ref-collection": "sourceObservations"
+        },
+        "role": {
+          "enum": [
+            "supports",
+            "qualifies",
+            "contradicts",
+            "unmapped_legacy_reference"
+          ]
+        },
+        "origin": {
+          "enum": [
+            "agency_publication",
+            "contractor_publication",
+            "practitioner_confirmation",
+            "authenticated_observation",
+            "unknown"
+          ]
+        },
+        "locator": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "passage": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "limitation": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "questions": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "revision",
+        "visibility",
+        "nativeQuestionId",
+        "namespace",
+        "title",
+        "text",
+        "scope",
+        "status",
+        "answerRefs",
+        "routeRefs",
+        "reviewedOn"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "visibility": {
+          "const": "public"
+        },
+        "nativeQuestionId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "namespace": {
+          "enum": [
+            "research"
+          ]
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "scope": {
+          "$ref": "#/$defs/scope"
+        },
+        "status": {
+          "enum": [
+            "open",
+            "answered",
+            "retired",
+            "unknown"
+          ]
+        },
+        "answerRefs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "revision"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1
+              }
+            },
+            "x-ref-collection": "assertions"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "routeRefs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "revision"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1
+              }
+            },
+            "x-ref-collection": "routes"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "reviewedOn": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        }
+      }
+    },
+    "anyRef": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "collection",
+        "id",
+        "revision"
+      ],
+      "properties": {
+        "collection": {
+          "enum": [
+            "jurisdictions",
+            "programs",
+            "assertions",
+            "instructions",
+            "contacts",
+            "channels",
+            "routes",
+            "sources",
+            "sourceObservations",
+            "evidenceLinks",
+            "questions"
+          ]
+        },
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "x-any-ref": true
+    },
+    "legacyPayloads": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "revision",
+        "visibility",
+        "inputSnapshotId",
+        "jsonPointer",
+        "original",
+        "contentSha256"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "visibility": {
+          "enum": [
+            "private"
+          ]
+        },
+        "inputSnapshotId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "jsonPointer": {
+          "type": "string",
+          "pattern": "^(/|$)"
+        },
+        "original": {},
+        "contentSha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      }
+    },
+    "legacyMappings": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "revision",
+        "visibility",
+        "inputSnapshotId",
+        "jsonPointer",
+        "legacyRecordKey",
+        "expectedLegacyRevision",
+        "disposition",
+        "targetRefs",
+        "payloadRef",
+        "transformation",
+        "reason"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "visibility": {
+          "enum": [
+            "private"
+          ]
+        },
+        "inputSnapshotId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "jsonPointer": {
+          "type": "string"
+        },
+        "legacyRecordKey": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "expectedLegacyRevision": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "disposition": {
+          "enum": [
+            "exact",
+            "generated_view",
+            "retained_unresolved",
+            "reviewed_transformation"
+          ]
+        },
+        "targetRefs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/anyRef"
+          },
+          "minItems": 0
+        },
+        "payloadRef": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "revision"
+          ],
+          "properties": {
+            "id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 1
+            }
+          },
+          "x-ref-collection": "legacyPayloads"
+        },
+        "transformation": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "auditEvents": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "revision",
+        "visibility",
+        "kind",
+        "targetRef",
+        "occurredAt",
+        "actor",
+        "beforePayloadRef",
+        "afterPayloadRef",
+        "reason"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "visibility": {
+          "enum": [
+            "private"
+          ]
+        },
+        "kind": {
+          "enum": [
+            "promotion",
+            "supersession",
+            "migration",
+            "review",
+            "retained_legacy"
+          ]
+        },
+        "targetRef": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/anyRef"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "occurredAt": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "actor": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "beforePayloadRef": {
+          "anyOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "revision"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "revision": {
+                  "type": "integer",
+                  "minimum": 1
+                }
+              },
+              "x-ref-collection": "legacyPayloads"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "afterPayloadRef": {
+          "anyOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "revision"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "revision": {
+                  "type": "integer",
+                  "minimum": 1
+                }
+              },
+              "x-ref-collection": "legacyPayloads"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "workspaceRecords": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "revision",
+        "visibility",
+        "legacyRecordId",
+        "section",
+        "sectionKind",
+        "legacyRevision",
+        "mutation",
+        "updatedAtOriginal",
+        "updatedByOriginal",
+        "dataText",
+        "originalEnvelope",
+        "targetRefs"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "visibility": {
+          "enum": [
+            "private"
+          ]
+        },
+        "legacyRecordId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "section": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sectionKind": {
+          "enum": [
+            "known",
+            "unrecognized"
+          ]
+        },
+        "legacyRevision": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "mutation": {
+          "type": "string"
+        },
+        "updatedAtOriginal": {
+          "type": "string"
+        },
+        "updatedByOriginal": {
+          "type": "string"
+        },
+        "dataText": {
+          "type": "string"
+        },
+        "originalEnvelope": {
+          "type": "object"
+        },
+        "targetRefs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/anyRef"
+          },
+          "minItems": 0
+        }
+      }
+    },
+    "workspaceAudit": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "revision",
+        "visibility",
+        "legacyAuditId",
+        "legacyRecordId",
+        "section",
+        "legacyRevision",
+        "beforeDataText",
+        "afterDataText",
+        "reasonOriginal",
+        "updatedAtOriginal",
+        "updatedByOriginal",
+        "originalEnvelope"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "visibility": {
+          "enum": [
+            "private"
+          ]
+        },
+        "legacyAuditId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "legacyRecordId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "section": {
+          "type": "string",
+          "minLength": 1
+        },
+        "legacyRevision": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "beforeDataText": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "afterDataText": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "reasonOriginal": {
+          "type": "string"
+        },
+        "updatedAtOriginal": {
+          "type": "string"
+        },
+        "updatedByOriginal": {
+          "type": "string"
+        },
+        "originalEnvelope": {
+          "type": "object"
+        }
+      }
+    },
+    "inputSnapshot": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "sha256",
+        "role"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "role": {
+          "enum": [
+            "canonical_research",
+            "public_v1"
+          ]
+        }
+      }
+    },
+    "snapshot": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "coverage",
+        "inputSnapshots",
+        "selectedRevisions"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "coverage": {
+          "enum": [
+            "partial_contract_fixture",
+            "full_dataset"
+          ]
+        },
+        "inputSnapshots": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/inputSnapshot"
+          },
+          "minItems": 1
+        },
+        "selectedRevisions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/anyRef"
+          },
+          "minItems": 0
+        }
+      }
+    },
+    "dataset": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schemaVersion",
+        "datasetVersion",
+        "snapshot",
+        "jurisdictions",
+        "programs",
+        "assertions",
+        "instructions",
+        "contacts",
+        "channels",
+        "routes",
+        "sources",
+        "sourceObservations",
+        "evidenceLinks",
+        "questions"
+      ],
+      "properties": {
+        "schemaVersion": {
+          "const": "0.2.0-draft"
+        },
+        "datasetVersion": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "snapshot": {
+          "$ref": "#/$defs/snapshot"
+        },
+        "jurisdictions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/jurisdictions"
+          },
+          "minItems": 0
+        },
+        "programs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/programs"
+          },
+          "minItems": 0
+        },
+        "assertions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/assertions"
+          },
+          "minItems": 0
+        },
+        "instructions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/instructions"
+          },
+          "minItems": 0
+        },
+        "contacts": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/contacts"
+          },
+          "minItems": 0
+        },
+        "channels": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/channels"
+          },
+          "minItems": 0
+        },
+        "routes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/routes"
+          },
+          "minItems": 0
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/sources"
+          },
+          "minItems": 0
+        },
+        "sourceObservations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/sourceObservations"
+          },
+          "minItems": 0
+        },
+        "evidenceLinks": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/evidenceLinks"
+          },
+          "minItems": 0
+        },
+        "questions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/questions"
+          },
+          "minItems": 0
+        }
+      }
+    },
+    "readingSelection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "jurisdictionCode",
+        "claimType",
+        "purpose",
+        "programRef",
+        "caseStage"
+      ],
+      "properties": {
+        "jurisdictionCode": {
+          "enum": [
+            "AL",
+            "AK",
+            "AZ",
+            "AR",
+            "CA",
+            "CO",
+            "CT",
+            "DE",
+            "DC",
+            "FL",
+            "GA",
+            "HI",
+            "ID",
+            "IL",
+            "IN",
+            "IA",
+            "KS",
+            "KY",
+            "LA",
+            "ME",
+            "MD",
+            "MA",
+            "MI",
+            "MN",
+            "MS",
+            "MO",
+            "MT",
+            "NE",
+            "NV",
+            "NH",
+            "NJ",
+            "NM",
+            "NY",
+            "NC",
+            "ND",
+            "OH",
+            "OK",
+            "OR",
+            "PA",
+            "RI",
+            "SC",
+            "SD",
+            "TN",
+            "TX",
+            "UT",
+            "VT",
+            "VA",
+            "WA",
+            "WV",
+            "WI",
+            "WY"
+          ]
+        },
+        "claimType": {
+          "enum": [
+            "PI",
+            "WC"
+          ]
+        },
+        "purpose": {
+          "enum": [
+            "reporting",
+            "documents",
+            "case_id",
+            "lien_figures",
+            "settlement",
+            "payment",
+            "recovery",
+            "notice_timing"
+          ]
+        },
+        "programRef": {
+          "anyOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "revision"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "revision": {
+                  "type": "integer",
+                  "minimum": 1
+                }
+              },
+              "x-ref-collection": "programs"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "caseStage": {
+          "enum": [
+            "initial",
+            "existing",
+            "unknown"
+          ]
+        }
+      }
+    },
+    "readingDocument": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schemaVersion",
+        "snapshotId",
+        "datasetVersion",
+        "selection",
+        "instructionRef",
+        "heading",
+        "summary",
+        "summaryAssertionRefs",
+        "scope",
+        "blocks",
+        "prerequisiteState",
+        "prerequisiteRefs",
+        "limitationRefs",
+        "evidenceLinkRefs",
+        "questionRefs",
+        "resolved"
+      ],
+      "properties": {
+        "schemaVersion": {
+          "const": "0.2.0-draft"
+        },
+        "snapshotId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "datasetVersion": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "selection": {
+          "$ref": "#/$defs/readingSelection"
+        },
+        "instructionRef": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "revision"
+          ],
+          "properties": {
+            "id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 1
+            }
+          },
+          "x-ref-collection": "instructions"
+        },
+        "heading": {
+          "type": "string",
+          "minLength": 1
+        },
+        "summary": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "summaryAssertionRefs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "revision"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1
+              }
+            },
+            "x-ref-collection": "assertions"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "scope": {
+          "$ref": "#/$defs/scope"
+        },
+        "blocks": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/block"
+          },
+          "minItems": 1
+        },
+        "prerequisiteState": {
+          "enum": [
+            "explicit",
+            "unknown",
+            "explicitly_absent",
+            "not_applicable"
+          ]
+        },
+        "prerequisiteRefs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "revision"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1
+              }
+            },
+            "x-ref-collection": "assertions"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "limitationRefs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "revision"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1
+              }
+            },
+            "x-ref-collection": "assertions"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "evidenceLinkRefs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "revision"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1
+              }
+            },
+            "x-ref-collection": "evidenceLinks"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "questionRefs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "revision"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1
+              }
+            },
+            "x-ref-collection": "questions"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "resolved": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "jurisdictions",
+            "programs",
+            "assertions",
+            "instructions",
+            "contacts",
+            "channels",
+            "routes",
+            "sources",
+            "sourceObservations",
+            "evidenceLinks",
+            "questions"
+          ],
+          "properties": {
+            "jurisdictions": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/jurisdictions"
+              },
+              "minItems": 0
+            },
+            "programs": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/programs"
+              },
+              "minItems": 0
+            },
+            "assertions": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/assertions"
+              },
+              "minItems": 0
+            },
+            "instructions": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/instructions"
+              },
+              "minItems": 0
+            },
+            "contacts": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/contacts"
+              },
+              "minItems": 0
+            },
+            "channels": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/channels"
+              },
+              "minItems": 0
+            },
+            "routes": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/routes"
+              },
+              "minItems": 0
+            },
+            "sources": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/sources"
+              },
+              "minItems": 0
+            },
+            "sourceObservations": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/sourceObservations"
+              },
+              "minItems": 0
+            },
+            "evidenceLinks": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/evidenceLinks"
+              },
+              "minItems": 0
+            },
+            "questions": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/questions"
+              },
+              "minItems": 0
+            }
+          }
+        }
+      }
+    },
+    "exportSelection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "snapshotId",
+        "audience",
+        "approvalBasis",
+        "approvedInputSnapshotIds",
+        "approvedRevisions"
+      ],
+      "properties": {
+        "snapshotId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "audience": {
+          "enum": [
+            "private",
+            "public"
+          ]
+        },
+        "approvalBasis": {
+          "type": "string",
+          "minLength": 1
+        },
+        "approvedInputSnapshotIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "approvedRevisions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/anyRef"
+          },
+          "minItems": 0
+        }
+      }
+    },
+    "exportManifest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schemaVersion",
+        "datasetVersion",
+        "snapshotId",
+        "audience",
+        "csvContract",
+        "files",
+        "csvEscapes"
+      ],
+      "properties": {
+        "schemaVersion": {
+          "const": "0.2.0-draft"
+        },
+        "datasetVersion": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "snapshotId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "audience": {
+          "enum": [
+            "private",
+            "public"
+          ]
+        },
+        "csvContract": {
+          "const": "scalar-tables/1"
+        },
+        "files": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "path",
+              "sha256",
+              "bytes"
+            ],
+            "properties": {
+              "path": {
+                "type": "string",
+                "minLength": 1
+              },
+              "sha256": {
+                "type": "string",
+                "pattern": "^[a-f0-9]{64}$"
+              },
+              "bytes": {
+                "type": "integer",
+                "minimum": 0
+              }
+            }
+          },
+          "minItems": 0
+        },
+        "csvEscapes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "table",
+              "row",
+              "column",
+              "kind"
+            ],
+            "properties": {
+              "table": {
+                "type": "string",
+                "minLength": 1
+              },
+              "row": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "column": {
+                "type": "string",
+                "minLength": 1
+              },
+              "kind": {
+                "enum": [
+                  "formula_prefix",
+                  "literal_null_marker",
+                  "literal_leading_apostrophe"
+                ]
+              }
+            }
+          },
+          "minItems": 0
+        }
+      }
+    },
+    "auditPackage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schemaVersion",
+        "snapshotId",
+        "legacyPayloads",
+        "legacyMappings",
+        "auditEvents",
+        "workspaceRecords",
+        "workspaceAudit"
+      ],
+      "properties": {
+        "schemaVersion": {
+          "const": "0.2.0-draft"
+        },
+        "snapshotId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "legacyPayloads": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/legacyPayloads"
+          },
+          "minItems": 0
+        },
+        "legacyMappings": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/legacyMappings"
+          },
+          "minItems": 0
+        },
+        "auditEvents": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/auditEvents"
+          },
+          "minItems": 0
+        },
+        "workspaceRecords": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/workspaceRecords"
+          },
+          "minItems": 0
+        },
+        "workspaceAudit": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/workspaceAudit"
+          },
+          "minItems": 0
+        }
+      }
+    },
+    "identityBinding": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "inputSnapshotId",
+        "jsonPointer",
+        "legacyRecordKey",
+        "expectedLegacyRevision",
+        "targetRef",
+        "bindingKind",
+        "decision",
+        "reason"
+      ],
+      "properties": {
+        "inputSnapshotId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "jsonPointer": {
+          "type": "string"
+        },
+        "legacyRecordKey": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "expectedLegacyRevision": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "targetRef": {
+          "$ref": "#/$defs/anyRef"
+        },
+        "bindingKind": {
+          "enum": [
+            "frozen_input",
+            "cross_snapshot_alias"
+          ]
+        },
+        "decision": {
+          "enum": [
+            "proposed",
+            "exact_identity",
+            "reviewed_alias"
+          ]
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "identityMap": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schemaVersion",
+        "inputSnapshots",
+        "bindings",
+        "aliases"
+      ],
+      "properties": {
+        "schemaVersion": {
+          "const": "0.2.0-draft"
+        },
+        "inputSnapshots": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/inputSnapshot"
+          },
+          "minItems": 1
+        },
+        "bindings": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/identityBinding"
+          },
+          "minItems": 0
+        },
+        "aliases": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "priorRef",
+              "targetRef",
+              "reason"
+            ],
+            "properties": {
+              "priorRef": {
+                "$ref": "#/$defs/anyRef"
+              },
+              "targetRef": {
+                "$ref": "#/$defs/anyRef"
+              },
+              "reason": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          },
+          "minItems": 0
+        }
+      }
+    },
+    "migrationManifest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schemaVersion",
+        "inputSnapshots",
+        "identityMapSha256",
+        "mappingSha256",
+        "unresolvedMappingCount",
+        "droppedLeafCount",
+        "requiresSavedDataRehearsal",
+        "writeOwner"
+      ],
+      "properties": {
+        "schemaVersion": {
+          "const": "0.2.0-draft"
+        },
+        "inputSnapshots": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/inputSnapshot"
+          },
+          "minItems": 1
+        },
+        "identityMapSha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "mappingSha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "unresolvedMappingCount": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "droppedLeafCount": {
+          "const": 0
+        },
+        "requiresSavedDataRehearsal": {
+          "type": "boolean"
+        },
+        "writeOwner": {
+          "enum": [
+            "existing_record_api_until_cutover",
+            "normalized_record_api_after_cutover"
+          ]
+        }
+      }
+    },
+    "workspaceSnapshot": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schemaVersion",
+        "authorizationReference",
+        "snapshotSha256",
+        "records",
+        "audit"
+      ],
+      "properties": {
+        "schemaVersion": {
+          "const": "0.2.0-draft"
+        },
+        "authorizationReference": {
+          "type": "string",
+          "minLength": 1
+        },
+        "snapshotSha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "records": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/workspaceRecords"
+          },
+          "minItems": 0
+        },
+        "audit": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/workspaceAudit"
+          },
+          "minItems": 0
+        }
+      }
+    }
+  }
+}

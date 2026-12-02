@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.0.0 · December 1, 2026
+
+- Publish normalized JSON and 57 scalar CSV tables.
+- Include 237 reviewed instruction wording changes on exact public bindings.
+- Carry forward the v1.0.2 research facts, sources, dates and qualifications.
+
 ## 1.0.2 — November 30, 2026
 
 Updated project attribution.

@@ -4,10 +4,11 @@ The repository is a public snapshot with a fresh history. Maintain the public JS
 
 Submit changes through a pull request from a topic branch. The required GitHub Actions `validate` check must pass, and the branch must be up to date with `main`, including for administrators. Regenerate `SHA256SUMS` even for documentation-only changes because it covers documentation too.
 
-For a new release, update `metadata.public_release`, README counts/date, `NOTICE`, `CITATION.cff`, `datapackage.json`, provenance, changelog and release notes. Preserve field-level research dates rather than assigning the packaging date to all facts. The ZIP timestamp is fixed for deterministic builds and does not describe research currency.
+For a new release, update the normalized `datasetVersion` and website release metadata, README counts/date, `NOTICE`, `CITATION.cff`, `datapackage.json`, provenance, changelog and release notes. Preserve field-level research dates rather than assigning the packaging date to all facts. The ZIP timestamp is fixed for deterministic builds and does not describe research currency.
 
 ```sh
-git switch -c release/v1.0.1
+git switch -c release/v2.0.0
+python3 scripts/release.py --refresh-checksums
 python3 scripts/release.py --build
 python3 scripts/release.py --check
 git add .
@@ -18,8 +19,8 @@ gh pr checks --watch
 gh pr merge --squash --delete-branch
 git switch main
 git pull --ff-only
-git tag -a v1.0.1 -m "Medicaid50 Data v1.0.1"
-git push origin v1.0.1
+git tag -a v2.0.0 -m "Medicaid50 Data v2.0.0"
+git push origin v2.0.0
 gh run list --workflow validate.yml --limit 5
 ```
 

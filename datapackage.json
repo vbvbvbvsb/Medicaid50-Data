@@ -2,8 +2,8 @@
   "profile": "data-package",
   "name": "medicaid50-data",
   "title": "Medicaid50 Data",
-  "version": "1.0.2",
-  "description": "Sourced Medicaid casualty/TPL reporting directory for 50 states and DC; snapshot packaged 2026-11-16.",
+  "version": "2.0.0",
+  "description": "Normalized Medicaid casualty and third-party liability research for all 50 states and DC, with reviewed instruction wording.",
   "homepage": "https://github.com/vbvbvbvsb/Medicaid50-Data",
   "licenses": [
     {
@@ -20,80 +20,46 @@
   ],
   "resources": [
     {
-      "name": "directory",
-      "path": "data/medicaid_reporting_directory.json",
+      "name": "normalized",
+      "path": "data/normalized.json.gz",
+      "format": "json.gz",
+      "mediatype": "application/gzip"
+    },
+    {
+      "name": "public-schema",
+      "path": "data/public.schema.json",
       "format": "json",
       "mediatype": "application/json"
     },
     {
-      "name": "states",
-      "path": "data/csv/states.csv",
-      "format": "csv",
-      "mediatype": "text/csv",
-      "encoding": "utf-8"
+      "name": "instruction-wording",
+      "path": "data/instruction-wording.json",
+      "format": "json",
+      "mediatype": "application/json"
     },
     {
-      "name": "managed-care-routes",
-      "path": "data/csv/managed_care_routes.csv",
-      "format": "csv",
-      "mediatype": "text/csv",
-      "encoding": "utf-8"
+      "name": "scalar-tables",
+      "path": "data/csv.zip",
+      "format": "zip",
+      "mediatype": "application/zip"
     },
     {
-      "name": "portal-directory",
-      "path": "data/csv/portal_directory.csv",
-      "format": "csv",
-      "mediatype": "text/csv",
-      "encoding": "utf-8"
+      "name": "csv-manifest",
+      "path": "data/csv-manifest.json",
+      "format": "json",
+      "mediatype": "application/json"
     },
     {
-      "name": "candidate-portals",
-      "path": "data/csv/candidate_portals.csv",
-      "format": "csv",
-      "mediatype": "text/csv",
-      "encoding": "utf-8"
+      "name": "table-definitions",
+      "path": "data/tables.json",
+      "format": "json",
+      "mediatype": "application/json"
     },
     {
-      "name": "verification-queue",
-      "path": "data/csv/verification_queue.csv",
-      "format": "csv",
-      "mediatype": "text/csv",
-      "encoding": "utf-8"
-    },
-    {
-      "name": "sources",
-      "path": "data/csv/sources.csv",
-      "format": "csv",
-      "mediatype": "text/csv",
-      "encoding": "utf-8"
-    },
-    {
-      "name": "vendor-matrix",
-      "path": "data/csv/vendor_matrix.csv",
-      "format": "csv",
-      "mediatype": "text/csv",
-      "encoding": "utf-8"
-    },
-    {
-      "name": "field-level-evidence",
-      "path": "data/csv/field_level_evidence.csv",
-      "format": "csv",
-      "mediatype": "text/csv",
-      "encoding": "utf-8"
-    },
-    {
-      "name": "practitioner-questions",
-      "path": "data/csv/practitioner_questions.csv",
-      "format": "csv",
-      "mediatype": "text/csv",
-      "encoding": "utf-8"
-    },
-    {
-      "name": "practitioner-answers",
-      "path": "data/csv/practitioner_answers.csv",
-      "format": "csv",
-      "mediatype": "text/csv",
-      "encoding": "utf-8"
+      "name": "website-view",
+      "path": "data/website-view.json",
+      "format": "json",
+      "mediatype": "application/json"
     }
   ]
 }

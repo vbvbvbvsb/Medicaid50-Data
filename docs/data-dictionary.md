@@ -1,23 +1,39 @@
 # Data dictionary
 
-The complete structured database is `data/medicaid_reporting_directory.json`. Its bundled JSON Schema validates the original core directory and route audit structures; later workflow extensions also receive source-reference and release-specific integrity checks. The schema does not exhaustively constrain every later extension.
+The normalized research dataset is `data/normalized.json.gz`. Decompress it
+to read the JSON governed by `data/public.schema.json`.
 
-| Top-level field | Meaning |
+| Field | Content |
 | --- | --- |
-| `metadata` | Research title, legacy edition/as-of date, evidence definitions, coverage and methodology. `public_release` identifies this distribution and license. |
-| `states` | 51 state/DC records, with identification, administration, PI, WC, workflow, clarification contact, issues, notes and verification summaries. |
-| `managed_care_routes` | 60 plan/program contacts and routes; read route purpose, claim type and service-date limits. |
-| `portal_directory` | 21 established portal records; login and existing-case restrictions remain meaningful. |
-| `candidate_portals` | Four candidates; presence does not establish an approved filing route. |
-| `verification_queue` | 51 jurisdiction summaries of remaining work, with evidence and historical audit references. |
-| `sources` | 436 records keyed by stable `source_id`; title, URL, source type, review date and access observation. Optional capture hashes refer to omitted evidence. |
-| `vendor_matrix` | 12 vendor/program relationship summaries; an award or vendor name alone is not a filing route. |
-| `route_verification` | Historical qualified/held routes, scoped manual confirmations and operational resolutions. Historical counts are not current question counts. |
-| `practitioner_workflows` | Per-state answers, open questions, checklist/research distinctions, common guidance and dated review lineage. |
-| `mco_contact_work` | Known contacts, contact-research state and case-level follow-through distinctions. |
+| `schemaVersion`, `datasetVersion`, `snapshot` | Contract, dataset release and exact selected record revisions |
+| `jurisdictions`, `programs` | State and District of Columbia identities and scoped programs |
+| `assertions` | Original values, missingness, scope, operational testing and review dates |
+| `instructions` | Ordered instruction blocks and references to supporting assertions and evidence |
+| `contacts`, `channels`, `routes` | Scoped recipients, known contact methods and qualified or held routes |
+| `sources`, `sourceObservations`, `evidenceLinks` | Stable source IDs, dated observations and links to assertions |
+| `questions` | Open public research questions and their scoped references |
 
-A state fact is an object with `value` (text or null), `status`, `source_ids` (registry keys), `verified_on` (date or null) and `note` (scope/evidence caveat). `states[].verification` summarizes independent PI and WC initial-route statuses. Codes use two-letter state abbreviations plus DC. Dates use ISO calendar dates; they describe the particular observation, not continuous accuracy.
+Resolve references by collection, record ID and revision. Check claim type,
+program, task, case stage, service dates and the original qualification
+together. Preserve unknown fields and route holds. A graph revision
+identifies a selected input record and does not imply a new review date.
 
-CSV exports are regenerated from the JSON. `states.csv` retains nested sections as JSON-valued cells; `field_level_evidence.csv` supplies one state/fact per row. `practitioner_answers.csv` and `practitioner_questions.csv` are flattened convenience views. Arrays and objects are serialized as JSON in a cell; null becomes an empty cell. An initial apostrophe protects formula-like text in spreadsheets; use the JSON for lossless programmatic values. CSVs are UTF-8 with CRLF row separators.
+## Display wording
 
-`provenance.json` identifies input selection and public transformations. `validation.json` records machine checks without asserting external-source revalidation. `SHA256SUMS` covers all repository payload files except itself, `.git`, caches and generated `dist/` assets; the release has a separate asset checksum file.
+`data/instruction-wording.json` ties each approved edit to the uncompressed
+graph’s SHA-256 and an exact instruction revision, zero-based block index
+and assertion revision. Apply the display wording only when the checksum and
+bindings match. The website view contains the original public display values
+and approved `displayText` alongside them.
+
+## Tables and integrity
+
+The `data/csv.zip` archive contains 57 UTF-8 scalar CSV tables and their
+manifest. `data/tables.json` defines columns, relationship tables and keys.
+The manifest reports member checksums and escaping of literal null markers
+and spreadsheet-sensitive values. Keep relationship ordinals and scalar
+types when reconstructing nested data.
+
+`provenance.json` records the published input and graph checksum.
+`validation.json` records package checks. The root `SHA256SUMS` covers the
+release payload. GitHub Releases provides a separate ZIP checksum.

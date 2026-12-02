@@ -3,6 +3,7 @@
 SPDX-License-Identifier: MIT
 """
 import argparse
+import gzip
 import json
 import re
 import subprocess
@@ -17,11 +18,12 @@ def check_release(tag, root=ROOT):
     if not re.fullmatch(r'v(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)', tag):
         raise ValueError('Release tag must use vMAJOR.MINOR.PATCH (stable versions only).')
     version = tag[1:]
-    directory = json.loads((root/'data/medicaid_reporting_directory.json').read_text())
+    with gzip.open(root/'data/normalized.json.gz', 'rt', encoding='utf-8') as stream:
+        directory = json.load(stream)
     package = json.loads((root/'datapackage.json').read_text())
     citation = (root/'CITATION.cff').read_text()
-    if directory['metadata']['public_release']['version'] != version:
-        raise ValueError('Tag does not match metadata.public_release.version.')
+    if directory['datasetVersion'] != version:
+        raise ValueError('Tag does not match the normalized datasetVersion.')
     if package['version'] != version:
         raise ValueError('Tag does not match datapackage.json version.')
     if not re.search(r'^version: "'+re.escape(version)+r'"$', citation, re.MULTILINE):
