@@ -1,4 +1,5 @@
 """Exercise release gates without publishing anything. SPDX-License-Identifier: MIT"""
+import gzip
 import json
 import subprocess
 import tempfile
@@ -13,7 +14,7 @@ class ReleaseGateTests(unittest.TestCase):
         self.run_git('init','-q','-b','main')
         self.run_git('config','user.email','ci@example.invalid');self.run_git('config','user.name','CI test')
         (self.root/'data').mkdir()
-        (self.root/'data/medicaid_reporting_directory.json').write_text(json.dumps({'metadata':{'public_release':{'version':'1.2.3'}}}))
+        (self.root/'data/normalized.json.gz').write_bytes(gzip.compress(json.dumps({'datasetVersion':'1.2.3'}).encode()))
         (self.root/'datapackage.json').write_text(json.dumps({'version':'1.2.3'}))
         (self.root/'CITATION.cff').write_text('version: "1.2.3"\n')
         self.run_git('add','.');self.run_git('commit','-qm','Fixture')
@@ -31,7 +32,7 @@ class ReleaseGateTests(unittest.TestCase):
                 check_release(tag,self.root)
 
     def test_dataset_version_mismatch_fails(self):
-        with self.assertRaisesRegex(ValueError,'public_release.version'):check_release('v1.2.4',self.root)
+        with self.assertRaisesRegex(ValueError,'datasetVersion'):check_release('v1.2.4',self.root)
 
     def test_package_version_mismatch_fails(self):
         (self.root/'datapackage.json').write_text('{"version":"1.2.4"}')

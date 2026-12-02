@@ -1,17 +1,13 @@
 {
-  "release_version": "1.0.2",
-  "snapshot_date": "2026-11-16",
-  "input_sha256": "467cb09a0f6688c8abed8f62edabeb3e80500e6e4d1ee2e864028e51298cdbfb",
-  "input_git_commit": "5f15531c0a0efd2fd81400d4e279eb814f5732c6",
-  "input_dataset_tracked_clean": true,
-  "selection": "Only the canonical JSON and its schema; CSVs freshly generated from released JSON.",
-  "transformations": {
-    "private_source_url_replacements": 45,
-    "capture_paths_removed": 368
-  },
-  "transformations_explained": "Added public-release metadata, removed capture_file paths to omitted evidence files, replaced private portal evidence URLs with public provenance notes. All other canonical values, source IDs, dates, caveats and historical records are retained.",
   "external_sources_reverified_for_release": false,
+  "frozen_v1_input_sha256": "098a923f3688e9a02a427b37c205a3dc4d6f49cb472e860b2d4d7b001d4158b1",
   "hosted_runtime_database_included": false,
-  "previous_public_release": "1.0.1",
-  "release_changes": "Updated project attribution. Dataset facts, source records, evidence dates and scope qualifications are unchanged from v1.0.1."
+  "input_git_commit": "5f15531c0a0efd2fd81400d4e279eb814f5732c6",
+  "input_sha256": "98597c6938aab71ac5dabcc7a88442160083b64d0886b049cce8ae0f7136b9ce",
+  "normalized_sha256": "3fc289dc3c0c46e1a53a3772329cd22dca3c134c8c8a96046ced34a9af6f962f",
+  "previous_public_release": "1.0.2",
+  "release_version": "2.0.0",
+  "selection": "Frozen public research and explicit website display fields from pinned v1.0.2",
+  "snapshot_date": "2026-11-16",
+  "wording_edition": "2026-11-30.7"
 }

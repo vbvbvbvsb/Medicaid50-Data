@@ -8,4 +8,4 @@ Do not post client names, member IDs, SSNs, birth dates, case numbers, demand le
 
 Database contributions must be available for incorporation under ODbL 1.0; utility code contributions under MIT. Identify any separately protected third-party content and its terms. Do not submit copied source documents without permission. Contributions do not assert rights you do not hold.
 
-After editing the JSON, run `python3 scripts/release.py --build`, then `python3 scripts/release.py --check`. Include regenerated CSVs, validation output and checksums. Maintainers review source support and scope before accepting a change; passing structural checks is not factual verification.
+After editing the normalized data, update the associated public projection, flat tables and validation record together. Run `python3 scripts/release.py --refresh-checksums` followed by `python3 scripts/release.py --check`. Include the synchronized files and checksums. Maintainers review source support and scope before accepting a change.

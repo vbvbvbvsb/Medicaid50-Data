@@ -1,0 +1,295 @@
+{
+  "audience": "public",
+  "csvContract": "scalar-tables/1",
+  "csvEscapes": [],
+  "datasetVersion": "2.0.0",
+  "files": [
+    {
+      "bytes": 3766961,
+      "path": "assertions.csv",
+      "sha256": "2f37368d3042440124fe4b9b8597ccee8f6c1f5d0a3df6a4c98e2fd9b3577c5b"
+    },
+    {
+      "bytes": 86886,
+      "path": "assertions__scope__claimTypes.csv",
+      "sha256": "26cdd1bda21619b15d45c90d67f4b3eb45473179a8d33f4c40dc5d627ecda354"
+    },
+    {
+      "bytes": 47,
+      "path": "assertions__scope__conditionRefs.csv",
+      "sha256": "210ac5740b90b2c920c7f432c68e443cec853a0f571ef5c15182cc9feed05370"
+    },
+    {
+      "bytes": 567429,
+      "path": "assertions__scope__jurisdictionCodes.csv",
+      "sha256": "35b981d1d1c60c627e1f5f38f4d38bded69d44558d47cc6e59f8d7b5abdb8cc5"
+    },
+    {
+      "bytes": 47,
+      "path": "assertions__scope__programRefs.csv",
+      "sha256": "210ac5740b90b2c920c7f432c68e443cec853a0f571ef5c15182cc9feed05370"
+    },
+    {
+      "bytes": 4643,
+      "path": "channels.csv",
+      "sha256": "9039de95bda57d20ba20c6fca018f38c3ab59adbf26422de78cb8f309d7991b3"
+    },
+    {
+      "bytes": 41,
+      "path": "channels__addressLines.csv",
+      "sha256": "b03461e5d594b692cc3c342dd8dfd648d8e2028d0acff07265b80d06b7038e8b"
+    },
+    {
+      "bytes": 2126,
+      "path": "channels__assertionRefs.csv",
+      "sha256": "6fca868ae93967966f3bc6cc4c7e56d1ab632f1aa4729b294162bb3d31f31541"
+    },
+    {
+      "bytes": 41,
+      "path": "channels__scope__claimTypes.csv",
+      "sha256": "b03461e5d594b692cc3c342dd8dfd648d8e2028d0acff07265b80d06b7038e8b"
+    },
+    {
+      "bytes": 47,
+      "path": "channels__scope__conditionRefs.csv",
+      "sha256": "210ac5740b90b2c920c7f432c68e443cec853a0f571ef5c15182cc9feed05370"
+    },
+    {
+      "bytes": 1472,
+      "path": "channels__scope__jurisdictionCodes.csv",
+      "sha256": "f58d1af5bf06e43d282eed92dc4c73b398e6f617f81a44a80d163eb5c11e5e00"
+    },
+    {
+      "bytes": 47,
+      "path": "channels__scope__programRefs.csv",
+      "sha256": "210ac5740b90b2c920c7f432c68e443cec853a0f571ef5c15182cc9feed05370"
+    },
+    {
+      "bytes": 17734,
+      "path": "contacts.csv",
+      "sha256": "08af820997280aea66c89a98bb6a138d614ef87b17b75cc61063f23c84360ebb"
+    },
+    {
+      "bytes": 35687,
+      "path": "contacts__assertionRefs.csv",
+      "sha256": "8dc982ccf6231c37eb19f611599ae1017f51b6d88e76017251d2435146390aa9"
+    },
+    {
+      "bytes": 92,
+      "path": "contacts__channels.csv",
+      "sha256": "18f42d68530c7656ad7fdcb2817a8023b1703073e1fef90d42b0a93d6b457966"
+    },
+    {
+      "bytes": 57,
+      "path": "contacts__channels__assertionRefs.csv",
+      "sha256": "01a46bf511f7ae9eb12e5273b71c45c2bd2f8f0c922af3296a2fa49db7a96620"
+    },
+    {
+      "bytes": 5987,
+      "path": "contacts__limitationRefs.csv",
+      "sha256": "6409f3a03358d815d81aa24c26b986e7a110d1ddf263b704c911a42c410a5635"
+    },
+    {
+      "bytes": 41,
+      "path": "contacts__scope__claimTypes.csv",
+      "sha256": "b03461e5d594b692cc3c342dd8dfd648d8e2028d0acff07265b80d06b7038e8b"
+    },
+    {
+      "bytes": 47,
+      "path": "contacts__scope__conditionRefs.csv",
+      "sha256": "210ac5740b90b2c920c7f432c68e443cec853a0f571ef5c15182cc9feed05370"
+    },
+    {
+      "bytes": 3221,
+      "path": "contacts__scope__jurisdictionCodes.csv",
+      "sha256": "4ec6db0afe9f4f8d4abf5ef0d23071dfb1167b581cffd2504e1b854cf12afaf1"
+    },
+    {
+      "bytes": 47,
+      "path": "contacts__scope__programRefs.csv",
+      "sha256": "210ac5740b90b2c920c7f432c68e443cec853a0f571ef5c15182cc9feed05370"
+    },
+    {
+      "bytes": 659351,
+      "path": "evidenceLinks.csv",
+      "sha256": "d95e5e33409ec3b2758a18e9e47e5b4476d51e25cfaba04538a39b8f4c35a26e"
+    },
+    {
+      "bytes": 151252,
+      "path": "instructions.csv",
+      "sha256": "d5d3f2b27e6ff009f06dfc6b13b8255a9873683e415c902a4440df2f5b031c43"
+    },
+    {
+      "bytes": 48356418,
+      "path": "instructions__blocks.csv",
+      "sha256": "e84251a6b1aa38955e1bc91cee3fd375aa232933d49166fc9ac14f9d068cc06f"
+    },
+    {
+      "bytes": 22222744,
+      "path": "instructions__blocks__assertionRefs.csv",
+      "sha256": "b03081c5923b8e62f0dd6ba4b2d4c0ae93f5e9d44cceca3adc6c20ec8fabc5af"
+    },
+    {
+      "bytes": 71,
+      "path": "instructions__blocks__steps.csv",
+      "sha256": "adaf28ffbc6faeb2a7602bbe9249ca409445e6a790c46a1c63cfd5822657d5f4"
+    },
+    {
+      "bytes": 67,
+      "path": "instructions__blocks__steps__assertionRefs.csv",
+      "sha256": "6ef24404b2407d2a247439ea12349d65c8989dfeea782decb92d8d193d00e27e"
+    },
+    {
+      "bytes": 21724641,
+      "path": "instructions__limitationRefs.csv",
+      "sha256": "7ee797dbe3960f60f36249f390b28c651c55458b6a6fb0238cb6a400c1bc638e"
+    },
+    {
+      "bytes": 47,
+      "path": "instructions__prerequisiteRefs.csv",
+      "sha256": "210ac5740b90b2c920c7f432c68e443cec853a0f571ef5c15182cc9feed05370"
+    },
+    {
+      "bytes": 2834,
+      "path": "instructions__scope__claimTypes.csv",
+      "sha256": "06489d0e8f17c6b685aa92e21c028be6a64812506e9a83cba2c7c9db458ba988"
+    },
+    {
+      "bytes": 47,
+      "path": "instructions__scope__conditionRefs.csv",
+      "sha256": "210ac5740b90b2c920c7f432c68e443cec853a0f571ef5c15182cc9feed05370"
+    },
+    {
+      "bytes": 27279,
+      "path": "instructions__scope__jurisdictionCodes.csv",
+      "sha256": "177b6dd99917e763c063ce01b33c29c5fa2c2b0151229e719457ecae0450e5c0"
+    },
+    {
+      "bytes": 12159,
+      "path": "instructions__scope__programRefs.csv",
+      "sha256": "91159194705a355af15ffe3191c4b92a3c6923d5d75e58e7a9b784016f5fce3f"
+    },
+    {
+      "bytes": 47,
+      "path": "instructions__summaryAssertionRefs.csv",
+      "sha256": "210ac5740b90b2c920c7f432c68e443cec853a0f571ef5c15182cc9feed05370"
+    },
+    {
+      "bytes": 3720,
+      "path": "jurisdictions.csv",
+      "sha256": "6eb167d4098e9fb32ddeff0f44d3cd607d8a3a23dff41eda493fb606d3698049"
+    },
+    {
+      "bytes": 12847,
+      "path": "programs.csv",
+      "sha256": "077a27443e70ed918bec08c4fb40874bd6d295ef956065601fda8d351aa19978"
+    },
+    {
+      "bytes": 41,
+      "path": "programs__aliases.csv",
+      "sha256": "b03461e5d594b692cc3c342dd8dfd648d8e2028d0acff07265b80d06b7038e8b"
+    },
+    {
+      "bytes": 5924,
+      "path": "programs__jurisdictionCodes.csv",
+      "sha256": "3c812296cc7cee97703508665883b80a9427dedace492574b2da7498e87297a8"
+    },
+    {
+      "bytes": 47,
+      "path": "programs__limitationRefs.csv",
+      "sha256": "210ac5740b90b2c920c7f432c68e443cec853a0f571ef5c15182cc9feed05370"
+    },
+    {
+      "bytes": 68950,
+      "path": "questions.csv",
+      "sha256": "373d1b2bd3c4cf9d3012da62176f624eacd693d910627ce456871ae4d5d4eef1"
+    },
+    {
+      "bytes": 47,
+      "path": "questions__answerRefs.csv",
+      "sha256": "210ac5740b90b2c920c7f432c68e443cec853a0f571ef5c15182cc9feed05370"
+    },
+    {
+      "bytes": 47,
+      "path": "questions__routeRefs.csv",
+      "sha256": "210ac5740b90b2c920c7f432c68e443cec853a0f571ef5c15182cc9feed05370"
+    },
+    {
+      "bytes": 63,
+      "path": "questions__scope__claimTypes.csv",
+      "sha256": "bf067c5acbad5bbdde3c59551f94119e737fbcf26420279482ea4c93609b380a"
+    },
+    {
+      "bytes": 47,
+      "path": "questions__scope__conditionRefs.csv",
+      "sha256": "210ac5740b90b2c920c7f432c68e443cec853a0f571ef5c15182cc9feed05370"
+    },
+    {
+      "bytes": 4901,
+      "path": "questions__scope__jurisdictionCodes.csv",
+      "sha256": "e315d4926c2a1c662e3638ec1c33ca101836f69699ce509547a8dc7769d96420"
+    },
+    {
+      "bytes": 47,
+      "path": "questions__scope__programRefs.csv",
+      "sha256": "210ac5740b90b2c920c7f432c68e443cec853a0f571ef5c15182cc9feed05370"
+    },
+    {
+      "bytes": 29372,
+      "path": "routes.csv",
+      "sha256": "ad3c71bc4f0c3ae97485601b7b11ff08b57ac5522b9fe8fa270d7f3c1f8f9c28"
+    },
+    {
+      "bytes": 37004,
+      "path": "routes__assertionRefs.csv",
+      "sha256": "106499b90ff4eff7274697b4e69ba18b7388eeaccd304c3e22c09ff938e630d4"
+    },
+    {
+      "bytes": 5747,
+      "path": "routes__contactRefs.csv",
+      "sha256": "5bc60c70fe1e0e3c08468af71bd2e19171fe001c3b7fb16cc275df0a22a392c6"
+    },
+    {
+      "bytes": 11919,
+      "path": "routes__instructionRefs.csv",
+      "sha256": "b35609d9d309e057c614590be752a223b3c779cbc9fdc197cbfa0b0e13ced659"
+    },
+    {
+      "bytes": 7904,
+      "path": "routes__limitationRefs.csv",
+      "sha256": "298660ee48c3b399dae1ed647e70b135f35d5e9b53dc8445d3b46c85993a2108"
+    },
+    {
+      "bytes": 41,
+      "path": "routes__scope__claimTypes.csv",
+      "sha256": "b03461e5d594b692cc3c342dd8dfd648d8e2028d0acff07265b80d06b7038e8b"
+    },
+    {
+      "bytes": 47,
+      "path": "routes__scope__conditionRefs.csv",
+      "sha256": "210ac5740b90b2c920c7f432c68e443cec853a0f571ef5c15182cc9feed05370"
+    },
+    {
+      "bytes": 4478,
+      "path": "routes__scope__jurisdictionCodes.csv",
+      "sha256": "a4df718d468af6a3603203b76f41695d17fb264396bc44ed70b0f49e73343fc6"
+    },
+    {
+      "bytes": 47,
+      "path": "routes__scope__programRefs.csv",
+      "sha256": "210ac5740b90b2c920c7f432c68e443cec853a0f571ef5c15182cc9feed05370"
+    },
+    {
+      "bytes": 217586,
+      "path": "sourceObservations.csv",
+      "sha256": "6a466c7c16b08741272bc5f29ef703eab8f920f59d36fababe19e44191d6be72"
+    },
+    {
+      "bytes": 37344,
+      "path": "sources.csv",
+      "sha256": "c10122238cb2fa4f3bf4dfb8f6e84038fc78c6cbc046e3c9ba16f57db50ea42a"
+    }
+  ],
+  "schemaVersion": "0.2.0-draft",
+  "snapshotId": "medicaid50-public:2.0.0"
+}

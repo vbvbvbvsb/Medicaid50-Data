@@ -1,0 +1,5091 @@
+{
+  "contract": "scalar-tables/1",
+  "schemaVersion": "0.2.0-draft",
+  "rootTables": [
+    "jurisdictions",
+    "programs",
+    "assertions",
+    "instructions",
+    "contacts",
+    "channels",
+    "routes",
+    "sources",
+    "sourceObservations",
+    "evidenceLinks",
+    "questions"
+  ],
+  "nullMarker": "\\N",
+  "emptyString": "empty CSV cell",
+  "encoding": "UTF-8 without BOM",
+  "lineEndings": "CRLF",
+  "quoting": "RFC 4180",
+  "numberEncoding": "JSON number spelling",
+  "ordering": "root rows by Unicode code point ID then numeric revision; child rows by owner and numeric ordinal path",
+  "formulaProtection": "Escape string values beginning with whitespace/control then =,+,-,@ using one leading apostrophe; also escape any literal leading apostrophe and the literal null marker. Record exact transformed cells in the manifest.",
+  "tables": [
+    {
+      "name": "jurisdictions",
+      "columns": [
+        {
+          "name": "id",
+          "type": "string",
+          "path": [
+            "id"
+          ]
+        },
+        {
+          "name": "revision",
+          "type": "integer",
+          "path": [
+            "revision"
+          ]
+        },
+        {
+          "name": "visibility",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "visibility"
+          ]
+        },
+        {
+          "name": "code",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "code"
+          ]
+        },
+        {
+          "name": "name",
+          "type": "string",
+          "path": [
+            "name"
+          ]
+        }
+      ],
+      "primaryKey": [
+        "id",
+        "revision"
+      ],
+      "foreignKeys": [],
+      "children": [],
+      "uniqueKeys": [
+        [
+          "code"
+        ]
+      ]
+    },
+    {
+      "name": "programs",
+      "columns": [
+        {
+          "name": "id",
+          "type": "string",
+          "path": [
+            "id"
+          ]
+        },
+        {
+          "name": "revision",
+          "type": "integer",
+          "path": [
+            "revision"
+          ]
+        },
+        {
+          "name": "visibility",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "visibility"
+          ]
+        },
+        {
+          "name": "name",
+          "type": "string",
+          "path": [
+            "name"
+          ]
+        },
+        {
+          "name": "kind",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "kind"
+          ]
+        },
+        {
+          "name": "jurisdictionCodes__count",
+          "type": "integer",
+          "arrayCount": [
+            "jurisdictionCodes"
+          ]
+        },
+        {
+          "name": "operatorLabel",
+          "type": [
+            "string",
+            "null"
+          ],
+          "path": [
+            "operatorLabel"
+          ]
+        },
+        {
+          "name": "aliases__count",
+          "type": "integer",
+          "arrayCount": [
+            "aliases"
+          ]
+        },
+        {
+          "name": "limitationRefs__count",
+          "type": "integer",
+          "arrayCount": [
+            "limitationRefs"
+          ]
+        }
+      ],
+      "primaryKey": [
+        "id",
+        "revision"
+      ],
+      "foreignKeys": [],
+      "children": [
+        {
+          "table": "programs__jurisdictionCodes",
+          "path": [
+            "jurisdictionCodes"
+          ],
+          "ordinal": "ordinal_0",
+          "itemIsObject": false
+        },
+        {
+          "table": "programs__aliases",
+          "path": [
+            "aliases"
+          ],
+          "ordinal": "ordinal_0",
+          "itemIsObject": false
+        },
+        {
+          "table": "programs__limitationRefs",
+          "path": [
+            "limitationRefs"
+          ],
+          "ordinal": "ordinal_0",
+          "itemIsObject": true
+        }
+      ]
+    },
+    {
+      "name": "programs__jurisdictionCodes",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "string"
+        },
+        {
+          "name": "owner_revision",
+          "type": "integer"
+        },
+        {
+          "name": "ordinal_0",
+          "type": "integer"
+        },
+        {
+          "name": "value",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "value"
+          ]
+        }
+      ],
+      "primaryKey": [
+        "owner_id",
+        "owner_revision",
+        "ordinal_0"
+      ],
+      "foreignKeys": [
+        {
+          "columns": [
+            "value"
+          ],
+          "targetTable": "jurisdictions",
+          "targetColumns": [
+            "code"
+          ]
+        }
+      ],
+      "children": [],
+      "parent": {
+        "table": "programs",
+        "columns": [
+          "owner_id",
+          "owner_revision"
+        ],
+        "targetColumns": [
+          "id",
+          "revision"
+        ]
+      }
+    },
+    {
+      "name": "programs__aliases",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "string"
+        },
+        {
+          "name": "owner_revision",
+          "type": "integer"
+        },
+        {
+          "name": "ordinal_0",
+          "type": "integer"
+        },
+        {
+          "name": "value",
+          "type": "string",
+          "path": [
+            "value"
+          ]
+        }
+      ],
+      "primaryKey": [
+        "owner_id",
+        "owner_revision",
+        "ordinal_0"
+      ],
+      "foreignKeys": [],
+      "children": [],
+      "parent": {
+        "table": "programs",
+        "columns": [
+          "owner_id",
+          "owner_revision"
+        ],
+        "targetColumns": [
+          "id",
+          "revision"
+        ]
+      }
+    },
+    {
+      "name": "programs__limitationRefs",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "string"
+        },
+        {
+          "name": "owner_revision",
+          "type": "integer"
+        },
+        {
+          "name": "ordinal_0",
+          "type": "integer"
+        },
+        {
+          "name": "id",
+          "type": "string",
+          "path": [
+            "id"
+          ]
+        },
+        {
+          "name": "revision",
+          "type": "integer",
+          "path": [
+            "revision"
+          ]
+        }
+      ],
+      "primaryKey": [
+        "owner_id",
+        "owner_revision",
+        "ordinal_0"
+      ],
+      "foreignKeys": [
+        {
+          "columns": [
+            "id",
+            "revision"
+          ],
+          "targetTable": "assertions",
+          "targetColumns": [
+            "id",
+            "revision"
+          ]
+        }
+      ],
+      "children": [],
+      "parent": {
+        "table": "programs",
+        "columns": [
+          "owner_id",
+          "owner_revision"
+        ],
+        "targetColumns": [
+          "id",
+          "revision"
+        ]
+      }
+    },
+    {
+      "name": "assertions",
+      "columns": [
+        {
+          "name": "id",
+          "type": "string",
+          "path": [
+            "id"
+          ]
+        },
+        {
+          "name": "revision",
+          "type": "integer",
+          "path": [
+            "revision"
+          ]
+        },
+        {
+          "name": "visibility",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "visibility"
+          ]
+        },
+        {
+          "name": "fieldKey",
+          "type": "string",
+          "path": [
+            "fieldKey"
+          ]
+        },
+        {
+          "name": "kind",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "kind"
+          ]
+        },
+        {
+          "name": "valueState",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "valueState"
+          ]
+        },
+        {
+          "name": "value",
+          "type": [
+            "string",
+            "number",
+            "boolean",
+            "null"
+          ],
+          "path": [
+            "value"
+          ]
+        },
+        {
+          "name": "value__type",
+          "type": "string",
+          "scalarTypeOf": [
+            "value"
+          ]
+        },
+        {
+          "name": "scope__jurisdictionState",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "scope",
+            "jurisdictionState"
+          ]
+        },
+        {
+          "name": "scope__jurisdictionCodes__count",
+          "type": "integer",
+          "arrayCount": [
+            "scope",
+            "jurisdictionCodes"
+          ]
+        },
+        {
+          "name": "scope__claimState",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "scope",
+            "claimState"
+          ]
+        },
+        {
+          "name": "scope__claimTypes__count",
+          "type": "integer",
+          "arrayCount": [
+            "scope",
+            "claimTypes"
+          ]
+        },
+        {
+          "name": "scope__programState",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "scope",
+            "programState"
+          ]
+        },
+        {
+          "name": "scope__programRefs__count",
+          "type": "integer",
+          "arrayCount": [
+            "scope",
+            "programRefs"
+          ]
+        },
+        {
+          "name": "scope__purpose",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "scope",
+            "purpose"
+          ]
+        },
+        {
+          "name": "scope__caseStage",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "scope",
+            "caseStage"
+          ]
+        },
+        {
+          "name": "scope__conditionState",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "scope",
+            "conditionState"
+          ]
+        },
+        {
+          "name": "scope__conditionRefs__count",
+          "type": "integer",
+          "arrayCount": [
+            "scope",
+            "conditionRefs"
+          ]
+        },
+        {
+          "name": "scope__effectiveFrom",
+          "type": [
+            "string",
+            "null"
+          ],
+          "path": [
+            "scope",
+            "effectiveFrom"
+          ]
+        },
+        {
+          "name": "scope__effectiveThrough",
+          "type": [
+            "string",
+            "null"
+          ],
+          "path": [
+            "scope",
+            "effectiveThrough"
+          ]
+        },
+        {
+          "name": "scope__serviceFrom",
+          "type": [
+            "string",
+            "null"
+          ],
+          "path": [
+            "scope",
+            "serviceFrom"
+          ]
+        },
+        {
+          "name": "scope__serviceThrough",
+          "type": [
+            "string",
+            "null"
+          ],
+          "path": [
+            "scope",
+            "serviceThrough"
+          ]
+        },
+        {
+          "name": "scope__originalQualification",
+          "type": [
+            "string",
+            "null"
+          ],
+          "path": [
+            "scope",
+            "originalQualification"
+          ]
+        },
+        {
+          "name": "reviewDisposition",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "reviewDisposition"
+          ]
+        },
+        {
+          "name": "operationalTesting",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "operationalTesting"
+          ]
+        },
+        {
+          "name": "operationalTestLimitation",
+          "type": [
+            "string",
+            "null"
+          ],
+          "path": [
+            "operationalTestLimitation"
+          ]
+        },
+        {
+          "name": "reviewedOn",
+          "type": [
+            "string",
+            "null"
+          ],
+          "path": [
+            "reviewedOn"
+          ]
+        }
+      ],
+      "primaryKey": [
+        "id",
+        "revision"
+      ],
+      "foreignKeys": [],
+      "children": [
+        {
+          "table": "assertions__scope__jurisdictionCodes",
+          "path": [
+            "scope",
+            "jurisdictionCodes"
+          ],
+          "ordinal": "ordinal_0",
+          "itemIsObject": false
+        },
+        {
+          "table": "assertions__scope__claimTypes",
+          "path": [
+            "scope",
+            "claimTypes"
+          ],
+          "ordinal": "ordinal_0",
+          "itemIsObject": false
+        },
+        {
+          "table": "assertions__scope__programRefs",
+          "path": [
+            "scope",
+            "programRefs"
+          ],
+          "ordinal": "ordinal_0",
+          "itemIsObject": true
+        },
+        {
+          "table": "assertions__scope__conditionRefs",
+          "path": [
+            "scope",
+            "conditionRefs"
+          ],
+          "ordinal": "ordinal_0",
+          "itemIsObject": true
+        }
+      ]
+    },
+    {
+      "name": "assertions__scope__jurisdictionCodes",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "string"
+        },
+        {
+          "name": "owner_revision",
+          "type": "integer"
+        },
+        {
+          "name": "ordinal_0",
+          "type": "integer"
+        },
+        {
+          "name": "value",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "value"
+          ]
+        }
+      ],
+      "primaryKey": [
+        "owner_id",
+        "owner_revision",
+        "ordinal_0"
+      ],
+      "foreignKeys": [
+        {
+          "columns": [
+            "value"
+          ],
+          "targetTable": "jurisdictions",
+          "targetColumns": [
+            "code"
+          ]
+        }
+      ],
+      "children": [],
+      "parent": {
+        "table": "assertions",
+        "columns": [
+          "owner_id",
+          "owner_revision"
+        ],
+        "targetColumns": [
+          "id",
+          "revision"
+        ]
+      }
+    },
+    {
+      "name": "assertions__scope__claimTypes",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "string"
+        },
+        {
+          "name": "owner_revision",
+          "type": "integer"
+        },
+        {
+          "name": "ordinal_0",
+          "type": "integer"
+        },
+        {
+          "name": "value",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "value"
+          ]
+        }
+      ],
+      "primaryKey": [
+        "owner_id",
+        "owner_revision",
+        "ordinal_0"
+      ],
+      "foreignKeys": [],
+      "children": [],
+      "parent": {
+        "table": "assertions",
+        "columns": [
+          "owner_id",
+          "owner_revision"
+        ],
+        "targetColumns": [
+          "id",
+          "revision"
+        ]
+      }
+    },
+    {
+      "name": "assertions__scope__programRefs",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "string"
+        },
+        {
+          "name": "owner_revision",
+          "type": "integer"
+        },
+        {
+          "name": "ordinal_0",
+          "type": "integer"
+        },
+        {
+          "name": "id",
+          "type": "string",
+          "path": [
+            "id"
+          ]
+        },
+        {
+          "name": "revision",
+          "type": "integer",
+          "path": [
+            "revision"
+          ]
+        }
+      ],
+      "primaryKey": [
+        "owner_id",
+        "owner_revision",
+        "ordinal_0"
+      ],
+      "foreignKeys": [
+        {
+          "columns": [
+            "id",
+            "revision"
+          ],
+          "targetTable": "programs",
+          "targetColumns": [
+            "id",
+            "revision"
+          ]
+        }
+      ],
+      "children": [],
+      "parent": {
+        "table": "assertions",
+        "columns": [
+          "owner_id",
+          "owner_revision"
+        ],
+        "targetColumns": [
+          "id",
+          "revision"
+        ]
+      }
+    },
+    {
+      "name": "assertions__scope__conditionRefs",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "string"
+        },
+        {
+          "name": "owner_revision",
+          "type": "integer"
+        },
+        {
+          "name": "ordinal_0",
+          "type": "integer"
+        },
+        {
+          "name": "id",
+          "type": "string",
+          "path": [
+            "id"
+          ]
+        },
+        {
+          "name": "revision",
+          "type": "integer",
+          "path": [
+            "revision"
+          ]
+        }
+      ],
+      "primaryKey": [
+        "owner_id",
+        "owner_revision",
+        "ordinal_0"
+      ],
+      "foreignKeys": [
+        {
+          "columns": [
+            "id",
+            "revision"
+          ],
+          "targetTable": "assertions",
+          "targetColumns": [
+            "id",
+            "revision"
+          ]
+        }
+      ],
+      "children": [],
+      "parent": {
+        "table": "assertions",
+        "columns": [
+          "owner_id",
+          "owner_revision"
+        ],
+        "targetColumns": [
+          "id",
+          "revision"
+        ]
+      }
+    },
+    {
+      "name": "instructions",
+      "columns": [
+        {
+          "name": "id",
+          "type": "string",
+          "path": [
+            "id"
+          ]
+        },
+        {
+          "name": "revision",
+          "type": "integer",
+          "path": [
+            "revision"
+          ]
+        },
+        {
+          "name": "visibility",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "visibility"
+          ]
+        },
+        {
+          "name": "heading",
+          "type": "string",
+          "path": [
+            "heading"
+          ]
+        },
+        {
+          "name": "summary",
+          "type": [
+            "string",
+            "null"
+          ],
+          "path": [
+            "summary"
+          ]
+        },
+        {
+          "name": "summaryAssertionRefs__count",
+          "type": "integer",
+          "arrayCount": [
+            "summaryAssertionRefs"
+          ]
+        },
+        {
+          "name": "scope__jurisdictionState",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "scope",
+            "jurisdictionState"
+          ]
+        },
+        {
+          "name": "scope__jurisdictionCodes__count",
+          "type": "integer",
+          "arrayCount": [
+            "scope",
+            "jurisdictionCodes"
+          ]
+        },
+        {
+          "name": "scope__claimState",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "scope",
+            "claimState"
+          ]
+        },
+        {
+          "name": "scope__claimTypes__count",
+          "type": "integer",
+          "arrayCount": [
+            "scope",
+            "claimTypes"
+          ]
+        },
+        {
+          "name": "scope__programState",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "scope",
+            "programState"
+          ]
+        },
+        {
+          "name": "scope__programRefs__count",
+          "type": "integer",
+          "arrayCount": [
+            "scope",
+            "programRefs"
+          ]
+        },
+        {
+          "name": "scope__purpose",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "scope",
+            "purpose"
+          ]
+        },
+        {
+          "name": "scope__caseStage",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "scope",
+            "caseStage"
+          ]
+        },
+        {
+          "name": "scope__conditionState",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "scope",
+            "conditionState"
+          ]
+        },
+        {
+          "name": "scope__conditionRefs__count",
+          "type": "integer",
+          "arrayCount": [
+            "scope",
+            "conditionRefs"
+          ]
+        },
+        {
+          "name": "scope__effectiveFrom",
+          "type": [
+            "string",
+            "null"
+          ],
+          "path": [
+            "scope",
+            "effectiveFrom"
+          ]
+        },
+        {
+          "name": "scope__effectiveThrough",
+          "type": [
+            "string",
+            "null"
+          ],
+          "path": [
+            "scope",
+            "effectiveThrough"
+          ]
+        },
+        {
+          "name": "scope__serviceFrom",
+          "type": [
+            "string",
+            "null"
+          ],
+          "path": [
+            "scope",
+            "serviceFrom"
+          ]
+        },
+        {
+          "name": "scope__serviceThrough",
+          "type": [
+            "string",
+            "null"
+          ],
+          "path": [
+            "scope",
+            "serviceThrough"
+          ]
+        },
+        {
+          "name": "scope__originalQualification",
+          "type": [
+            "string",
+            "null"
+          ],
+          "path": [
+            "scope",
+            "originalQualification"
+          ]
+        },
+        {
+          "name": "prerequisiteState",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "prerequisiteState"
+          ]
+        },
+        {
+          "name": "prerequisiteRefs__count",
+          "type": "integer",
+          "arrayCount": [
+            "prerequisiteRefs"
+          ]
+        },
+        {
+          "name": "limitationRefs__count",
+          "type": "integer",
+          "arrayCount": [
+            "limitationRefs"
+          ]
+        },
+        {
+          "name": "blocks__count",
+          "type": "integer",
+          "arrayCount": [
+            "blocks"
+          ]
+        }
+      ],
+      "primaryKey": [
+        "id",
+        "revision"
+      ],
+      "foreignKeys": [],
+      "children": [
+        {
+          "table": "instructions__summaryAssertionRefs",
+          "path": [
+            "summaryAssertionRefs"
+          ],
+          "ordinal": "ordinal_0",
+          "itemIsObject": true
+        },
+        {
+          "table": "instructions__scope__jurisdictionCodes",
+          "path": [
+            "scope",
+            "jurisdictionCodes"
+          ],
+          "ordinal": "ordinal_0",
+          "itemIsObject": false
+        },
+        {
+          "table": "instructions__scope__claimTypes",
+          "path": [
+            "scope",
+            "claimTypes"
+          ],
+          "ordinal": "ordinal_0",
+          "itemIsObject": false
+        },
+        {
+          "table": "instructions__scope__programRefs",
+          "path": [
+            "scope",
+            "programRefs"
+          ],
+          "ordinal": "ordinal_0",
+          "itemIsObject": true
+        },
+        {
+          "table": "instructions__scope__conditionRefs",
+          "path": [
+            "scope",
+            "conditionRefs"
+          ],
+          "ordinal": "ordinal_0",
+          "itemIsObject": true
+        },
+        {
+          "table": "instructions__prerequisiteRefs",
+          "path": [
+            "prerequisiteRefs"
+          ],
+          "ordinal": "ordinal_0",
+          "itemIsObject": true
+        },
+        {
+          "table": "instructions__limitationRefs",
+          "path": [
+            "limitationRefs"
+          ],
+          "ordinal": "ordinal_0",
+          "itemIsObject": true
+        },
+        {
+          "table": "instructions__blocks",
+          "path": [
+            "blocks"
+          ],
+          "ordinal": "ordinal_0",
+          "itemIsObject": true
+        }
+      ]
+    },
+    {
+      "name": "instructions__summaryAssertionRefs",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "string"
+        },
+        {
+          "name": "owner_revision",
+          "type": "integer"
+        },
+        {
+          "name": "ordinal_0",
+          "type": "integer"
+        },
+        {
+          "name": "id",
+          "type": "string",
+          "path": [
+            "id"
+          ]
+        },
+        {
+          "name": "revision",
+          "type": "integer",
+          "path": [
+            "revision"
+          ]
+        }
+      ],
+      "primaryKey": [
+        "owner_id",
+        "owner_revision",
+        "ordinal_0"
+      ],
+      "foreignKeys": [
+        {
+          "columns": [
+            "id",
+            "revision"
+          ],
+          "targetTable": "assertions",
+          "targetColumns": [
+            "id",
+            "revision"
+          ]
+        }
+      ],
+      "children": [],
+      "parent": {
+        "table": "instructions",
+        "columns": [
+          "owner_id",
+          "owner_revision"
+        ],
+        "targetColumns": [
+          "id",
+          "revision"
+        ]
+      }
+    },
+    {
+      "name": "instructions__scope__jurisdictionCodes",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "string"
+        },
+        {
+          "name": "owner_revision",
+          "type": "integer"
+        },
+        {
+          "name": "ordinal_0",
+          "type": "integer"
+        },
+        {
+          "name": "value",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "value"
+          ]
+        }
+      ],
+      "primaryKey": [
+        "owner_id",
+        "owner_revision",
+        "ordinal_0"
+      ],
+      "foreignKeys": [
+        {
+          "columns": [
+            "value"
+          ],
+          "targetTable": "jurisdictions",
+          "targetColumns": [
+            "code"
+          ]
+        }
+      ],
+      "children": [],
+      "parent": {
+        "table": "instructions",
+        "columns": [
+          "owner_id",
+          "owner_revision"
+        ],
+        "targetColumns": [
+          "id",
+          "revision"
+        ]
+      }
+    },
+    {
+      "name": "instructions__scope__claimTypes",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "string"
+        },
+        {
+          "name": "owner_revision",
+          "type": "integer"
+        },
+        {
+          "name": "ordinal_0",
+          "type": "integer"
+        },
+        {
+          "name": "value",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "value"
+          ]
+        }
+      ],
+      "primaryKey": [
+        "owner_id",
+        "owner_revision",
+        "ordinal_0"
+      ],
+      "foreignKeys": [],
+      "children": [],
+      "parent": {
+        "table": "instructions",
+        "columns": [
+          "owner_id",
+          "owner_revision"
+        ],
+        "targetColumns": [
+          "id",
+          "revision"
+        ]
+      }
+    },
+    {
+      "name": "instructions__scope__programRefs",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "string"
+        },
+        {
+          "name": "owner_revision",
+          "type": "integer"
+        },
+        {
+          "name": "ordinal_0",
+          "type": "integer"
+        },
+        {
+          "name": "id",
+          "type": "string",
+          "path": [
+            "id"
+          ]
+        },
+        {
+          "name": "revision",
+          "type": "integer",
+          "path": [
+            "revision"
+          ]
+        }
+      ],
+      "primaryKey": [
+        "owner_id",
+        "owner_revision",
+        "ordinal_0"
+      ],
+      "foreignKeys": [
+        {
+          "columns": [
+            "id",
+            "revision"
+          ],
+          "targetTable": "programs",
+          "targetColumns": [
+            "id",
+            "revision"
+          ]
+        }
+      ],
+      "children": [],
+      "parent": {
+        "table": "instructions",
+        "columns": [
+          "owner_id",
+          "owner_revision"
+        ],
+        "targetColumns": [
+          "id",
+          "revision"
+        ]
+      }
+    },
+    {
+      "name": "instructions__scope__conditionRefs",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "string"
+        },
+        {
+          "name": "owner_revision",
+          "type": "integer"
+        },
+        {
+          "name": "ordinal_0",
+          "type": "integer"
+        },
+        {
+          "name": "id",
+          "type": "string",
+          "path": [
+            "id"
+          ]
+        },
+        {
+          "name": "revision",
+          "type": "integer",
+          "path": [
+            "revision"
+          ]
+        }
+      ],
+      "primaryKey": [
+        "owner_id",
+        "owner_revision",
+        "ordinal_0"
+      ],
+      "foreignKeys": [
+        {
+          "columns": [
+            "id",
+            "revision"
+          ],
+          "targetTable": "assertions",
+          "targetColumns": [
+            "id",
+            "revision"
+          ]
+        }
+      ],
+      "children": [],
+      "parent": {
+        "table": "instructions",
+        "columns": [
+          "owner_id",
+          "owner_revision"
+        ],
+        "targetColumns": [
+          "id",
+          "revision"
+        ]
+      }
+    },
+    {
+      "name": "instructions__prerequisiteRefs",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "string"
+        },
+        {
+          "name": "owner_revision",
+          "type": "integer"
+        },
+        {
+          "name": "ordinal_0",
+          "type": "integer"
+        },
+        {
+          "name": "id",
+          "type": "string",
+          "path": [
+            "id"
+          ]
+        },
+        {
+          "name": "revision",
+          "type": "integer",
+          "path": [
+            "revision"
+          ]
+        }
+      ],
+      "primaryKey": [
+        "owner_id",
+        "owner_revision",
+        "ordinal_0"
+      ],
+      "foreignKeys": [
+        {
+          "columns": [
+            "id",
+            "revision"
+          ],
+          "targetTable": "assertions",
+          "targetColumns": [
+            "id",
+            "revision"
+          ]
+        }
+      ],
+      "children": [],
+      "parent": {
+        "table": "instructions",
+        "columns": [
+          "owner_id",
+          "owner_revision"
+        ],
+        "targetColumns": [
+          "id",
+          "revision"
+        ]
+      }
+    },
+    {
+      "name": "instructions__limitationRefs",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "string"
+        },
+        {
+          "name": "owner_revision",
+          "type": "integer"
+        },
+        {
+          "name": "ordinal_0",
+          "type": "integer"
+        },
+        {
+          "name": "id",
+          "type": "string",
+          "path": [
+            "id"
+          ]
+        },
+        {
+          "name": "revision",
+          "type": "integer",
+          "path": [
+            "revision"
+          ]
+        }
+      ],
+      "primaryKey": [
+        "owner_id",
+        "owner_revision",
+        "ordinal_0"
+      ],
+      "foreignKeys": [
+        {
+          "columns": [
+            "id",
+            "revision"
+          ],
+          "targetTable": "assertions",
+          "targetColumns": [
+            "id",
+            "revision"
+          ]
+        }
+      ],
+      "children": [],
+      "parent": {
+        "table": "instructions",
+        "columns": [
+          "owner_id",
+          "owner_revision"
+        ],
+        "targetColumns": [
+          "id",
+          "revision"
+        ]
+      }
+    },
+    {
+      "name": "instructions__blocks",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "string"
+        },
+        {
+          "name": "owner_revision",
+          "type": "integer"
+        },
+        {
+          "name": "ordinal_0",
+          "type": "integer"
+        },
+        {
+          "name": "kind",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "kind"
+          ]
+        },
+        {
+          "name": "heading",
+          "type": [
+            "string",
+            "null"
+          ],
+          "path": [
+            "heading"
+          ]
+        },
+        {
+          "name": "text",
+          "type": [
+            "string",
+            "null"
+          ],
+          "path": [
+            "text"
+          ]
+        },
+        {
+          "name": "assertionRefs__count",
+          "type": "integer",
+          "arrayCount": [
+            "assertionRefs"
+          ]
+        },
+        {
+          "name": "steps__count",
+          "type": "integer",
+          "arrayCount": [
+            "steps"
+          ]
+        },
+        {
+          "name": "contactRef__id",
+          "type": "string",
+          "path": [
+            "contactRef",
+            "id"
+          ],
+          "nullableParent": [
+            "contactRef"
+          ]
+        },
+        {
+          "name": "contactRef__revision",
+          "type": "integer",
+          "path": [
+            "contactRef",
+            "revision"
+          ],
+          "nullableParent": [
+            "contactRef"
+          ]
+        },
+        {
+          "name": "channelRef__id",
+          "type": "string",
+          "path": [
+            "channelRef",
+            "id"
+          ],
+          "nullableParent": [
+            "channelRef"
+          ]
+        },
+        {
+          "name": "channelRef__revision",
+          "type": "integer",
+          "path": [
+            "channelRef",
+            "revision"
+          ],
+          "nullableParent": [
+            "channelRef"
+          ]
+        }
+      ],
+      "primaryKey": [
+        "owner_id",
+        "owner_revision",
+        "ordinal_0"
+      ],
+      "foreignKeys": [
+        {
+          "columns": [
+            "contactRef__id",
+            "contactRef__revision"
+          ],
+          "targetTable": "contacts",
+          "targetColumns": [
+            "id",
+            "revision"
+          ]
+        },
+        {
+          "columns": [
+            "channelRef__id",
+            "channelRef__revision"
+          ],
+          "targetTable": "channels",
+          "targetColumns": [
+            "id",
+            "revision"
+          ]
+        }
+      ],
+      "children": [
+        {
+          "table": "instructions__blocks__assertionRefs",
+          "path": [
+            "assertionRefs"
+          ],
+          "ordinal": "ordinal_1",
+          "itemIsObject": true
+        },
+        {
+          "table": "instructions__blocks__steps",
+          "path": [
+            "steps"
+          ],
+          "ordinal": "ordinal_1",
+          "itemIsObject": true
+        }
+      ],
+      "parent": {
+        "table": "instructions",
+        "columns": [
+          "owner_id",
+          "owner_revision"
+        ],
+        "targetColumns": [
+          "id",
+          "revision"
+        ]
+      }
+    },
+    {
+      "name": "instructions__blocks__assertionRefs",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "string"
+        },
+        {
+          "name": "owner_revision",
+          "type": "integer"
+        },
+        {
+          "name": "ordinal_0",
+          "type": "integer"
+        },
+        {
+          "name": "ordinal_1",
+          "type": "integer"
+        },
+        {
+          "name": "id",
+          "type": "string",
+          "path": [
+            "id"
+          ]
+        },
+        {
+          "name": "revision",
+          "type": "integer",
+          "path": [
+            "revision"
+          ]
+        }
+      ],
+      "primaryKey": [
+        "owner_id",
+        "owner_revision",
+        "ordinal_0",
+        "ordinal_1"
+      ],
+      "foreignKeys": [
+        {
+          "columns": [
+            "id",
+            "revision"
+          ],
+          "targetTable": "assertions",
+          "targetColumns": [
+            "id",
+            "revision"
+          ]
+        }
+      ],
+      "children": [],
+      "parent": {
+        "table": "instructions__blocks",
+        "columns": [
+          "owner_id",
+          "owner_revision",
+          "ordinal_0"
+        ],
+        "targetColumns": [
+          "owner_id",
+          "owner_revision",
+          "ordinal_0"
+        ]
+      }
+    },
+    {
+      "name": "instructions__blocks__steps",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "string"
+        },
+        {
+          "name": "owner_revision",
+          "type": "integer"
+        },
+        {
+          "name": "ordinal_0",
+          "type": "integer"
+        },
+        {
+          "name": "ordinal_1",
+          "type": "integer"
+        },
+        {
+          "name": "text",
+          "type": "string",
+          "path": [
+            "text"
+          ]
+        },
+        {
+          "name": "assertionRefs__count",
+          "type": "integer",
+          "arrayCount": [
+            "assertionRefs"
+          ]
+        }
+      ],
+      "primaryKey": [
+        "owner_id",
+        "owner_revision",
+        "ordinal_0",
+        "ordinal_1"
+      ],
+      "foreignKeys": [],
+      "children": [
+        {
+          "table": "instructions__blocks__steps__assertionRefs",
+          "path": [
+            "assertionRefs"
+          ],
+          "ordinal": "ordinal_2",
+          "itemIsObject": true
+        }
+      ],
+      "parent": {
+        "table": "instructions__blocks",
+        "columns": [
+          "owner_id",
+          "owner_revision",
+          "ordinal_0"
+        ],
+        "targetColumns": [
+          "owner_id",
+          "owner_revision",
+          "ordinal_0"
+        ]
+      }
+    },
+    {
+      "name": "instructions__blocks__steps__assertionRefs",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "string"
+        },
+        {
+          "name": "owner_revision",
+          "type": "integer"
+        },
+        {
+          "name": "ordinal_0",
+          "type": "integer"
+        },
+        {
+          "name": "ordinal_1",
+          "type": "integer"
+        },
+        {
+          "name": "ordinal_2",
+          "type": "integer"
+        },
+        {
+          "name": "id",
+          "type": "string",
+          "path": [
+            "id"
+          ]
+        },
+        {
+          "name": "revision",
+          "type": "integer",
+          "path": [
+            "revision"
+          ]
+        }
+      ],
+      "primaryKey": [
+        "owner_id",
+        "owner_revision",
+        "ordinal_0",
+        "ordinal_1",
+        "ordinal_2"
+      ],
+      "foreignKeys": [
+        {
+          "columns": [
+            "id",
+            "revision"
+          ],
+          "targetTable": "assertions",
+          "targetColumns": [
+            "id",
+            "revision"
+          ]
+        }
+      ],
+      "children": [],
+      "parent": {
+        "table": "instructions__blocks__steps",
+        "columns": [
+          "owner_id",
+          "owner_revision",
+          "ordinal_0",
+          "ordinal_1"
+        ],
+        "targetColumns": [
+          "owner_id",
+          "owner_revision",
+          "ordinal_0",
+          "ordinal_1"
+        ]
+      }
+    },
+    {
+      "name": "contacts",
+      "columns": [
+        {
+          "name": "id",
+          "type": "string",
+          "path": [
+            "id"
+          ]
+        },
+        {
+          "name": "revision",
+          "type": "integer",
+          "path": [
+            "revision"
+          ]
+        },
+        {
+          "name": "visibility",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "visibility"
+          ]
+        },
+        {
+          "name": "recipientLabel",
+          "type": [
+            "string",
+            "null"
+          ],
+          "path": [
+            "recipientLabel"
+          ]
+        },
+        {
+          "name": "recipientState",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "recipientState"
+          ]
+        },
+        {
+          "name": "role",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "role"
+          ]
+        },
+        {
+          "name": "scope__jurisdictionState",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "scope",
+            "jurisdictionState"
+          ]
+        },
+        {
+          "name": "scope__jurisdictionCodes__count",
+          "type": "integer",
+          "arrayCount": [
+            "scope",
+            "jurisdictionCodes"
+          ]
+        },
+        {
+          "name": "scope__claimState",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "scope",
+            "claimState"
+          ]
+        },
+        {
+          "name": "scope__claimTypes__count",
+          "type": "integer",
+          "arrayCount": [
+            "scope",
+            "claimTypes"
+          ]
+        },
+        {
+          "name": "scope__programState",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "scope",
+            "programState"
+          ]
+        },
+        {
+          "name": "scope__programRefs__count",
+          "type": "integer",
+          "arrayCount": [
+            "scope",
+            "programRefs"
+          ]
+        },
+        {
+          "name": "scope__purpose",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "scope",
+            "purpose"
+          ]
+        },
+        {
+          "name": "scope__caseStage",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "scope",
+            "caseStage"
+          ]
+        },
+        {
+          "name": "scope__conditionState",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "scope",
+            "conditionState"
+          ]
+        },
+        {
+          "name": "scope__conditionRefs__count",
+          "type": "integer",
+          "arrayCount": [
+            "scope",
+            "conditionRefs"
+          ]
+        },
+        {
+          "name": "scope__effectiveFrom",
+          "type": [
+            "string",
+            "null"
+          ],
+          "path": [
+            "scope",
+            "effectiveFrom"
+          ]
+        },
+        {
+          "name": "scope__effectiveThrough",
+          "type": [
+            "string",
+            "null"
+          ],
+          "path": [
+            "scope",
+            "effectiveThrough"
+          ]
+        },
+        {
+          "name": "scope__serviceFrom",
+          "type": [
+            "string",
+            "null"
+          ],
+          "path": [
+            "scope",
+            "serviceFrom"
+          ]
+        },
+        {
+          "name": "scope__serviceThrough",
+          "type": [
+            "string",
+            "null"
+          ],
+          "path": [
+            "scope",
+            "serviceThrough"
+          ]
+        },
+        {
+          "name": "scope__originalQualification",
+          "type": [
+            "string",
+            "null"
+          ],
+          "path": [
+            "scope",
+            "originalQualification"
+          ]
+        },
+        {
+          "name": "assertionRefs__count",
+          "type": "integer",
+          "arrayCount": [
+            "assertionRefs"
+          ]
+        },
+        {
+          "name": "channels__count",
+          "type": "integer",
+          "arrayCount": [
+            "channels"
+          ]
+        },
+        {
+          "name": "limitationRefs__count",
+          "type": "integer",
+          "arrayCount": [
+            "limitationRefs"
+          ]
+        }
+      ],
+      "primaryKey": [
+        "id",
+        "revision"
+      ],
+      "foreignKeys": [],
+      "children": [
+        {
+          "table": "contacts__scope__jurisdictionCodes",
+          "path": [
+            "scope",
+            "jurisdictionCodes"
+          ],
+          "ordinal": "ordinal_0",
+          "itemIsObject": false
+        },
+        {
+          "table": "contacts__scope__claimTypes",
+          "path": [
+            "scope",
+            "claimTypes"
+          ],
+          "ordinal": "ordinal_0",
+          "itemIsObject": false
+        },
+        {
+          "table": "contacts__scope__programRefs",
+          "path": [
+            "scope",
+            "programRefs"
+          ],
+          "ordinal": "ordinal_0",
+          "itemIsObject": true
+        },
+        {
+          "table": "contacts__scope__conditionRefs",
+          "path": [
+            "scope",
+            "conditionRefs"
+          ],
+          "ordinal": "ordinal_0",
+          "itemIsObject": true
+        },
+        {
+          "table": "contacts__assertionRefs",
+          "path": [
+            "assertionRefs"
+          ],
+          "ordinal": "ordinal_0",
+          "itemIsObject": true
+        },
+        {
+          "table": "contacts__channels",
+          "path": [
+            "channels"
+          ],
+          "ordinal": "ordinal_0",
+          "itemIsObject": true
+        },
+        {
+          "table": "contacts__limitationRefs",
+          "path": [
+            "limitationRefs"
+          ],
+          "ordinal": "ordinal_0",
+          "itemIsObject": true
+        }
+      ]
+    },
+    {
+      "name": "contacts__scope__jurisdictionCodes",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "string"
+        },
+        {
+          "name": "owner_revision",
+          "type": "integer"
+        },
+        {
+          "name": "ordinal_0",
+          "type": "integer"
+        },
+        {
+          "name": "value",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "value"
+          ]
+        }
+      ],
+      "primaryKey": [
+        "owner_id",
+        "owner_revision",
+        "ordinal_0"
+      ],
+      "foreignKeys": [
+        {
+          "columns": [
+            "value"
+          ],
+          "targetTable": "jurisdictions",
+          "targetColumns": [
+            "code"
+          ]
+        }
+      ],
+      "children": [],
+      "parent": {
+        "table": "contacts",
+        "columns": [
+          "owner_id",
+          "owner_revision"
+        ],
+        "targetColumns": [
+          "id",
+          "revision"
+        ]
+      }
+    },
+    {
+      "name": "contacts__scope__claimTypes",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "string"
+        },
+        {
+          "name": "owner_revision",
+          "type": "integer"
+        },
+        {
+          "name": "ordinal_0",
+          "type": "integer"
+        },
+        {
+          "name": "value",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "value"
+          ]
+        }
+      ],
+      "primaryKey": [
+        "owner_id",
+        "owner_revision",
+        "ordinal_0"
+      ],
+      "foreignKeys": [],
+      "children": [],
+      "parent": {
+        "table": "contacts",
+        "columns": [
+          "owner_id",
+          "owner_revision"
+        ],
+        "targetColumns": [
+          "id",
+          "revision"
+        ]
+      }
+    },
+    {
+      "name": "contacts__scope__programRefs",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "string"
+        },
+        {
+          "name": "owner_revision",
+          "type": "integer"
+        },
+        {
+          "name": "ordinal_0",
+          "type": "integer"
+        },
+        {
+          "name": "id",
+          "type": "string",
+          "path": [
+            "id"
+          ]
+        },
+        {
+          "name": "revision",
+          "type": "integer",
+          "path": [
+            "revision"
+          ]
+        }
+      ],
+      "primaryKey": [
+        "owner_id",
+        "owner_revision",
+        "ordinal_0"
+      ],
+      "foreignKeys": [
+        {
+          "columns": [
+            "id",
+            "revision"
+          ],
+          "targetTable": "programs",
+          "targetColumns": [
+            "id",
+            "revision"
+          ]
+        }
+      ],
+      "children": [],
+      "parent": {
+        "table": "contacts",
+        "columns": [
+          "owner_id",
+          "owner_revision"
+        ],
+        "targetColumns": [
+          "id",
+          "revision"
+        ]
+      }
+    },
+    {
+      "name": "contacts__scope__conditionRefs",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "string"
+        },
+        {
+          "name": "owner_revision",
+          "type": "integer"
+        },
+        {
+          "name": "ordinal_0",
+          "type": "integer"
+        },
+        {
+          "name": "id",
+          "type": "string",
+          "path": [
+            "id"
+          ]
+        },
+        {
+          "name": "revision",
+          "type": "integer",
+          "path": [
+            "revision"
+          ]
+        }
+      ],
+      "primaryKey": [
+        "owner_id",
+        "owner_revision",
+        "ordinal_0"
+      ],
+      "foreignKeys": [
+        {
+          "columns": [
+            "id",
+            "revision"
+          ],
+          "targetTable": "assertions",
+          "targetColumns": [
+            "id",
+            "revision"
+          ]
+        }
+      ],
+      "children": [],
+      "parent": {
+        "table": "contacts",
+        "columns": [
+          "owner_id",
+          "owner_revision"
+        ],
+        "targetColumns": [
+          "id",
+          "revision"
+        ]
+      }
+    },
+    {
+      "name": "contacts__assertionRefs",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "string"
+        },
+        {
+          "name": "owner_revision",
+          "type": "integer"
+        },
+        {
+          "name": "ordinal_0",
+          "type": "integer"
+        },
+        {
+          "name": "id",
+          "type": "string",
+          "path": [
+            "id"
+          ]
+        },
+        {
+          "name": "revision",
+          "type": "integer",
+          "path": [
+            "revision"
+          ]
+        }
+      ],
+      "primaryKey": [
+        "owner_id",
+        "owner_revision",
+        "ordinal_0"
+      ],
+      "foreignKeys": [
+        {
+          "columns": [
+            "id",
+            "revision"
+          ],
+          "targetTable": "assertions",
+          "targetColumns": [
+            "id",
+            "revision"
+          ]
+        }
+      ],
+      "children": [],
+      "parent": {
+        "table": "contacts",
+        "columns": [
+          "owner_id",
+          "owner_revision"
+        ],
+        "targetColumns": [
+          "id",
+          "revision"
+        ]
+      }
+    },
+    {
+      "name": "contacts__channels",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "string"
+        },
+        {
+          "name": "owner_revision",
+          "type": "integer"
+        },
+        {
+          "name": "ordinal_0",
+          "type": "integer"
+        },
+        {
+          "name": "channelRef__id",
+          "type": "string",
+          "path": [
+            "channelRef",
+            "id"
+          ]
+        },
+        {
+          "name": "channelRef__revision",
+          "type": "integer",
+          "path": [
+            "channelRef",
+            "revision"
+          ]
+        },
+        {
+          "name": "assertionRefs__count",
+          "type": "integer",
+          "arrayCount": [
+            "assertionRefs"
+          ]
+        }
+      ],
+      "primaryKey": [
+        "owner_id",
+        "owner_revision",
+        "ordinal_0"
+      ],
+      "foreignKeys": [
+        {
+          "columns": [
+            "channelRef__id",
+            "channelRef__revision"
+          ],
+          "targetTable": "channels",
+          "targetColumns": [
+            "id",
+            "revision"
+          ]
+        }
+      ],
+      "children": [
+        {
+          "table": "contacts__channels__assertionRefs",
+          "path": [
+            "assertionRefs"
+          ],
+          "ordinal": "ordinal_1",
+          "itemIsObject": true
+        }
+      ],
+      "parent": {
+        "table": "contacts",
+        "columns": [
+          "owner_id",
+          "owner_revision"
+        ],
+        "targetColumns": [
+          "id",
+          "revision"
+        ]
+      }
+    },
+    {
+      "name": "contacts__channels__assertionRefs",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "string"
+        },
+        {
+          "name": "owner_revision",
+          "type": "integer"
+        },
+        {
+          "name": "ordinal_0",
+          "type": "integer"
+        },
+        {
+          "name": "ordinal_1",
+          "type": "integer"
+        },
+        {
+          "name": "id",
+          "type": "string",
+          "path": [
+            "id"
+          ]
+        },
+        {
+          "name": "revision",
+          "type": "integer",
+          "path": [
+            "revision"
+          ]
+        }
+      ],
+      "primaryKey": [
+        "owner_id",
+        "owner_revision",
+        "ordinal_0",
+        "ordinal_1"
+      ],
+      "foreignKeys": [
+        {
+          "columns": [
+            "id",
+            "revision"
+          ],
+          "targetTable": "assertions",
+          "targetColumns": [
+            "id",
+            "revision"
+          ]
+        }
+      ],
+      "children": [],
+      "parent": {
+        "table": "contacts__channels",
+        "columns": [
+          "owner_id",
+          "owner_revision",
+          "ordinal_0"
+        ],
+        "targetColumns": [
+          "owner_id",
+          "owner_revision",
+          "ordinal_0"
+        ]
+      }
+    },
+    {
+      "name": "contacts__limitationRefs",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "string"
+        },
+        {
+          "name": "owner_revision",
+          "type": "integer"
+        },
+        {
+          "name": "ordinal_0",
+          "type": "integer"
+        },
+        {
+          "name": "id",
+          "type": "string",
+          "path": [
+            "id"
+          ]
+        },
+        {
+          "name": "revision",
+          "type": "integer",
+          "path": [
+            "revision"
+          ]
+        }
+      ],
+      "primaryKey": [
+        "owner_id",
+        "owner_revision",
+        "ordinal_0"
+      ],
+      "foreignKeys": [
+        {
+          "columns": [
+            "id",
+            "revision"
+          ],
+          "targetTable": "assertions",
+          "targetColumns": [
+            "id",
+            "revision"
+          ]
+        }
+      ],
+      "children": [],
+      "parent": {
+        "table": "contacts",
+        "columns": [
+          "owner_id",
+          "owner_revision"
+        ],
+        "targetColumns": [
+          "id",
+          "revision"
+        ]
+      }
+    },
+    {
+      "name": "channels",
+      "columns": [
+        {
+          "name": "id",
+          "type": "string",
+          "path": [
+            "id"
+          ]
+        },
+        {
+          "name": "revision",
+          "type": "integer",
+          "path": [
+            "revision"
+          ]
+        },
+        {
+          "name": "visibility",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "visibility"
+          ]
+        },
+        {
+          "name": "kind",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "kind"
+          ]
+        },
+        {
+          "name": "valueState",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "valueState"
+          ]
+        },
+        {
+          "name": "value",
+          "type": [
+            "string",
+            "null"
+          ],
+          "path": [
+            "value"
+          ]
+        },
+        {
+          "name": "addressLines__count",
+          "type": "integer",
+          "arrayCount": [
+            "addressLines"
+          ]
+        },
+        {
+          "name": "scope__jurisdictionState",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "scope",
+            "jurisdictionState"
+          ]
+        },
+        {
+          "name": "scope__jurisdictionCodes__count",
+          "type": "integer",
+          "arrayCount": [
+            "scope",
+            "jurisdictionCodes"
+          ]
+        },
+        {
+          "name": "scope__claimState",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "scope",
+            "claimState"
+          ]
+        },
+        {
+          "name": "scope__claimTypes__count",
+          "type": "integer",
+          "arrayCount": [
+            "scope",
+            "claimTypes"
+          ]
+        },
+        {
+          "name": "scope__programState",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "scope",
+            "programState"
+          ]
+        },
+        {
+          "name": "scope__programRefs__count",
+          "type": "integer",
+          "arrayCount": [
+            "scope",
+            "programRefs"
+          ]
+        },
+        {
+          "name": "scope__purpose",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "scope",
+            "purpose"
+          ]
+        },
+        {
+          "name": "scope__caseStage",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "scope",
+            "caseStage"
+          ]
+        },
+        {
+          "name": "scope__conditionState",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "scope",
+            "conditionState"
+          ]
+        },
+        {
+          "name": "scope__conditionRefs__count",
+          "type": "integer",
+          "arrayCount": [
+            "scope",
+            "conditionRefs"
+          ]
+        },
+        {
+          "name": "scope__effectiveFrom",
+          "type": [
+            "string",
+            "null"
+          ],
+          "path": [
+            "scope",
+            "effectiveFrom"
+          ]
+        },
+        {
+          "name": "scope__effectiveThrough",
+          "type": [
+            "string",
+            "null"
+          ],
+          "path": [
+            "scope",
+            "effectiveThrough"
+          ]
+        },
+        {
+          "name": "scope__serviceFrom",
+          "type": [
+            "string",
+            "null"
+          ],
+          "path": [
+            "scope",
+            "serviceFrom"
+          ]
+        },
+        {
+          "name": "scope__serviceThrough",
+          "type": [
+            "string",
+            "null"
+          ],
+          "path": [
+            "scope",
+            "serviceThrough"
+          ]
+        },
+        {
+          "name": "scope__originalQualification",
+          "type": [
+            "string",
+            "null"
+          ],
+          "path": [
+            "scope",
+            "originalQualification"
+          ]
+        },
+        {
+          "name": "assertionRefs__count",
+          "type": "integer",
+          "arrayCount": [
+            "assertionRefs"
+          ]
+        }
+      ],
+      "primaryKey": [
+        "id",
+        "revision"
+      ],
+      "foreignKeys": [],
+      "children": [
+        {
+          "table": "channels__addressLines",
+          "path": [
+            "addressLines"
+          ],
+          "ordinal": "ordinal_0",
+          "itemIsObject": false
+        },
+        {
+          "table": "channels__scope__jurisdictionCodes",
+          "path": [
+            "scope",
+            "jurisdictionCodes"
+          ],
+          "ordinal": "ordinal_0",
+          "itemIsObject": false
+        },
+        {
+          "table": "channels__scope__claimTypes",
+          "path": [
+            "scope",
+            "claimTypes"
+          ],
+          "ordinal": "ordinal_0",
+          "itemIsObject": false
+        },
+        {
+          "table": "channels__scope__programRefs",
+          "path": [
+            "scope",
+            "programRefs"
+          ],
+          "ordinal": "ordinal_0",
+          "itemIsObject": true
+        },
+        {
+          "table": "channels__scope__conditionRefs",
+          "path": [
+            "scope",
+            "conditionRefs"
+          ],
+          "ordinal": "ordinal_0",
+          "itemIsObject": true
+        },
+        {
+          "table": "channels__assertionRefs",
+          "path": [
+            "assertionRefs"
+          ],
+          "ordinal": "ordinal_0",
+          "itemIsObject": true
+        }
+      ]
+    },
+    {
+      "name": "channels__addressLines",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "string"
+        },
+        {
+          "name": "owner_revision",
+          "type": "integer"
+        },
+        {
+          "name": "ordinal_0",
+          "type": "integer"
+        },
+        {
+          "name": "value",
+          "type": "string",
+          "path": [
+            "value"
+          ]
+        }
+      ],
+      "primaryKey": [
+        "owner_id",
+        "owner_revision",
+        "ordinal_0"
+      ],
+      "foreignKeys": [],
+      "children": [],
+      "parent": {
+        "table": "channels",
+        "columns": [
+          "owner_id",
+          "owner_revision"
+        ],
+        "targetColumns": [
+          "id",
+          "revision"
+        ]
+      }
+    },
+    {
+      "name": "channels__scope__jurisdictionCodes",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "string"
+        },
+        {
+          "name": "owner_revision",
+          "type": "integer"
+        },
+        {
+          "name": "ordinal_0",
+          "type": "integer"
+        },
+        {
+          "name": "value",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "value"
+          ]
+        }
+      ],
+      "primaryKey": [
+        "owner_id",
+        "owner_revision",
+        "ordinal_0"
+      ],
+      "foreignKeys": [
+        {
+          "columns": [
+            "value"
+          ],
+          "targetTable": "jurisdictions",
+          "targetColumns": [
+            "code"
+          ]
+        }
+      ],
+      "children": [],
+      "parent": {
+        "table": "channels",
+        "columns": [
+          "owner_id",
+          "owner_revision"
+        ],
+        "targetColumns": [
+          "id",
+          "revision"
+        ]
+      }
+    },
+    {
+      "name": "channels__scope__claimTypes",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "string"
+        },
+        {
+          "name": "owner_revision",
+          "type": "integer"
+        },
+        {
+          "name": "ordinal_0",
+          "type": "integer"
+        },
+        {
+          "name": "value",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "value"
+          ]
+        }
+      ],
+      "primaryKey": [
+        "owner_id",
+        "owner_revision",
+        "ordinal_0"
+      ],
+      "foreignKeys": [],
+      "children": [],
+      "parent": {
+        "table": "channels",
+        "columns": [
+          "owner_id",
+          "owner_revision"
+        ],
+        "targetColumns": [
+          "id",
+          "revision"
+        ]
+      }
+    },
+    {
+      "name": "channels__scope__programRefs",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "string"
+        },
+        {
+          "name": "owner_revision",
+          "type": "integer"
+        },
+        {
+          "name": "ordinal_0",
+          "type": "integer"
+        },
+        {
+          "name": "id",
+          "type": "string",
+          "path": [
+            "id"
+          ]
+        },
+        {
+          "name": "revision",
+          "type": "integer",
+          "path": [
+            "revision"
+          ]
+        }
+      ],
+      "primaryKey": [
+        "owner_id",
+        "owner_revision",
+        "ordinal_0"
+      ],
+      "foreignKeys": [
+        {
+          "columns": [
+            "id",
+            "revision"
+          ],
+          "targetTable": "programs",
+          "targetColumns": [
+            "id",
+            "revision"
+          ]
+        }
+      ],
+      "children": [],
+      "parent": {
+        "table": "channels",
+        "columns": [
+          "owner_id",
+          "owner_revision"
+        ],
+        "targetColumns": [
+          "id",
+          "revision"
+        ]
+      }
+    },
+    {
+      "name": "channels__scope__conditionRefs",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "string"
+        },
+        {
+          "name": "owner_revision",
+          "type": "integer"
+        },
+        {
+          "name": "ordinal_0",
+          "type": "integer"
+        },
+        {
+          "name": "id",
+          "type": "string",
+          "path": [
+            "id"
+          ]
+        },
+        {
+          "name": "revision",
+          "type": "integer",
+          "path": [
+            "revision"
+          ]
+        }
+      ],
+      "primaryKey": [
+        "owner_id",
+        "owner_revision",
+        "ordinal_0"
+      ],
+      "foreignKeys": [
+        {
+          "columns": [
+            "id",
+            "revision"
+          ],
+          "targetTable": "assertions",
+          "targetColumns": [
+            "id",
+            "revision"
+          ]
+        }
+      ],
+      "children": [],
+      "parent": {
+        "table": "channels",
+        "columns": [
+          "owner_id",
+          "owner_revision"
+        ],
+        "targetColumns": [
+          "id",
+          "revision"
+        ]
+      }
+    },
+    {
+      "name": "channels__assertionRefs",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "string"
+        },
+        {
+          "name": "owner_revision",
+          "type": "integer"
+        },
+        {
+          "name": "ordinal_0",
+          "type": "integer"
+        },
+        {
+          "name": "id",
+          "type": "string",
+          "path": [
+            "id"
+          ]
+        },
+        {
+          "name": "revision",
+          "type": "integer",
+          "path": [
+            "revision"
+          ]
+        }
+      ],
+      "primaryKey": [
+        "owner_id",
+        "owner_revision",
+        "ordinal_0"
+      ],
+      "foreignKeys": [
+        {
+          "columns": [
+            "id",
+            "revision"
+          ],
+          "targetTable": "assertions",
+          "targetColumns": [
+            "id",
+            "revision"
+          ]
+        }
+      ],
+      "children": [],
+      "parent": {
+        "table": "channels",
+        "columns": [
+          "owner_id",
+          "owner_revision"
+        ],
+        "targetColumns": [
+          "id",
+          "revision"
+        ]
+      }
+    },
+    {
+      "name": "routes",
+      "columns": [
+        {
+          "name": "id",
+          "type": "string",
+          "path": [
+            "id"
+          ]
+        },
+        {
+          "name": "revision",
+          "type": "integer",
+          "path": [
+            "revision"
+          ]
+        },
+        {
+          "name": "visibility",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "visibility"
+          ]
+        },
+        {
+          "name": "label",
+          "type": "string",
+          "path": [
+            "label"
+          ]
+        },
+        {
+          "name": "scope__jurisdictionState",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "scope",
+            "jurisdictionState"
+          ]
+        },
+        {
+          "name": "scope__jurisdictionCodes__count",
+          "type": "integer",
+          "arrayCount": [
+            "scope",
+            "jurisdictionCodes"
+          ]
+        },
+        {
+          "name": "scope__claimState",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "scope",
+            "claimState"
+          ]
+        },
+        {
+          "name": "scope__claimTypes__count",
+          "type": "integer",
+          "arrayCount": [
+            "scope",
+            "claimTypes"
+          ]
+        },
+        {
+          "name": "scope__programState",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "scope",
+            "programState"
+          ]
+        },
+        {
+          "name": "scope__programRefs__count",
+          "type": "integer",
+          "arrayCount": [
+            "scope",
+            "programRefs"
+          ]
+        },
+        {
+          "name": "scope__purpose",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "scope",
+            "purpose"
+          ]
+        },
+        {
+          "name": "scope__caseStage",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "scope",
+            "caseStage"
+          ]
+        },
+        {
+          "name": "scope__conditionState",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "scope",
+            "conditionState"
+          ]
+        },
+        {
+          "name": "scope__conditionRefs__count",
+          "type": "integer",
+          "arrayCount": [
+            "scope",
+            "conditionRefs"
+          ]
+        },
+        {
+          "name": "scope__effectiveFrom",
+          "type": [
+            "string",
+            "null"
+          ],
+          "path": [
+            "scope",
+            "effectiveFrom"
+          ]
+        },
+        {
+          "name": "scope__effectiveThrough",
+          "type": [
+            "string",
+            "null"
+          ],
+          "path": [
+            "scope",
+            "effectiveThrough"
+          ]
+        },
+        {
+          "name": "scope__serviceFrom",
+          "type": [
+            "string",
+            "null"
+          ],
+          "path": [
+            "scope",
+            "serviceFrom"
+          ]
+        },
+        {
+          "name": "scope__serviceThrough",
+          "type": [
+            "string",
+            "null"
+          ],
+          "path": [
+            "scope",
+            "serviceThrough"
+          ]
+        },
+        {
+          "name": "scope__originalQualification",
+          "type": [
+            "string",
+            "null"
+          ],
+          "path": [
+            "scope",
+            "originalQualification"
+          ]
+        },
+        {
+          "name": "disposition",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "disposition"
+          ]
+        },
+        {
+          "name": "heldReason",
+          "type": [
+            "string",
+            "null"
+          ],
+          "path": [
+            "heldReason"
+          ]
+        },
+        {
+          "name": "instructionRefs__count",
+          "type": "integer",
+          "arrayCount": [
+            "instructionRefs"
+          ]
+        },
+        {
+          "name": "contactRefs__count",
+          "type": "integer",
+          "arrayCount": [
+            "contactRefs"
+          ]
+        },
+        {
+          "name": "assertionRefs__count",
+          "type": "integer",
+          "arrayCount": [
+            "assertionRefs"
+          ]
+        },
+        {
+          "name": "limitationRefs__count",
+          "type": "integer",
+          "arrayCount": [
+            "limitationRefs"
+          ]
+        }
+      ],
+      "primaryKey": [
+        "id",
+        "revision"
+      ],
+      "foreignKeys": [],
+      "children": [
+        {
+          "table": "routes__scope__jurisdictionCodes",
+          "path": [
+            "scope",
+            "jurisdictionCodes"
+          ],
+          "ordinal": "ordinal_0",
+          "itemIsObject": false
+        },
+        {
+          "table": "routes__scope__claimTypes",
+          "path": [
+            "scope",
+            "claimTypes"
+          ],
+          "ordinal": "ordinal_0",
+          "itemIsObject": false
+        },
+        {
+          "table": "routes__scope__programRefs",
+          "path": [
+            "scope",
+            "programRefs"
+          ],
+          "ordinal": "ordinal_0",
+          "itemIsObject": true
+        },
+        {
+          "table": "routes__scope__conditionRefs",
+          "path": [
+            "scope",
+            "conditionRefs"
+          ],
+          "ordinal": "ordinal_0",
+          "itemIsObject": true
+        },
+        {
+          "table": "routes__instructionRefs",
+          "path": [
+            "instructionRefs"
+          ],
+          "ordinal": "ordinal_0",
+          "itemIsObject": true
+        },
+        {
+          "table": "routes__contactRefs",
+          "path": [
+            "contactRefs"
+          ],
+          "ordinal": "ordinal_0",
+          "itemIsObject": true
+        },
+        {
+          "table": "routes__assertionRefs",
+          "path": [
+            "assertionRefs"
+          ],
+          "ordinal": "ordinal_0",
+          "itemIsObject": true
+        },
+        {
+          "table": "routes__limitationRefs",
+          "path": [
+            "limitationRefs"
+          ],
+          "ordinal": "ordinal_0",
+          "itemIsObject": true
+        }
+      ]
+    },
+    {
+      "name": "routes__scope__jurisdictionCodes",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "string"
+        },
+        {
+          "name": "owner_revision",
+          "type": "integer"
+        },
+        {
+          "name": "ordinal_0",
+          "type": "integer"
+        },
+        {
+          "name": "value",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "value"
+          ]
+        }
+      ],
+      "primaryKey": [
+        "owner_id",
+        "owner_revision",
+        "ordinal_0"
+      ],
+      "foreignKeys": [
+        {
+          "columns": [
+            "value"
+          ],
+          "targetTable": "jurisdictions",
+          "targetColumns": [
+            "code"
+          ]
+        }
+      ],
+      "children": [],
+      "parent": {
+        "table": "routes",
+        "columns": [
+          "owner_id",
+          "owner_revision"
+        ],
+        "targetColumns": [
+          "id",
+          "revision"
+        ]
+      }
+    },
+    {
+      "name": "routes__scope__claimTypes",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "string"
+        },
+        {
+          "name": "owner_revision",
+          "type": "integer"
+        },
+        {
+          "name": "ordinal_0",
+          "type": "integer"
+        },
+        {
+          "name": "value",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "value"
+          ]
+        }
+      ],
+      "primaryKey": [
+        "owner_id",
+        "owner_revision",
+        "ordinal_0"
+      ],
+      "foreignKeys": [],
+      "children": [],
+      "parent": {
+        "table": "routes",
+        "columns": [
+          "owner_id",
+          "owner_revision"
+        ],
+        "targetColumns": [
+          "id",
+          "revision"
+        ]
+      }
+    },
+    {
+      "name": "routes__scope__programRefs",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "string"
+        },
+        {
+          "name": "owner_revision",
+          "type": "integer"
+        },
+        {
+          "name": "ordinal_0",
+          "type": "integer"
+        },
+        {
+          "name": "id",
+          "type": "string",
+          "path": [
+            "id"
+          ]
+        },
+        {
+          "name": "revision",
+          "type": "integer",
+          "path": [
+            "revision"
+          ]
+        }
+      ],
+      "primaryKey": [
+        "owner_id",
+        "owner_revision",
+        "ordinal_0"
+      ],
+      "foreignKeys": [
+        {
+          "columns": [
+            "id",
+            "revision"
+          ],
+          "targetTable": "programs",
+          "targetColumns": [
+            "id",
+            "revision"
+          ]
+        }
+      ],
+      "children": [],
+      "parent": {
+        "table": "routes",
+        "columns": [
+          "owner_id",
+          "owner_revision"
+        ],
+        "targetColumns": [
+          "id",
+          "revision"
+        ]
+      }
+    },
+    {
+      "name": "routes__scope__conditionRefs",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "string"
+        },
+        {
+          "name": "owner_revision",
+          "type": "integer"
+        },
+        {
+          "name": "ordinal_0",
+          "type": "integer"
+        },
+        {
+          "name": "id",
+          "type": "string",
+          "path": [
+            "id"
+          ]
+        },
+        {
+          "name": "revision",
+          "type": "integer",
+          "path": [
+            "revision"
+          ]
+        }
+      ],
+      "primaryKey": [
+        "owner_id",
+        "owner_revision",
+        "ordinal_0"
+      ],
+      "foreignKeys": [
+        {
+          "columns": [
+            "id",
+            "revision"
+          ],
+          "targetTable": "assertions",
+          "targetColumns": [
+            "id",
+            "revision"
+          ]
+        }
+      ],
+      "children": [],
+      "parent": {
+        "table": "routes",
+        "columns": [
+          "owner_id",
+          "owner_revision"
+        ],
+        "targetColumns": [
+          "id",
+          "revision"
+        ]
+      }
+    },
+    {
+      "name": "routes__instructionRefs",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "string"
+        },
+        {
+          "name": "owner_revision",
+          "type": "integer"
+        },
+        {
+          "name": "ordinal_0",
+          "type": "integer"
+        },
+        {
+          "name": "id",
+          "type": "string",
+          "path": [
+            "id"
+          ]
+        },
+        {
+          "name": "revision",
+          "type": "integer",
+          "path": [
+            "revision"
+          ]
+        }
+      ],
+      "primaryKey": [
+        "owner_id",
+        "owner_revision",
+        "ordinal_0"
+      ],
+      "foreignKeys": [
+        {
+          "columns": [
+            "id",
+            "revision"
+          ],
+          "targetTable": "instructions",
+          "targetColumns": [
+            "id",
+            "revision"
+          ]
+        }
+      ],
+      "children": [],
+      "parent": {
+        "table": "routes",
+        "columns": [
+          "owner_id",
+          "owner_revision"
+        ],
+        "targetColumns": [
+          "id",
+          "revision"
+        ]
+      }
+    },
+    {
+      "name": "routes__contactRefs",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "string"
+        },
+        {
+          "name": "owner_revision",
+          "type": "integer"
+        },
+        {
+          "name": "ordinal_0",
+          "type": "integer"
+        },
+        {
+          "name": "id",
+          "type": "string",
+          "path": [
+            "id"
+          ]
+        },
+        {
+          "name": "revision",
+          "type": "integer",
+          "path": [
+            "revision"
+          ]
+        }
+      ],
+      "primaryKey": [
+        "owner_id",
+        "owner_revision",
+        "ordinal_0"
+      ],
+      "foreignKeys": [
+        {
+          "columns": [
+            "id",
+            "revision"
+          ],
+          "targetTable": "contacts",
+          "targetColumns": [
+            "id",
+            "revision"
+          ]
+        }
+      ],
+      "children": [],
+      "parent": {
+        "table": "routes",
+        "columns": [
+          "owner_id",
+          "owner_revision"
+        ],
+        "targetColumns": [
+          "id",
+          "revision"
+        ]
+      }
+    },
+    {
+      "name": "routes__assertionRefs",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "string"
+        },
+        {
+          "name": "owner_revision",
+          "type": "integer"
+        },
+        {
+          "name": "ordinal_0",
+          "type": "integer"
+        },
+        {
+          "name": "id",
+          "type": "string",
+          "path": [
+            "id"
+          ]
+        },
+        {
+          "name": "revision",
+          "type": "integer",
+          "path": [
+            "revision"
+          ]
+        }
+      ],
+      "primaryKey": [
+        "owner_id",
+        "owner_revision",
+        "ordinal_0"
+      ],
+      "foreignKeys": [
+        {
+          "columns": [
+            "id",
+            "revision"
+          ],
+          "targetTable": "assertions",
+          "targetColumns": [
+            "id",
+            "revision"
+          ]
+        }
+      ],
+      "children": [],
+      "parent": {
+        "table": "routes",
+        "columns": [
+          "owner_id",
+          "owner_revision"
+        ],
+        "targetColumns": [
+          "id",
+          "revision"
+        ]
+      }
+    },
+    {
+      "name": "routes__limitationRefs",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "string"
+        },
+        {
+          "name": "owner_revision",
+          "type": "integer"
+        },
+        {
+          "name": "ordinal_0",
+          "type": "integer"
+        },
+        {
+          "name": "id",
+          "type": "string",
+          "path": [
+            "id"
+          ]
+        },
+        {
+          "name": "revision",
+          "type": "integer",
+          "path": [
+            "revision"
+          ]
+        }
+      ],
+      "primaryKey": [
+        "owner_id",
+        "owner_revision",
+        "ordinal_0"
+      ],
+      "foreignKeys": [
+        {
+          "columns": [
+            "id",
+            "revision"
+          ],
+          "targetTable": "assertions",
+          "targetColumns": [
+            "id",
+            "revision"
+          ]
+        }
+      ],
+      "children": [],
+      "parent": {
+        "table": "routes",
+        "columns": [
+          "owner_id",
+          "owner_revision"
+        ],
+        "targetColumns": [
+          "id",
+          "revision"
+        ]
+      }
+    },
+    {
+      "name": "sources",
+      "columns": [
+        {
+          "name": "id",
+          "type": "string",
+          "path": [
+            "id"
+          ]
+        },
+        {
+          "name": "revision",
+          "type": "integer",
+          "path": [
+            "revision"
+          ]
+        },
+        {
+          "name": "visibility",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "visibility"
+          ]
+        },
+        {
+          "name": "nativeSourceId",
+          "type": "string",
+          "path": [
+            "nativeSourceId"
+          ]
+        },
+        {
+          "name": "identityLabel",
+          "type": "string",
+          "path": [
+            "identityLabel"
+          ]
+        },
+        {
+          "name": "disposition",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "disposition"
+          ]
+        }
+      ],
+      "primaryKey": [
+        "id",
+        "revision"
+      ],
+      "foreignKeys": [],
+      "children": []
+    },
+    {
+      "name": "sourceObservations",
+      "columns": [
+        {
+          "name": "id",
+          "type": "string",
+          "path": [
+            "id"
+          ]
+        },
+        {
+          "name": "revision",
+          "type": "integer",
+          "path": [
+            "revision"
+          ]
+        },
+        {
+          "name": "visibility",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "visibility"
+          ]
+        },
+        {
+          "name": "sourceRef__id",
+          "type": "string",
+          "path": [
+            "sourceRef",
+            "id"
+          ]
+        },
+        {
+          "name": "sourceRef__revision",
+          "type": "integer",
+          "path": [
+            "sourceRef",
+            "revision"
+          ]
+        },
+        {
+          "name": "title",
+          "type": [
+            "string",
+            "null"
+          ],
+          "path": [
+            "title"
+          ]
+        },
+        {
+          "name": "url",
+          "type": [
+            "string",
+            "null"
+          ],
+          "path": [
+            "url"
+          ]
+        },
+        {
+          "name": "urlRole",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "urlRole"
+          ]
+        },
+        {
+          "name": "sourceTypeOriginal",
+          "type": [
+            "string",
+            "null"
+          ],
+          "path": [
+            "sourceTypeOriginal"
+          ]
+        },
+        {
+          "name": "evidenceOrigin",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "evidenceOrigin"
+          ]
+        },
+        {
+          "name": "publishedOn",
+          "type": [
+            "string",
+            "null"
+          ],
+          "path": [
+            "publishedOn"
+          ]
+        },
+        {
+          "name": "reviewedOn",
+          "type": [
+            "string",
+            "null"
+          ],
+          "path": [
+            "reviewedOn"
+          ]
+        },
+        {
+          "name": "observedOn",
+          "type": [
+            "string",
+            "null"
+          ],
+          "path": [
+            "observedOn"
+          ]
+        },
+        {
+          "name": "accessObservation",
+          "type": [
+            "string",
+            "null"
+          ],
+          "path": [
+            "accessObservation"
+          ]
+        },
+        {
+          "name": "captureSha256",
+          "type": "string",
+          "path": [
+            "captureSha256"
+          ],
+          "nullableParent": [
+            "captureSha256"
+          ]
+        },
+        {
+          "name": "reconciliation",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "reconciliation"
+          ]
+        }
+      ],
+      "primaryKey": [
+        "id",
+        "revision"
+      ],
+      "foreignKeys": [
+        {
+          "columns": [
+            "sourceRef__id",
+            "sourceRef__revision"
+          ],
+          "targetTable": "sources",
+          "targetColumns": [
+            "id",
+            "revision"
+          ]
+        }
+      ],
+      "children": []
+    },
+    {
+      "name": "evidenceLinks",
+      "columns": [
+        {
+          "name": "id",
+          "type": "string",
+          "path": [
+            "id"
+          ]
+        },
+        {
+          "name": "revision",
+          "type": "integer",
+          "path": [
+            "revision"
+          ]
+        },
+        {
+          "name": "visibility",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "visibility"
+          ]
+        },
+        {
+          "name": "assertionRef__id",
+          "type": "string",
+          "path": [
+            "assertionRef",
+            "id"
+          ]
+        },
+        {
+          "name": "assertionRef__revision",
+          "type": "integer",
+          "path": [
+            "assertionRef",
+            "revision"
+          ]
+        },
+        {
+          "name": "sourceObservationRef__id",
+          "type": "string",
+          "path": [
+            "sourceObservationRef",
+            "id"
+          ]
+        },
+        {
+          "name": "sourceObservationRef__revision",
+          "type": "integer",
+          "path": [
+            "sourceObservationRef",
+            "revision"
+          ]
+        },
+        {
+          "name": "role",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "role"
+          ]
+        },
+        {
+          "name": "origin",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "origin"
+          ]
+        },
+        {
+          "name": "locator",
+          "type": [
+            "string",
+            "null"
+          ],
+          "path": [
+            "locator"
+          ]
+        },
+        {
+          "name": "passage",
+          "type": [
+            "string",
+            "null"
+          ],
+          "path": [
+            "passage"
+          ]
+        },
+        {
+          "name": "limitation",
+          "type": [
+            "string",
+            "null"
+          ],
+          "path": [
+            "limitation"
+          ]
+        }
+      ],
+      "primaryKey": [
+        "id",
+        "revision"
+      ],
+      "foreignKeys": [
+        {
+          "columns": [
+            "assertionRef__id",
+            "assertionRef__revision"
+          ],
+          "targetTable": "assertions",
+          "targetColumns": [
+            "id",
+            "revision"
+          ]
+        },
+        {
+          "columns": [
+            "sourceObservationRef__id",
+            "sourceObservationRef__revision"
+          ],
+          "targetTable": "sourceObservations",
+          "targetColumns": [
+            "id",
+            "revision"
+          ]
+        }
+      ],
+      "children": []
+    },
+    {
+      "name": "questions",
+      "columns": [
+        {
+          "name": "id",
+          "type": "string",
+          "path": [
+            "id"
+          ]
+        },
+        {
+          "name": "revision",
+          "type": "integer",
+          "path": [
+            "revision"
+          ]
+        },
+        {
+          "name": "visibility",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "visibility"
+          ]
+        },
+        {
+          "name": "nativeQuestionId",
+          "type": "string",
+          "path": [
+            "nativeQuestionId"
+          ]
+        },
+        {
+          "name": "namespace",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "namespace"
+          ]
+        },
+        {
+          "name": "title",
+          "type": "string",
+          "path": [
+            "title"
+          ]
+        },
+        {
+          "name": "text",
+          "type": "string",
+          "path": [
+            "text"
+          ]
+        },
+        {
+          "name": "scope__jurisdictionState",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "scope",
+            "jurisdictionState"
+          ]
+        },
+        {
+          "name": "scope__jurisdictionCodes__count",
+          "type": "integer",
+          "arrayCount": [
+            "scope",
+            "jurisdictionCodes"
+          ]
+        },
+        {
+          "name": "scope__claimState",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "scope",
+            "claimState"
+          ]
+        },
+        {
+          "name": "scope__claimTypes__count",
+          "type": "integer",
+          "arrayCount": [
+            "scope",
+            "claimTypes"
+          ]
+        },
+        {
+          "name": "scope__programState",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "scope",
+            "programState"
+          ]
+        },
+        {
+          "name": "scope__programRefs__count",
+          "type": "integer",
+          "arrayCount": [
+            "scope",
+            "programRefs"
+          ]
+        },
+        {
+          "name": "scope__purpose",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "scope",
+            "purpose"
+          ]
+        },
+        {
+          "name": "scope__caseStage",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "scope",
+            "caseStage"
+          ]
+        },
+        {
+          "name": "scope__conditionState",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "scope",
+            "conditionState"
+          ]
+        },
+        {
+          "name": "scope__conditionRefs__count",
+          "type": "integer",
+          "arrayCount": [
+            "scope",
+            "conditionRefs"
+          ]
+        },
+        {
+          "name": "scope__effectiveFrom",
+          "type": [
+            "string",
+            "null"
+          ],
+          "path": [
+            "scope",
+            "effectiveFrom"
+          ]
+        },
+        {
+          "name": "scope__effectiveThrough",
+          "type": [
+            "string",
+            "null"
+          ],
+          "path": [
+            "scope",
+            "effectiveThrough"
+          ]
+        },
+        {
+          "name": "scope__serviceFrom",
+          "type": [
+            "string",
+            "null"
+          ],
+          "path": [
+            "scope",
+            "serviceFrom"
+          ]
+        },
+        {
+          "name": "scope__serviceThrough",
+          "type": [
+            "string",
+            "null"
+          ],
+          "path": [
+            "scope",
+            "serviceThrough"
+          ]
+        },
+        {
+          "name": "scope__originalQualification",
+          "type": [
+            "string",
+            "null"
+          ],
+          "path": [
+            "scope",
+            "originalQualification"
+          ]
+        },
+        {
+          "name": "status",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "status"
+          ]
+        },
+        {
+          "name": "answerRefs__count",
+          "type": "integer",
+          "arrayCount": [
+            "answerRefs"
+          ]
+        },
+        {
+          "name": "routeRefs__count",
+          "type": "integer",
+          "arrayCount": [
+            "routeRefs"
+          ]
+        },
+        {
+          "name": "reviewedOn",
+          "type": [
+            "string",
+            "null"
+          ],
+          "path": [
+            "reviewedOn"
+          ]
+        }
+      ],
+      "primaryKey": [
+        "id",
+        "revision"
+      ],
+      "foreignKeys": [],
+      "children": [
+        {
+          "table": "questions__scope__jurisdictionCodes",
+          "path": [
+            "scope",
+            "jurisdictionCodes"
+          ],
+          "ordinal": "ordinal_0",
+          "itemIsObject": false
+        },
+        {
+          "table": "questions__scope__claimTypes",
+          "path": [
+            "scope",
+            "claimTypes"
+          ],
+          "ordinal": "ordinal_0",
+          "itemIsObject": false
+        },
+        {
+          "table": "questions__scope__programRefs",
+          "path": [
+            "scope",
+            "programRefs"
+          ],
+          "ordinal": "ordinal_0",
+          "itemIsObject": true
+        },
+        {
+          "table": "questions__scope__conditionRefs",
+          "path": [
+            "scope",
+            "conditionRefs"
+          ],
+          "ordinal": "ordinal_0",
+          "itemIsObject": true
+        },
+        {
+          "table": "questions__answerRefs",
+          "path": [
+            "answerRefs"
+          ],
+          "ordinal": "ordinal_0",
+          "itemIsObject": true
+        },
+        {
+          "table": "questions__routeRefs",
+          "path": [
+            "routeRefs"
+          ],
+          "ordinal": "ordinal_0",
+          "itemIsObject": true
+        }
+      ]
+    },
+    {
+      "name": "questions__scope__jurisdictionCodes",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "string"
+        },
+        {
+          "name": "owner_revision",
+          "type": "integer"
+        },
+        {
+          "name": "ordinal_0",
+          "type": "integer"
+        },
+        {
+          "name": "value",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "value"
+          ]
+        }
+      ],
+      "primaryKey": [
+        "owner_id",
+        "owner_revision",
+        "ordinal_0"
+      ],
+      "foreignKeys": [
+        {
+          "columns": [
+            "value"
+          ],
+          "targetTable": "jurisdictions",
+          "targetColumns": [
+            "code"
+          ]
+        }
+      ],
+      "children": [],
+      "parent": {
+        "table": "questions",
+        "columns": [
+          "owner_id",
+          "owner_revision"
+        ],
+        "targetColumns": [
+          "id",
+          "revision"
+        ]
+      }
+    },
+    {
+      "name": "questions__scope__claimTypes",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "string"
+        },
+        {
+          "name": "owner_revision",
+          "type": "integer"
+        },
+        {
+          "name": "ordinal_0",
+          "type": "integer"
+        },
+        {
+          "name": "value",
+          "type": [
+            "string"
+          ],
+          "path": [
+            "value"
+          ]
+        }
+      ],
+      "primaryKey": [
+        "owner_id",
+        "owner_revision",
+        "ordinal_0"
+      ],
+      "foreignKeys": [],
+      "children": [],
+      "parent": {
+        "table": "questions",
+        "columns": [
+          "owner_id",
+          "owner_revision"
+        ],
+        "targetColumns": [
+          "id",
+          "revision"
+        ]
+      }
+    },
+    {
+      "name": "questions__scope__programRefs",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "string"
+        },
+        {
+          "name": "owner_revision",
+          "type": "integer"
+        },
+        {
+          "name": "ordinal_0",
+          "type": "integer"
+        },
+        {
+          "name": "id",
+          "type": "string",
+          "path": [
+            "id"
+          ]
+        },
+        {
+          "name": "revision",
+          "type": "integer",
+          "path": [
+            "revision"
+          ]
+        }
+      ],
+      "primaryKey": [
+        "owner_id",
+        "owner_revision",
+        "ordinal_0"
+      ],
+      "foreignKeys": [
+        {
+          "columns": [
+            "id",
+            "revision"
+          ],
+          "targetTable": "programs",
+          "targetColumns": [
+            "id",
+            "revision"
+          ]
+        }
+      ],
+      "children": [],
+      "parent": {
+        "table": "questions",
+        "columns": [
+          "owner_id",
+          "owner_revision"
+        ],
+        "targetColumns": [
+          "id",
+          "revision"
+        ]
+      }
+    },
+    {
+      "name": "questions__scope__conditionRefs",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "string"
+        },
+        {
+          "name": "owner_revision",
+          "type": "integer"
+        },
+        {
+          "name": "ordinal_0",
+          "type": "integer"
+        },
+        {
+          "name": "id",
+          "type": "string",
+          "path": [
+            "id"
+          ]
+        },
+        {
+          "name": "revision",
+          "type": "integer",
+          "path": [
+            "revision"
+          ]
+        }
+      ],
+      "primaryKey": [
+        "owner_id",
+        "owner_revision",
+        "ordinal_0"
+      ],
+      "foreignKeys": [
+        {
+          "columns": [
+            "id",
+            "revision"
+          ],
+          "targetTable": "assertions",
+          "targetColumns": [
+            "id",
+            "revision"
+          ]
+        }
+      ],
+      "children": [],
+      "parent": {
+        "table": "questions",
+        "columns": [
+          "owner_id",
+          "owner_revision"
+        ],
+        "targetColumns": [
+          "id",
+          "revision"
+        ]
+      }
+    },
+    {
+      "name": "questions__answerRefs",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "string"
+        },
+        {
+          "name": "owner_revision",
+          "type": "integer"
+        },
+        {
+          "name": "ordinal_0",
+          "type": "integer"
+        },
+        {
+          "name": "id",
+          "type": "string",
+          "path": [
+            "id"
+          ]
+        },
+        {
+          "name": "revision",
+          "type": "integer",
+          "path": [
+            "revision"
+          ]
+        }
+      ],
+      "primaryKey": [
+        "owner_id",
+        "owner_revision",
+        "ordinal_0"
+      ],
+      "foreignKeys": [
+        {
+          "columns": [
+            "id",
+            "revision"
+          ],
+          "targetTable": "assertions",
+          "targetColumns": [
+            "id",
+            "revision"
+          ]
+        }
+      ],
+      "children": [],
+      "parent": {
+        "table": "questions",
+        "columns": [
+          "owner_id",
+          "owner_revision"
+        ],
+        "targetColumns": [
+          "id",
+          "revision"
+        ]
+      }
+    },
+    {
+      "name": "questions__routeRefs",
+      "columns": [
+        {
+          "name": "owner_id",
+          "type": "string"
+        },
+        {
+          "name": "owner_revision",
+          "type": "integer"
+        },
+        {
+          "name": "ordinal_0",
+          "type": "integer"
+        },
+        {
+          "name": "id",
+          "type": "string",
+          "path": [
+            "id"
+          ]
+        },
+        {
+          "name": "revision",
+          "type": "integer",
+          "path": [
+            "revision"
+          ]
+        }
+      ],
+      "primaryKey": [
+        "owner_id",
+        "owner_revision",
+        "ordinal_0"
+      ],
+      "foreignKeys": [
+        {
+          "columns": [
+            "id",
+            "revision"
+          ],
+          "targetTable": "routes",
+          "targetColumns": [
+            "id",
+            "revision"
+          ]
+        }
+      ],
+      "children": [],
+      "parent": {
+        "table": "questions",
+        "columns": [
+          "owner_id",
+          "owner_revision"
+        ],
+        "targetColumns": [
+          "id",
+          "revision"
+        ]
+      }
+    }
+  ]
+}
