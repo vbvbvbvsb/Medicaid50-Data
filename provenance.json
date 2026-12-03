@@ -4,10 +4,10 @@
   "hosted_runtime_database_included": false,
   "input_git_commit": "5f15531c0a0efd2fd81400d4e279eb814f5732c6",
   "input_sha256": "98597c6938aab71ac5dabcc7a88442160083b64d0886b049cce8ae0f7136b9ce",
-  "normalized_sha256": "3fc289dc3c0c46e1a53a3772329cd22dca3c134c8c8a96046ced34a9af6f962f",
-  "previous_public_release": "1.0.2",
-  "release_version": "2.0.0",
+  "normalized_sha256": "d3fe10666c1e26f2bdfd289de1125d86c95fe7838efb2fe458ec448b355f7abd",
+  "previous_public_release": "2.0.0",
+  "release_version": "2.0.1",
   "selection": "Frozen public research and explicit website display fields from pinned v1.0.2",
   "snapshot_date": "2026-11-16",
-  "wording_edition": "2026-11-30.7"
+  "wording_edition": "2026-12-02.nj-reporting"
 }
