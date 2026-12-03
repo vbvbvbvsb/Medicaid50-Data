@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.0.3 · December 2, 2026
+
+- Clarify four Arkansas managed-care plan notes while retaining the published contact details, qualifiers and open questions.
+- Support display wording for managed-care route notes alongside the original text.
+
 ## 2.0.2 · December 2, 2026
 
 - Clarify Alabama's existing HMS file access requirements, attribute the SOLARIS case-number observation, and spell out the permission form's expiration options.

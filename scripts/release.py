@@ -78,6 +78,21 @@ def validate():
     assert views['metadata']['public_release']['version'] == version
     wording = read('data/instruction-wording.json')
     assert wording['normalizedSha256'] == graph_sha and wording['edition'] == provenance['wording_edition']
+    def display_fields(value, path=''):
+        if isinstance(value, dict):
+            for key, item in value.items():
+                if key == 'displayText':
+                    if re.fullmatch(r'/managed_care_routes/[0-9]+', path):
+                        yield f'{path}/note', (item, value['note'])
+                    else:
+                        yield path, (item, value.get('value', value.get('text')))
+                else:
+                    yield from display_fields(item, f'{path}/{key}')
+        elif isinstance(value, list):
+            for position, item in enumerate(value):
+                yield from display_fields(item, f'{path}/{position}')
+
+    projected_wording = dict(display_fields(views))
     display = {}
     seen_ids = set()
     seen_blocks = set()
@@ -98,24 +113,9 @@ def validate():
             pointer = fact['fieldKey']
             assert pointer not in display
             display[pointer] = passage['text']
-            field = views
-            for token in pointer.split('/')[1:]:
-                field = field[int(token)] if isinstance(field, list) else field[token]
-            assert field.get('value', field.get('text')) == block['text']
-            assert field['displayText'] == passage['text']
+            assert projected_wording.get(pointer) == (passage['text'], block['text']), pointer
 
-    def display_fields(value, path=''):
-        if isinstance(value, dict):
-            for key, item in value.items():
-                if key == 'displayText':
-                    yield path, item
-                else:
-                    yield from display_fields(item, f'{path}/{key}')
-        elif isinstance(value, list):
-            for position, item in enumerate(value):
-                yield from display_fields(item, f'{path}/{position}')
-
-    assert dict(display_fields(views)) == display
+    assert projected_wording.keys() == display.keys()
     validation = read('validation.json')
     assert validation['release_version'] == version
     assert validation['instruction_wording'] == {'passages': len(seen_ids), 'bindings': len(display)}

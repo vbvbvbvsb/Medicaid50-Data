@@ -1,6 +1,6 @@
 {
-  "edition": "2026-12-02.al-wording",
-  "normalizedSha256": "b06663c30967a103fe3994ec4cdd88ef6aa32766ada18d7c988e60e327799748",
+  "edition": "2026-12-02.ar-wording",
+  "normalizedSha256": "50c11c9c55d7ad58d69bf1b862a9692203e70ff2e3fd7c4319982f3a81567c12",
   "passages": [
     {
       "bindings": [
@@ -5582,6 +5582,78 @@
       "id": "AL-010",
       "jurisdiction": "AL",
       "text": "The agency’s Release of Information page links to its Permission to Disclose Health Information form. The form asks for the recipient’s name, Medicaid ID or SSN, date of birth, and address, as well as the authorized representative and contact information. It asks what information to release, why, and the expiration date or event. It also asks for a signature and date and the requester’s name and relationship. The form says that if no expiration date or event is given, the authorization expires one year after signing."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:aa8934d7-f8ba-4b30-aade-92993d43a332",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:0ab8befa-e59b-41e3-8ba5-c4c79ce1cfcf",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "AR-019",
+      "jurisdiction": "AR",
+      "text": "The 2026 Arkansas Total Care manual directs motor vehicle accident, casualty or tortfeasor liability, restitution, and workers’ compensation subrogation matters to Rawlings. Call 888-285-1276. This is the published contact. The reviewer did not test a submission. Ask what documents are required and confirm that the receiving office acknowledges the submission. The listing does not establish attorney service of process, disclosure authority, final lien procedures, or payment instructions."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:e1d3cf9e-6e58-4cc8-9035-5e0d7cab353f",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:702fdb9e-4c3f-4d66-b7a2-2a48d4c48d11",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "AR-021",
+      "jurisdiction": "AR",
+      "text": "For a general inquiry, call Empower Member Services at 866-261-1286 and ask who handles the injury or subrogation matter. Provider Services at 855-429-1028 is another general contact. The reviewer approved the published general plan or provider inquiry route, or legal-correspondence route, for follow-up. A dedicated subrogation unit has not been confirmed. The published route does not establish attorney casualty intake, sufficient legal service, new-file acknowledgment, or how to obtain or pay a final demand."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:ed37f598-aaa7-4818-af5e-df3571dea196",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:8a935476-2610-42b4-97da-0173200e079f",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "AR-025",
+      "jurisdiction": "AR",
+      "text": "Send subrogation and workers’ compensation inquiries to Rawlings at CareSourceManualReferrals@rawlingscompany.com or call 855-967-6617. CareSource’s published instruction expressly excludes only Ohio Medicaid. This is the published contact. The reviewer did not test a submission. Ask what documents are required and confirm that the receiving office acknowledges the submission. The listing does not establish attorney service of process, disclosure authority, final lien procedures, or payment instructions."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:822e7d33-990d-4a48-8f1d-ee21ecdb9c0a",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "fixture:34172af9-8d53-48f4-9607-77f1b764b05e",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "AR-028",
+      "jurisdiction": "AR",
+      "text": "For a general inquiry, email Summit Provider Relations at ARProviderQuestions@Summitcommunitycare.com or call 844-462-0022. Ask for the plan-designated casualty or subrogation contact. Arkansas DHS also lists 844-405-4295 for general member inquiries. The 2019 provider TPL update covers claims and coordination of benefits and gives no casualty intake instructions. The general contact is available. The designated casualty recipient and the holder of legacy paid claims still need confirmation."
     }
   ]
 }
