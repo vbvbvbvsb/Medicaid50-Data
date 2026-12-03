@@ -1,5 +1,5 @@
 {
-  "normalizedSha256": "d3fe10666c1e26f2bdfd289de1125d86c95fe7838efb2fe458ec448b355f7abd",
+  "normalizedSha256": "b06663c30967a103fe3994ec4cdd88ef6aa32766ada18d7c988e60e327799748",
   "metadata": {
     "edition": "0.3 — scoped canonical promotion",
     "as_of": "2026-11-08",
@@ -11,13 +11,13 @@
       "MANUAL VERIFICATION REQUIRED": "Specific issue or contact requires agency/contractor confirmation before reliance."
     },
     "public_release": {
-      "version": "2.0.1",
+      "version": "2.0.2",
       "snapshot_date": "2026-11-16",
       "license": "ODbL-1.0",
       "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
       "publisher": "Victor Broccoli, Esq.",
       "repository": "https://github.com/vbvbvbvsb/Medicaid50-Data",
-      "attribution": "Medicaid50 Data, Victor Broccoli, Esq., version 2.0.1, ODbL 1.0.",
+      "attribution": "Medicaid50 Data, Victor Broccoli, Esq., version 2.0.2, ODbL 1.0.",
       "scope": "Canonical bundled research only; no hosted database edits, reviews or case records.",
       "currency": "Snapshot date is packaging date, not fresh verification of every fact. Preserve per-fact verified_on and per-source reviewed_on dates. Legacy metadata.as_of and edition identify the earlier research baseline."
     }
@@ -30232,7 +30232,8 @@
                 "title": "SOLARIS / SOLARIS PLUS case-number assignment — Victor Broccoli practitioner confirmation, November 9, 2026",
                 "url": "https://github.com/vbvbvbvsb/Medicaid50-Data/blob/main/docs/source-provenance.md#solaris-case-number"
               }
-            ]
+            ],
+            "displayText": "According to the practitioner, HMS assigns a case number when you complete an initial online report through SOLARIS or SOLARIS PLUS."
           },
           {
             "topic": "reporting",
@@ -30300,7 +30301,8 @@
             ],
             "scope": "Applies only to the claim, program and transaction stated in this answer.",
             "fact_path": "workflow.case_number_requirements",
-            "classification": "Reviewed source"
+            "classification": "Reviewed source",
+            "displayText": "The HMS claim/lien request and document submission pages require the HMS ID/File Number from correspondence, the member’s date of birth, and a completed CAPTCHA. These requirements apply when accessing an existing file. Initial notification is separate."
           },
           {
             "topic": "lien_figures",
@@ -30429,7 +30431,8 @@
                 "capture": "public/evidence/alabama-2026-11-09/release-information.json",
                 "locator": "Recipient permission form available from the agency"
               }
-            ]
+            ],
+            "displayText": "The agency’s Release of Information page links to its Permission to Disclose Health Information form. The form asks for the recipient’s name, Medicaid ID or SSN, date of birth, and address, as well as the authorized representative and contact information. It asks what information to release, why, and the expiration date or event. It also asks for a signature and date and the requester’s name and relationship. The form says that if no expiration date or event is given, the authorization expires one year after signing."
           },
           {
             "topic": "documents",

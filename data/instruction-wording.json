@@ -1,6 +1,6 @@
 {
-  "edition": "2026-12-02.nj-reporting",
-  "normalizedSha256": "d3fe10666c1e26f2bdfd289de1125d86c95fe7838efb2fe458ec448b355f7abd",
+  "edition": "2026-12-02.al-wording",
+  "normalizedSha256": "b06663c30967a103fe3994ec4cdd88ef6aa32766ada18d7c988e60e327799748",
   "passages": [
     {
       "bindings": [
@@ -5528,6 +5528,60 @@
       "id": "NJ-reporting-2026-12-02",
       "jurisdiction": "NJ",
       "text": "Report the ordinary NJ HMS injury matter through SOLARIS, fax 866-276-1176, email NJCasualty@gainwelltechnologies.com or phone 877-262-7385. The practitioner prefers SOLARIS because it reliably returned the HMS case ID immediately in their cases. Fax, email, and phone may not return the case ID immediately."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:4c245335-7aec-49a4-91f9-780a2429d5f2",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:7fff870a-abe8-45dc-88ad-8393e63a0655",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "AL-004",
+      "jurisdiction": "AL",
+      "text": "The HMS claim/lien request and document submission pages require the HMS ID/File Number from correspondence, the member’s date of birth, and a completed CAPTCHA. These requirements apply when accessing an existing file. Initial notification is separate."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:79883827-8f89-402f-ad7c-a8987c204d64",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:b130dc6e-41c3-43a6-ad7c-a6086f0ddd9e",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "AL-006",
+      "jurisdiction": "AL",
+      "text": "According to the practitioner, HMS assigns a case number when you complete an initial online report through SOLARIS or SOLARIS PLUS."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:5f522d3f-593f-47b6-a232-66488bf57ab0",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:0b542173-cf94-433d-8ca7-5330e0bf47c5",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "AL-010",
+      "jurisdiction": "AL",
+      "text": "The agency’s Release of Information page links to its Permission to Disclose Health Information form. The form asks for the recipient’s name, Medicaid ID or SSN, date of birth, and address, as well as the authorized representative and contact information. It asks what information to release, why, and the expiration date or event. It also asks for a signature and date and the requester’s name and relationship. The form says that if no expiration date or event is given, the authorization expires one year after signing."
     }
   ]
 }
