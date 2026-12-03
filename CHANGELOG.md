@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.0.2 · December 2, 2026
+
+- Clarify Alabama's existing HMS file access requirements, attribute the SOLARIS case-number observation, and spell out the permission form's expiration options.
+
 ## 2.0.1 · December 2, 2026
 
 - Qualify when SOLARIS returned the HMS case ID in the New Jersey practitioner’s experience.

@@ -2,7 +2,7 @@
   "profile": "data-package",
   "name": "medicaid50-data",
   "title": "Medicaid50 Data",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "description": "Normalized Medicaid casualty and third-party liability research for all 50 states and DC, with reviewed instruction wording.",
   "homepage": "https://github.com/vbvbvbvsb/Medicaid50-Data",
   "licenses": [
