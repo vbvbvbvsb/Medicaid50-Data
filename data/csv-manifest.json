@@ -2,7 +2,7 @@
   "audience": "public",
   "csvContract": "scalar-tables/1",
   "csvEscapes": [],
-  "datasetVersion": "2.0.2",
+  "datasetVersion": "2.0.3",
   "files": [
     {
       "bytes": 3766961,
@@ -291,5 +291,5 @@
     }
   ],
   "schemaVersion": "0.2.0-draft",
-  "snapshotId": "medicaid50-public:2.0.2"
+  "snapshotId": "medicaid50-public:2.0.3"
 }
