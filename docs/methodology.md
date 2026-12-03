@@ -1,6 +1,6 @@
 # Methodology and limitations
 
-The normalized public snapshot uses the frozen, already published research behind v1.0.2. `provenance.json` identifies the release input and normalized graph checksum. The 237 reviewed wording edits apply only to their listed public instruction and assertion revisions. Original values, evidence dates, source links and scope remain part of the data.
+The normalized public snapshot uses the frozen, already published research behind v1.0.2. `provenance.json` identifies the release input and normalized graph checksum. The 238 reviewed wording edits apply only to their listed public instruction and assertion revisions. Original values, evidence dates, source links and scope remain part of the data.
 
 The directory separates PI and WC, initial notification and downstream actions, state-program and plan-specific routes, official instructions and explicitly attributed practitioner confirmations. Primary agency and identified contractor sources are preferred. Historical and limited-scope material is retained with qualifications; absence of a verified answer is not evidence of no requirement.
 

@@ -1,5 +1,5 @@
 {
-  "normalizedSha256": "3fc289dc3c0c46e1a53a3772329cd22dca3c134c8c8a96046ced34a9af6f962f",
+  "normalizedSha256": "d3fe10666c1e26f2bdfd289de1125d86c95fe7838efb2fe458ec448b355f7abd",
   "metadata": {
     "edition": "0.3 — scoped canonical promotion",
     "as_of": "2026-11-08",
@@ -11,13 +11,13 @@
       "MANUAL VERIFICATION REQUIRED": "Specific issue or contact requires agency/contractor confirmation before reliance."
     },
     "public_release": {
-      "version": "2.0.0",
+      "version": "2.0.1",
       "snapshot_date": "2026-11-16",
       "license": "ODbL-1.0",
       "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
       "publisher": "Victor Broccoli, Esq.",
       "repository": "https://github.com/vbvbvbvsb/Medicaid50-Data",
-      "attribution": "Medicaid50 Data, Victor Broccoli, Esq., version 2.0.0, ODbL 1.0.",
+      "attribution": "Medicaid50 Data, Victor Broccoli, Esq., version 2.0.1, ODbL 1.0.",
       "scope": "Canonical bundled research only; no hosted database edits, reviews or case records.",
       "currency": "Snapshot date is packaging date, not fresh verification of every fact. Preserve per-fact verified_on and per-source reviewed_on dates. Legacy metadata.as_of and edition identify the earlier research baseline."
     }
@@ -14124,7 +14124,8 @@
             "NJ1"
           ],
           "verified_on": "2026-11-08",
-          "note": "User-confirmed NJ practice workflow. Immediate-ID reliability and phone/email acceptance are practitioner-confirmed, not a vendor guarantee. The state independently supports SOLARIS/fax and requires written notice; telephone reporting does not displace that written-notice requirement. Medical malpractice, catastrophic injury and tort-to-estate matters retain the separate DMAHS route."
+          "note": "User-confirmed NJ practice workflow. Immediate-ID reliability and phone/email acceptance are practitioner-confirmed, not a vendor guarantee. The state independently supports SOLARIS/fax and requires written notice; telephone reporting does not displace that written-notice requirement. Medical malpractice, catastrophic injury and tort-to-estate matters retain the separate DMAHS route.",
+          "displayText": "Report the ordinary NJ HMS injury matter through SOLARIS, fax 866-276-1176, email NJCasualty@gainwelltechnologies.com or phone 877-262-7385. The practitioner prefers SOLARIS because it reliably returned the HMS case ID immediately in their cases. Fax, email, and phone may not return the case ID immediately."
         },
         "case_creation_url": {
           "value": "https://submissions.hms.com/submissions/sec/login/solaris/landing",
@@ -37637,7 +37638,8 @@
             ],
             "scope": "Applies only to the claim, program and transaction stated in this answer.",
             "fact_path": "personal_injury.initial_reporting_method",
-            "classification": "Reviewed source"
+            "classification": "Reviewed source",
+            "displayText": "Report the ordinary NJ HMS injury matter through SOLARIS, fax 866-276-1176, email NJCasualty@gainwelltechnologies.com or phone 877-262-7385. The practitioner prefers SOLARIS because it reliably returned the HMS case ID immediately in their cases. Fax, email, and phone may not return the case ID immediately."
           },
           {
             "topic": "documents",

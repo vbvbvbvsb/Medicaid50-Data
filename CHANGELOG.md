@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.0.1 · December 2, 2026
+
+- Qualify when SOLARIS returned the HMS case ID in the New Jersey practitioner’s experience.
+
 ## 2.0.0 · December 1, 2026
 
 - Publish normalized JSON and 57 scalar CSV tables.

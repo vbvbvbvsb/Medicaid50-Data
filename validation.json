@@ -92,8 +92,8 @@
     "tables": 57
   },
   "instruction_wording": {
-    "bindings": 349,
-    "passages": 237
+    "bindings": 351,
+    "passages": 238
   },
   "public_baseline_differences": [
     "attribution",
@@ -101,5 +101,5 @@
     "version"
   ],
   "public_schema_and_reference_closure": "pass",
-  "release_version": "2.0.0"
+  "release_version": "2.0.1"
 }
