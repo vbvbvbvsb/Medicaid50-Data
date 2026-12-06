@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.0.4 · December 5, 2026
+
+- Add 156 reviewed display passages covering reporting, lien requests, settlement, and plan notes across 35 jurisdiction pages.
+- Surface managed-care summaries in Arkansas, Iowa, Mississippi, and Washington. Update existing summaries with evidence labels in Georgia, Maryland, New Jersey, New York, Vermont, and Wisconsin.
+- Preserve the normalized research, original assertion text, structured contacts, and CSV table contents.
+
 ## 2.0.3 · December 2, 2026
 
 - Clarify four Arkansas managed-care plan notes while retaining the published contact details, qualifiers and open questions.

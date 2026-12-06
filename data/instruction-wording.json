@@ -1,6 +1,6 @@
 {
-  "edition": "2026-12-02.ar-wording",
-  "normalizedSha256": "50c11c9c55d7ad58d69bf1b862a9692203e70ff2e3fd7c4319982f3a81567c12",
+  "edition": "2026-12-05.migration-wording",
+  "normalizedSha256": "7963233a8aa13f5971634a4aa31e8d296cc261acf03addca6b77e402e91b1d0f",
   "passages": [
     {
       "bindings": [
@@ -5654,6 +5654,3419 @@
       "id": "AR-028",
       "jurisdiction": "AR",
       "text": "For a general inquiry, email Summit Provider Relations at ARProviderQuestions@Summitcommunitycare.com or call 844-462-0022. Ask for the plan-designated casualty or subrogation contact. Arkansas DHS also lists 844-405-4295 for general member inquiries. The 2019 provider TPL update covers claims and coordination of benefits and gives no casualty intake instructions. The general contact is available. The designated casualty recipient and the holder of legacy paid claims still need confirmation."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:b4b29d25-5f17-4eb2-a8d0-4775eaefbbcb",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:8a2efc70-36d7-401e-b1e8-35cae2d78caa",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "CO-051",
+      "jurisdiction": "CO",
+      "text": "The HMS claim/lien request and document submission pages require the HMS ID/File Number from correspondence, the member’s date of birth, and a completed CAPTCHA. These requirements apply when accessing an existing file. Initial notification is separate."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:676284f2-aabd-498a-a7bd-fce70fb1c028",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:f04ca8b1-f51c-4ce9-927c-131191e8f9f1",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "DC-067",
+      "jurisdiction": "DC",
+      "text": "Under D.C. Code § 4-606(b), give the other party written notice by personal service or certified mail within 20 calendar days after starting proceedings or settlement negotiations. Under subsection (d), counsel is responsible for the notice."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:ef89392d-c1be-4708-b583-5a40b2a45f3d",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:32586640-aa7a-447e-9475-cb58ff3ee9a7",
+            "revision": 2
+          }
+        },
+        {
+          "assertionRef": {
+            "id": "assertion:643a65b9-ba85-4af0-8427-fbc102d98bb2",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:79445097-d33a-40ed-9ef3-cbbdf3926252",
+            "revision": 2
+          }
+        },
+        {
+          "assertionRef": {
+            "id": "assertion:e16d638e-1c09-402c-964b-8f41ae6cf776",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:a0122008-aae2-4481-8dd3-1fd4edd8b0b9",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "FL-073",
+      "jurisdiction": "FL",
+      "text": "For Florida agency-paid PI casualty recovery, submit the current Florida Tort Information Form at https://submissions.hms.com/submissions/tort/tortInfoForm and send the recipient-signed AHCA medical release to Florida Medicaid TPL Recovery Program, PO Box 12188, Tallahassee FL 32317-2188. The program says receipt of the form/letter and release enters the case in its case-management system. This record describes the online form with a separately mailed release. WC requirements and claims paid by a plan need separate confirmation."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:75b8b0be-0753-4916-af50-fbfbcb749217",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:7c614a9e-ca81-438d-8d1a-141ab7483edb",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "GA-080",
+      "jurisdiction": "GA",
+      "text": "For notice, send the transmittal form or a representation letter. To request the history of injury-related claims, send a written request and medical authorization signed by the client."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:8d7ccca9-1294-49b3-b544-c5776451f358",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:9a5a367c-3716-4532-9cab-249347ea926e",
+            "revision": 2
+          }
+        },
+        {
+          "assertionRef": {
+            "id": "assertion:89c03796-3963-43c9-a4c2-580fceb541fa",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:f327ad2c-0c16-48b5-ac12-597e4713d98f",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "GA-082",
+      "jurisdiction": "GA",
+      "text": "To obtain a breakdown of paid claims from Georgia’s Subrogation Unit, send a written request and the current Medical Authorization Form signed by the client to gacasualty@gainwelltechnologies.com or fax 855-467-3970. Include client and incident identification. This requests records/breakdown; it is not a final-demand or reduction procedure."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:89ab41f9-fc89-40ea-aed0-254c83ef8b92",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:68251c77-6c96-4276-8a04-4c8a190a5e50",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "GA-083",
+      "jurisdiction": "GA",
+      "text": "The contractor cites O.C.G.A. § 9-2-21 for notice to DCH before starting a tort recovery action."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:d65bb574-5da4-4542-b020-553cd8f81734",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:a59d9082-b292-480f-baf3-541ce40697d8",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "GA-088",
+      "jurisdiction": "GA",
+      "text": "For the Georgia state Subrogation Unit, fax the current Transmittal Form or a firm representation letter to 855-467-3970, or email gacasualty@gainwelltechnologies.com. The transmittal expressly includes Workers’ Compensation. Contact the paying managed-care plan separately for its lien. To obtain the paid-bill breakdown, send a signed medical authorization. Use the subrogation contact above for notice. The coordination-of-benefits inbox serves a different purpose."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:7e71f9ab-2b4a-4aaf-b352-82eca6da3037",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:a8779984-48cb-4eea-9773-626a65283e08",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "IA-091",
+      "jurisdiction": "IA",
+      "text": "The plan’s published email for notice is CenteneReferrals@rawlingscompany.com. The source confirms this plan’s published casualty contact. The agency lists portal links for reference only. The reviewer did not test login, account eligibility or submission. For other states or programs, or for disclosure, a demand or payment, check the instructions for that purpose."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:12015624-7e88-4a82-9f97-67905fb573e0",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:0880d88e-fe90-4031-b4cc-0945c964df1c",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "IA-092",
+      "jurisdiction": "IA",
+      "text": "The plan’s published email for notice is subrogationreferrals@katchiq.com. The source confirms this plan’s published casualty contact. The agency lists portal links for reference only. The reviewer did not test login, account eligibility or submission. For other states or programs, or for disclosure, a demand or payment, check the instructions for that purpose."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:db597bf6-0942-43dd-9777-77370395e8d6",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:0eb1d5bc-a210-42fd-8fc1-029f6bed8856",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "IA-093",
+      "jurisdiction": "IA",
+      "text": "The plan’s published email for notice is subrointake@carelon.com. The source confirms this plan’s published casualty contact. The agency lists portal links for reference only. The reviewer did not test login, account eligibility or submission. For other states or programs, or for disclosure, a demand or payment, check the instructions for that purpose. Iowa publishes the same fax number for Wellpoint and Iowa Total Care; it is transcribed as published, with the dedicated Wellpoint email selected for notification."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:a228ab9a-e88f-4013-ad63-378369706289",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:0a9564e8-5f16-421d-a5a3-f527b78378d1",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "IL-117",
+      "jurisdiction": "IL",
+      "text": "If a third party may be or is known to be liable for the injury, send the relevant case details to Katch IQ at submitreferrals@katchiq.com. Use the current Medicaid manual’s email, not the superseded 2025 Optum address. The source lists this contact. The reviewer did not test a submission. Ask the office which documents it needs and whether it received them. The listing alone does not establish how to serve legal papers, obtain disclosure, confirm a final lien or make payment."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:a5e74c7d-5bc4-417f-b8b9-2553931ad832",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:25c504e3-42d1-4d27-9e03-290e9194633f",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "KY-129",
+      "jurisdiction": "KY",
+      "text": "The plan’s published email for notice is CenteneReferrals@rawlingscompany.com. The source confirms this plan’s published casualty contact. The agency lists portal links for reference only. The reviewer did not test login, account eligibility or submission. For other states or programs, or for disclosure, a demand or payment, check the instructions for that purpose. Whether the plan accepts WC notice this way remains open. A shared route for state fee-for-service claims does not answer that question."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:19173a1c-4d82-490a-a163-d4e14eaee585",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:20ac0ac2-2f32-40a4-b6df-cf215bb4bf2b",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "KY-132",
+      "jurisdiction": "KY",
+      "text": "The plan’s published email for notice is submitreferrals@optum.com. The source confirms this plan’s published casualty contact. The agency lists portal links for reference only. The reviewer did not test login, account eligibility or submission. For other states or programs, or for disclosure, a demand or payment, check the instructions for that purpose. Whether the plan accepts WC notice this way remains open. A shared route for state fee-for-service claims does not answer that question."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:1c297138-cb26-442d-a349-4bf1ab70e6b6",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:836aa413-9755-46f0-9398-7b6d6fd993bf",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "KY-133",
+      "jurisdiction": "KY",
+      "text": "The plan’s published email for notice is subrogationreferrals@optum.com. The source confirms this plan’s published casualty contact. The agency lists portal links for reference only. The reviewer did not test login, account eligibility or submission. For other states or programs, or for disclosure, a demand or payment, check the instructions for that purpose. Whether the plan accepts WC notice this way remains open. A shared route for state fee-for-service claims does not answer that question."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:e6dd7644-0bb2-4f78-bf13-346b94e98880",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:50890d4d-f14e-44da-9fca-cd54bb34ab58",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "LA-136",
+      "jurisdiction": "LA",
+      "text": "Under La. R.S. 46:446(C), serve the petition when filing on the department, the MCO or both, as applicable. Give written notice at least 30 days before compromise."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:bf91b574-85ae-44b7-9956-dcf041873c36",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:e6111e02-6ca1-403e-b9f1-746aae3a1a5e",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "LA-138",
+      "jurisdiction": "LA",
+      "text": "Call 855-242-0802 right away for a WC claim, pending PI/medical-malpractice lawsuit or auto accident. The 2026 handbook directs these matters to Member Services. Ask who handles recovery and which documents counsel should provide. The source lists this contact. The reviewer did not test a submission. Ask the office which documents it needs and whether it received them. The listing alone does not establish how to serve legal papers, obtain disclosure, confirm a final lien or make payment."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:0a4ee2bc-0cd4-48ab-8e71-a6f33999ab98",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:594ba677-de1a-4800-b533-33e1a877ce35",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "LA-146",
+      "jurisdiction": "LA",
+      "text": "Call Member Services 844-521-6941 right away for a WC claim, pending PI/medical-malpractice lawsuit or auto accident. The August 2026 handbook lists this member line for injury reports. The provider line serves a different purpose. The source lists this contact. The reviewer did not test a submission. Ask the office which documents it needs and whether it received them. The listing alone does not establish how to serve legal papers, obtain disclosure, confirm a final lien or make payment."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:c85cce52-4710-47dd-b3a3-6f23d101524c",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:95017395-5961-46e0-a5e3-bef623339680",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "LA-147",
+      "jurisdiction": "LA",
+      "text": "Notify Humana right away for a WC claim, personal injury, medical-malpractice lawsuit or car accident using Member Services 800-448-3810. The 2026 Louisiana Medicaid handbook lists this reporting number. Ask who will handle recovery for the file. The source lists this contact. The reviewer did not test a submission. Ask the office which documents it needs and whether it received them. The listing alone does not establish how to serve legal papers, obtain disclosure, confirm a final lien or make payment."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:901c4798-3c04-4746-a9b9-f34f72ff083d",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:df0404d0-b5a7-4268-be5a-743d67e3c7d0",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "LA-148",
+      "jurisdiction": "LA",
+      "text": "Report pending PI/medical-malpractice lawsuits or auto-accident claims immediately to LHCC; its Other Insurance section provides Member Services 866-595-8133. Ask for the assigned casualty-recovery handler. An older policy named Rawlings. The record does not confirm that Rawlings takes new referrals directly today. The source lists this contact. The reviewer did not test a submission. Ask the office which documents it needs and whether it received them. The listing alone does not establish how to serve legal papers, obtain disclosure, confirm a final lien or make payment."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:a0aeefe9-4fc3-47a1-a232-87214719d487",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:fd63e133-4e94-44d4-84cd-ecc6342a4e99",
+            "revision": 2
+          }
+        },
+        {
+          "assertionRef": {
+            "id": "assertion:d856b018-7ffa-44aa-ab7e-93c80beaadb4",
+            "revision": 2
+          },
+          "blockIndex": 1,
+          "instructionRef": {
+            "id": "instruction:fd63e133-4e94-44d4-84cd-ecc6342a4e99",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "MA-155",
+      "jurisdiction": "MA",
+      "text": "Send written notice to the MassHealth Casualty Recovery Unit. Email casualtyrecoveryunit@umassmed.edu or mail to EOHHS, Office of Medicaid, Casualty Recovery Unit, PO Box 15205, Worcester MA 01615-0205. No portal or account is required."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:ec4b94ea-134c-49b9-bcfd-1e4a338eedf1",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:9203848e-67e5-47be-99fa-1e823697c9d9",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "MD-158",
+      "jurisdiction": "MD",
+      "text": "Under COMAR .04B, give the recipient’s name, SSN, date of birth, address and phone number. Identify adverse parties and potentially liable third parties with their contact details, any known insurer, and the injury or illness date. Briefly describe the claim or settlement and include pleadings and a valid medical-record release."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:6354fae0-e1cf-4d41-b988-832ed796ee85",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:4d9eaf19-5ab8-4bc5-9422-524d182c1d6c",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "MD-160",
+      "jurisdiction": "MD",
+      "text": "Under COMAR 10.09.83.04A, counsel must give the Division written notice before filing a claim, bringing an action or negotiating settlement."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:069b1224-b176-4b98-a24a-e985c1c80125",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:4c1ea68e-a599-46d4-97e2-84c4cdcbeeb0",
+            "revision": 2
+          }
+        },
+        {
+          "assertionRef": {
+            "id": "assertion:f6d304ba-3db1-4d2f-86a6-ca62a3b8ec47",
+            "revision": 2
+          },
+          "blockIndex": 1,
+          "instructionRef": {
+            "id": "instruction:4c1ea68e-a599-46d4-97e2-84c4cdcbeeb0",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "ME-167",
+      "jurisdiction": "ME",
+      "text": "Under 22 M.R.S. section 14(2-D), give written notice of the claim before settlement negotiations. Under (2-E), give notice of an action at least 10 days before filing pleadings. Apply these triggers to the relevant recovery transaction, not automatically to every WC Board filing."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:996d82c1-d3b0-4d1f-a5e4-3b35f37c1f09",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:462ef131-fc7d-493c-b402-f7d6f3cba193",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "MO-184",
+      "jurisdiction": "MO",
+      "text": "Call 855-694-4663 to report an injury/WC matter. The plan’s subrogation instructions list this Member Services number. Request transfer to the recovery handler and record the case reference. The source lists this contact. The reviewer did not test a submission. Ask the office which documents it needs and whether it received them. The listing alone does not establish how to serve legal papers, obtain disclosure, confirm a final lien or make payment."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:44c2425e-e709-4caf-952a-a3f8888d5b50",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:6102877d-e68f-460a-b6c7-acece49fb392",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "MO-189",
+      "jurisdiction": "MO",
+      "text": "Call 866-292-0359 to report an injury/accident matter, including work injury, legal representation or accident recovery. The MO HealthNet handbook lists this number for injury and subrogation matters. Ask who will handle recovery. The source lists this contact. The reviewer did not test a submission. Ask the office which documents it needs and whether it received them. The listing alone does not establish how to serve legal papers, obtain disclosure, confirm a final lien or make payment."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:ab69249d-a412-41db-9070-8a53ae92c6f9",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:88719e98-01ca-4813-a484-7d36f155959d",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "MO-190",
+      "jurisdiction": "MO",
+      "text": "Call 877-236-1020 for WC, pending PI/tort/product-liability/medical-malpractice or auto matters. Use this number for the specialty program, as directed in its 2026 subrogation instructions. Home State Health lists a different number for its other plan. The source lists this contact. The reviewer did not test a submission. Ask the office which documents it needs and whether it received them. The listing alone does not establish how to serve legal papers, obtain disclosure, confirm a final lien or make payment."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:b730aeca-b25d-4bcd-9110-1a43736b54f9",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:c947182f-766e-4ab9-9ed5-ca98d2b90028",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "MO-192",
+      "jurisdiction": "MO",
+      "text": "Report work/car accidents and pending PI/tort/product-liability/medical-malpractice matters to Healthy Blue at 833-388-1407 and notify FSD as the Medicaid handbook instructs. Use 800-877-6876 only to discuss an existing accident questionnaire. Use the Healthy Blue number above for the initial report. The source lists this contact. The reviewer did not test a submission. Ask the office which documents it needs and whether it received them. The listing alone does not establish how to serve legal papers, obtain disclosure, confirm a final lien or make payment."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:12e2a9b6-7d34-4376-9bfe-6b7035a0359d",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:4d680a1a-5c2d-4c42-aba9-cb76582c8c3d",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "MS-199",
+      "jurisdiction": "MS",
+      "text": "The reviewer confirmed this reporting contact on November 8, 2026. Contact Optum by fax at 800-842-8810. May 18, 2026 archived state instruction expressly preserves Optum claims/lien contacts only for members enrolled with UHC for dates of service before July 1, 2025. This is a service-date restriction, not an accident-date restriction. UHC is not a current DOM CCO. No transfer to TrueCare or another current plan is inferred. First-referral delivery/acceptance, package and portal eligibility were not operationally tested. This contact is for reporting. The source does not establish the full procedure for later claims requests, settlement or payment."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:f2e921c0-72f2-4286-8603-3ddee1af8727",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:abb246ab-0bc4-4b7f-88f7-97904e23b138",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "NE-239",
+      "jurisdiction": "NE",
+      "text": "The source confirms this plan’s published casualty contact. The agency lists portal links for reference only. The reviewer did not test login, account eligibility or submission. For other states or programs, or for disclosure, a demand or payment, check the instructions for that purpose. Nebraska labels the handler Optum while publishing a Katch-domain mailbox; preserve both source labels without inferring corporate ownership. The contact is confirmed for lien or subrogation questions. Whether it accepts a new referral remains open."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:30e596ab-4105-4509-9077-65333182373d",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:75338cb2-4bdd-437a-8cf4-29a61bfb8055",
+            "revision": 2
+          }
+        },
+        {
+          "assertionRef": {
+            "id": "assertion:1dd3a983-fb23-4810-8886-7a86ad96799b",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:aa7e12ea-6b82-4f7f-a89b-fffc4563e69f",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "NE-241",
+      "jurisdiction": "NE",
+      "text": "The source confirms this plan’s published casualty contact. The agency lists portal links for reference only. The reviewer did not test login, account eligibility or submission. For other states or programs, or for disclosure, a demand or payment, check the instructions for that purpose. The contact is confirmed for lien or subrogation questions. Whether it accepts a new referral remains open."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:587a14a4-2e47-4faa-89ee-6051fd6aefa8",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:72ea5944-1223-420b-b456-555be5836f87",
+            "revision": 2
+          }
+        },
+        {
+          "assertionRef": {
+            "id": "assertion:e657c423-d573-44ce-babc-bf4147c89790",
+            "revision": 2
+          },
+          "blockIndex": 1,
+          "instructionRef": {
+            "id": "instruction:72ea5944-1223-420b-b456-555be5836f87",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "NJ-252",
+      "jurisdiction": "NJ",
+      "text": "The reviewer reports reliably receiving the HMS number immediately when reporting through SOLARIS. Other reporting channels may not. The existing HMS case ID/file number is required before document-portal upload, alongside member DOB and CAPTCHA."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:149aef9e-7c89-41f1-9b93-7c8135feb905",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:dca5175c-4833-4fc8-beaa-9fc6a120f3bb",
+            "revision": 2
+          }
+        },
+        {
+          "assertionRef": {
+            "id": "assertion:ee6a3bba-e92a-46d3-8ec7-2342323159cb",
+            "revision": 2
+          },
+          "blockIndex": 1,
+          "instructionRef": {
+            "id": "instruction:dca5175c-4833-4fc8-beaa-9fc6a120f3bb",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "NJ-255",
+      "jurisdiction": "NJ",
+      "text": "Submit the signed HMS authorization. When reporting by fax, email or another method outside SOLARIS, include the CIF’s beneficiary, injury/incident, treatment/provider, insurance and attorney information. SOLARIS collects the corresponding case information; the reviewer considers a separate CIF generally unnecessary for that route."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:83054724-a4b4-4f53-9dc9-4e1f24b1a55e",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:fe2883c6-e92e-4880-94a3-d5f4d179394b",
+            "revision": 2
+          }
+        },
+        {
+          "assertionRef": {
+            "id": "assertion:a1abc809-7306-4f05-a334-141f9613f0b0",
+            "revision": 2
+          },
+          "blockIndex": 1,
+          "instructionRef": {
+            "id": "instruction:fe2883c6-e92e-4880-94a3-d5f4d179394b",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "NJ-257",
+      "jurisdiction": "NJ",
+      "text": "Request an interim/updated HMS lien amount when needed. The reviewer reports that HMS gives a 30-day timeframe. Use the existing HMS case reference; the state identifies CRUISE/submissions.hms.com for initial, interim and final claims."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:df3ec750-dd7b-46ee-b69e-fd5f7554a0be",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:a2b8998b-196d-4518-b287-d4a9d4c24249",
+            "revision": 2
+          }
+        },
+        {
+          "assertionRef": {
+            "id": "assertion:82e0725f-711c-4aaa-af0c-93c44575a3c5",
+            "revision": 2
+          },
+          "blockIndex": 1,
+          "instructionRef": {
+            "id": "instruction:a2b8998b-196d-4518-b287-d4a9d4c24249",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "NJ-261",
+      "jurisdiction": "NJ",
+      "text": "Make the check payable to Treasurer, State of New Jersey. Include the client’s Medicaid number and name, and the HMS case number. Mail to Health Management Systems, Inc., P.O. Box 416522, Boston, MA 02241-6522."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:6a3a76ac-003d-4390-9419-b0ce19f84f05",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:3db57d44-8ee9-4f46-9dfb-f5ffa50679c1",
+            "revision": 2
+          }
+        },
+        {
+          "assertionRef": {
+            "id": "assertion:b9c249b8-6e3e-4245-98d3-511795e63b60",
+            "revision": 2
+          },
+          "blockIndex": 1,
+          "instructionRef": {
+            "id": "instruction:3db57d44-8ee9-4f46-9dfb-f5ffa50679c1",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "NJ-264",
+      "jurisdiction": "NJ",
+      "text": "Give the gross settlement amount, attorney’s fee and costs. Include a signed settlement statement for PI or a copy of the proposed order for WC."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:869c3956-ab91-455e-abd7-cfa83816bb2d",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:372743f0-4318-4783-871c-5f390458c471",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "NM-265",
+      "jurisdiction": "NM",
+      "text": "The guide gives HMS 30 days to open the case and request missing information. Later timing depends on the volume of claims and information about indirect payments."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:ff1c2ee2-a4c7-48dc-a019-bd01c081d1fc",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:5dcd1280-a101-44b1-8c45-18e2843eaeea",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "NM-268",
+      "jurisdiction": "NM",
+      "text": "Include a medical authorization signed by the client. If an action has been filed, give its name, number and jurisdiction. Include the client’s name and SSN or Medicaid ID, parties, insurers, providers, the recoverable amount, injury date and county, incident details, and the settlement proposal."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:3d4efbe5-54d1-4629-b20d-3c2bb1ecd584",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:570f6696-d7f7-4ea6-ae4d-2f60d4435960",
+            "revision": 2
+          }
+        },
+        {
+          "assertionRef": {
+            "id": "assertion:7a6a682c-7bf3-4c2f-9204-87c701675eea",
+            "revision": 2
+          },
+          "blockIndex": 1,
+          "instructionRef": {
+            "id": "instruction:570f6696-d7f7-4ea6-ae4d-2f60d4435960",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "NY-278",
+      "jurisdiction": "NY",
+      "text": "Use the established written route for the NY HMS report. The reviewer receives the HMS case ID in the first letter or fax and does not report NY cases online."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:215bfbf5-ecbb-41cb-837b-2e6af3526d66",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:686c4401-1fb6-4df2-9880-474e9472b134",
+            "revision": 2
+          }
+        },
+        {
+          "assertionRef": {
+            "id": "assertion:ee8b5d8e-194b-49e0-8fc2-8f8f9d8ed2c8",
+            "revision": 2
+          },
+          "blockIndex": 1,
+          "instructionRef": {
+            "id": "instruction:686c4401-1fb6-4df2-9880-474e9472b134",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "NY-279",
+      "jurisdiction": "NY",
+      "text": "For the described HMS files, use the case information form (CIF) and signed authorization to open a PI or WC case. Later documents are submitted through https://submissions.hms.com/submissions/documentUpload?ctx=CTSCASNY using the existing HMS case ID, member DOB and CAPTCHA."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:6231ec34-6e90-4633-9f12-fb54b6752cf8",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:e4c13c1a-db41-40f4-b4af-4e2564651c36",
+            "revision": 2
+          }
+        },
+        {
+          "assertionRef": {
+            "id": "assertion:f57d6c6b-71a9-4d5b-911d-40293d7b98cb",
+            "revision": 2
+          },
+          "blockIndex": 1,
+          "instructionRef": {
+            "id": "instruction:e4c13c1a-db41-40f4-b4af-4e2564651c36",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "NY-280",
+      "jurisdiction": "NY",
+      "text": "Submit the case information form (CIF) and signed authorization. The reviewer reports the same opening package for PI and WC."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:41e3e2fc-6ca6-4b29-a162-0f352ac00b07",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:b32bec83-bba4-41bd-b397-161343b33739",
+            "revision": 2
+          }
+        },
+        {
+          "assertionRef": {
+            "id": "assertion:1bf4a2a2-25c4-41af-8336-3fe0043cd83f",
+            "revision": 2
+          },
+          "blockIndex": 1,
+          "instructionRef": {
+            "id": "instruction:b32bec83-bba4-41bd-b397-161343b33739",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "NY-281",
+      "jurisdiction": "NY",
+      "text": "In the reviewer’s NY HMS practice, the injury report triggers the initial lien and a separate initial request is unnecessary. The reviewer supplied no timeframe for the initial lien."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:4d98054c-a3f6-47ea-97e0-40f983effbe3",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:fc2500d1-7fd6-4ed3-95a4-09c9d2cdf79b",
+            "revision": 2
+          }
+        },
+        {
+          "assertionRef": {
+            "id": "assertion:a26c4fdf-3d4b-4c66-8ba6-8354e8a50af4",
+            "revision": 2
+          },
+          "blockIndex": 1,
+          "instructionRef": {
+            "id": "instruction:fc2500d1-7fd6-4ed3-95a4-09c9d2cdf79b",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "NY-282",
+      "jurisdiction": "NY",
+      "text": "For the NY HMS files described by the reviewer, request the final figure through the existing-file HMS submissions portal. Give the HMS case reference, as the reviewer does in NJ."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:7f9a8ad6-f0c7-42fd-b71a-e70f3a4bb4de",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:4f46b0da-d656-4a28-b94c-f054ed25086f",
+            "revision": 2
+          }
+        },
+        {
+          "assertionRef": {
+            "id": "assertion:00353567-d9ac-4c2c-9994-47d20de8023c",
+            "revision": 2
+          },
+          "blockIndex": 1,
+          "instructionRef": {
+            "id": "instruction:4f46b0da-d656-4a28-b94c-f054ed25086f",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "NY-283",
+      "jurisdiction": "NY",
+      "text": "For the NY HMS files described by the reviewer, request an updated or interim figure through the existing-file HMS submissions portal. Use the HMS case reference, as the reviewer does in NJ."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:308e08b2-5ebe-4912-9f8f-16bf90e4f492",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:13c9df37-5475-40da-b108-908bd035fe83",
+            "revision": 2
+          }
+        },
+        {
+          "assertionRef": {
+            "id": "assertion:aa6cbb2d-fe2f-41df-98f1-3ce8ab5fc805",
+            "revision": 2
+          },
+          "blockIndex": 1,
+          "instructionRef": {
+            "id": "instruction:13c9df37-5475-40da-b108-908bd035fe83",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "NY-285",
+      "jurisdiction": "NY",
+      "text": "In the supplied NY OMIG/HMS final-lien letter dated October 25, 2025, the payee was New York State Department of Health. The letter gave this mailing address: NEW YORK STATE DEPARTMENT OF HEALTH, P.O. Box 415874, Boston, MA 02241-5874. Include the recipient’s name and recovery case number with payment. Follow the actual file’s current demand for the amount and current instructions."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:5e19dd19-0ba1-4f71-ad1c-9f37da6d9901",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:7a67d0ac-a83c-4ccd-ac4a-2842a61a10f3",
+            "revision": 2
+          }
+        },
+        {
+          "assertionRef": {
+            "id": "assertion:2707c9ea-a891-4fae-972f-dfdaaa8fdfaa",
+            "revision": 2
+          },
+          "blockIndex": 1,
+          "instructionRef": {
+            "id": "instruction:7a67d0ac-a83c-4ccd-ac4a-2842a61a10f3",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "NY-288",
+      "jurisdiction": "NY",
+      "text": "NY HMS accepted the package the reviewer also uses in NJ: the gross settlement, attorney’s fee and costs, with a signed settlement statement for PI or a proposed order for WC. The reviewer cannot confirm what HMS specifically requests on a NY WC settlement. NY WC settlement requirements remain open. Separately, the published OMIG reduction process calls for a written request with settlement breakdown and other liens."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:8790fd6f-ab11-4000-823f-22855af01037",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:eef9fc9a-16ee-4041-a402-c7a8f4dc6e3b",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "OH-293",
+      "jurisdiction": "OH",
+      "text": "The form marks the following fields with a star: member name, DOB, SSN, accident date, insurer name/phone/claim number, plaintiff attorney name, submitter name and CAPTCHA. Contractor requires signed HIPAA release. Insurer claim number is distinct from an existing Medicaid recovery case number."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:22a2c81f-d6a8-479a-abc5-990d8060ca24",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:19c7a6d4-33bd-4413-b46b-6b4063e1973d",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "OK-304",
+      "jurisdiction": "OK",
+      "text": "Request the lien calculation in writing. Include the authorization to release protected health information, member name and date of birth, SSN or Medicaid ID, loss date, injury type, and the requester’s phone, fax and email."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:41f03154-e90a-4b10-9370-08e31cc69e10",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:4c6d95dc-93f7-44d0-8f68-1179a16abb10",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "OK-305",
+      "jurisdiction": "OK",
+      "text": "Request a lien calculation in writing with a valid Authorization to Release PHI. Give the member’s name, date of birth, SSN or Medicaid ID, date of loss and injury type. Identify the requester and give their phone, fax and email. Submit to liens@okhca.org or OHCA TPL Unit, 4345 N Lincoln Blvd, Oklahoma City OK 73105."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:cec901cb-e919-483b-b883-1b109c594dc2",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:54fec383-1aa6-41dd-bf9a-d904a5ccc721",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "SC-325",
+      "jurisdiction": "SC",
+      "text": "The plan’s published email for notice is subrogationreferrals@humana.com. The source confirms this plan’s published casualty contact. The agency lists portal links for reference only. The reviewer did not test login, account eligibility or submission. For other states or programs, or for disclosure, a demand or payment, check the instructions for that purpose."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:dfda4dd0-5dbc-4fa5-bb3b-bb5e043358b2",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:5ebdfaf6-1661-4b86-aee8-d9d63d2e5a34",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "SC-330",
+      "jurisdiction": "SC",
+      "text": "The plan’s published email for notice is submitreferrals@katchiq.com. The source confirms this plan’s published casualty contact. The agency lists portal links for reference only. The reviewer did not test login, account eligibility or submission. For other states or programs, or for disclosure, a demand or payment, check the instructions for that purpose."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:e7323a66-4c13-472a-84db-235e35a99e66",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:40d0ab80-7af8-40e6-8ceb-ff90147691c4",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "SC-331",
+      "jurisdiction": "SC",
+      "text": "The plan’s published email for notice is subrogationreferrals@katchiq.com. The source confirms this plan’s published casualty contact. The agency lists portal links for reference only. The reviewer did not test login, account eligibility or submission. For other states or programs, or for disclosure, a demand or payment, check the instructions for that purpose."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:7b709a2a-a555-4382-838f-39cbbd7a157b",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:0369e853-6f29-4bbb-ae31-be1309505b68",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "TX-343",
+      "jurisdiction": "TX",
+      "text": "To correct a loss date, give the Tort case number, client name, original date and corrected date. Update the existing case to avoid opening a duplicate."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:e1452a12-839c-46ae-8e19-9dc0a104ae1d",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:ef96578b-9e46-40d1-ace5-991e41537a69",
+            "revision": 2
+          }
+        },
+        {
+          "assertionRef": {
+            "id": "assertion:9a79cd2d-7efe-445a-a336-8d422f2269a0",
+            "revision": 2
+          },
+          "blockIndex": 1,
+          "instructionRef": {
+            "id": "instruction:ef96578b-9e46-40d1-ace5-991e41537a69",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "UT-355",
+      "jurisdiction": "UT",
+      "text": "Give the recipient’s name, Social Security number and date of birth, the attorney’s name, known adverse parties and their insurance carrier. Include the incident date and a short description of the claim."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:efda4fbf-7b34-4d7d-b940-d96c6b2adac9",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:00c0e775-a417-4555-aa9e-9c3a0878e04f",
+            "revision": 2
+          }
+        },
+        {
+          "assertionRef": {
+            "id": "assertion:0e6bbc0f-718f-41cd-be1f-62f59256fccb",
+            "revision": 2
+          },
+          "blockIndex": 1,
+          "instructionRef": {
+            "id": "instruction:00c0e775-a417-4555-aa9e-9c3a0878e04f",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "UT-358",
+      "jurisdiction": "UT",
+      "text": "Under section 26B-3-1011(1)(b), counsel has 30 days from retention for the claim or from when counsel knew or should have known of Medicaid assistance, as the section specifies. The recipient has a separate 10-day notice trigger."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:21662085-1f4f-4761-b10f-ac8e7f34b2fb",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:77b76be2-767d-4052-b1f0-44b43b5089c2",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "WA-376",
+      "jurisdiction": "WA",
+      "text": "Open the request under My requests to communicate with HCA. Ask status questions there so the correspondence stays with the original request."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:9b791fb8-9204-4cfb-aacc-a3089d09c1c9",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:c66c398f-01c3-4f37-92ca-6e3fb74c6770",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "WA-378",
+      "jurisdiction": "WA",
+      "text": "For PI subrogation claims-ledger disclosure, provide HCA 80-020 naming HCA as discloser and counsel as recipient, plus the representation/incident information listed by HCA. Use the form’s subrogation block: HCACasualtyUnit@hca.wa.gov, fax 360-753-3077, or PO Box 45561, Olympia WA 98504-5561. These directions cover sending authorization and documents for disclosure. They do not establish whether email can open a case in place of SAW or how to report a WC claim."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:1d5816ec-30a6-4e32-8a15-e14fbd32ddc5",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:e492bce8-c5d1-49f9-b8ae-b80d0c40c05e",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "WA-379",
+      "jurisdiction": "WA",
+      "text": "Use separate correspondence for each client. Give the full name, SSN or ProviderOne number, accident date and type, injuries, and date treatment ended. Include attorney, insurer and adjuster details, claim and policy numbers, and PIP or MedPay availability. Provide HIPAA authorization naming HCA."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:f12d9c4a-b828-4374-8747-18eca6059c52",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:405d5d45-793f-4e36-aa9f-5d5dcd92c207",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "WA-381",
+      "jurisdiction": "WA",
+      "text": "Notify HCA when filing a claim or action, negotiating settlement or accepting an offer. Counsel must contact HCA 30 days before disbursing settlement funds."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:3dc500aa-01bf-403a-be13-e025aef77138",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:4e13d48a-75ac-4131-9b55-6cd71f4e816d",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "WA-385",
+      "jurisdiction": "WA",
+      "text": "The plan’s published fax for notice is 844-634-2520. The source confirms this plan’s published casualty contact. The agency lists portal links for reference only. The reviewer did not test login, account eligibility or submission. For other states or programs, or for disclosure, a demand or payment, check the instructions for that purpose. Whether the plan accepts WC notice this way remains open. A shared route for state fee-for-service claims does not answer that question."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:34662386-ac1b-476a-b6f7-f6a7d1b11dcf",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:6406004b-8150-4257-aa7c-dc5d168a0365",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "WA-386",
+      "jurisdiction": "WA",
+      "text": "The plan’s published email for notice is centenereferrals@rawlingscompany.com. The source confirms this plan’s published casualty contact. The agency lists portal links for reference only. The reviewer did not test login, account eligibility or submission. For other states or programs, or for disclosure, a demand or payment, check the instructions for that purpose. Whether the plan accepts WC notice this way remains open. A shared route for state fee-for-service claims does not answer that question."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:ad97a5dc-e1d0-4633-823d-08029d9d2279",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:48b60b12-523f-4aef-a8ce-973936cae9c4",
+            "revision": 2
+          }
+        },
+        {
+          "assertionRef": {
+            "id": "assertion:4fabbeb1-17d1-4a48-b4ab-42e6824f7255",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:93cf6ed5-6279-4103-b145-3cde76c3d09f",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "WA-387",
+      "jurisdiction": "WA",
+      "text": "The plan’s published email for notice is subrogationreferrals@katchiq.com. The source confirms this plan’s published casualty contact. The agency lists portal links for reference only. The reviewer did not test login, account eligibility or submission. For other states or programs, or for disclosure, a demand or payment, check the instructions for that purpose. Whether the plan accepts WC notice this way remains open. A shared route for state fee-for-service claims does not answer that question."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:e417b560-abe9-434d-966c-93303081f5c4",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:50ff2efe-3da6-4110-bc19-8c9fafff4a93",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "WA-388",
+      "jurisdiction": "WA",
+      "text": "The plan’s published fax for notice is 866-926-0046. The source confirms this plan’s published casualty contact. The agency lists portal links for reference only. The reviewer did not test login, account eligibility or submission. For other states or programs, or for disclosure, a demand or payment, check the instructions for that purpose. Whether the plan accepts WC notice this way remains open. A shared route for state fee-for-service claims does not answer that question."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:bfe530bc-22f8-4ced-adfa-071c2fbc4d3c",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:86302c7e-113b-4c55-8c17-1d06597c99b4",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "WI-392",
+      "jurisdiction": "WI",
+      "text": "The HMS claim/lien request and document submission pages require the HMS ID/File Number from correspondence, the member’s date of birth, and a completed CAPTCHA. These requirements apply when accessing an existing file. Initial notification is separate."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:cd735bb3-7372-4e40-bcff-c4715641a5a4",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:8b59e6ab-a06f-45f7-b9bd-98713388ffb7",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "WI-394",
+      "jurisdiction": "WI",
+      "text": "Use Wisconsin SOLARIS PLUS to open or manage the casualty file. If portal submission fails, return the Subrogation Recovery Information Form with a member-signed HIPAA release. HMS describes case-management entry and a Subrogation/Recovery letter after receipt."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:9d44ae23-5cc6-45bc-8861-039e97000913",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:05ef8f72-3c37-4637-99bb-641d3e0cb8fd",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "WI-397",
+      "jurisdiction": "WI",
+      "text": "Include the representation letter, member’s name and SSN, incident date and injuries, known third parties and their contact information, and a valid HIPAA release."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:a39e9259-a82d-4c2b-817e-912f0f70c64a",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:cd833232-2575-4bea-a951-44537ae5f5a4",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "WV-406",
+      "jurisdiction": "WV",
+      "text": "The HMS claim/lien request and document submission pages require the HMS ID/File Number from correspondence, the member’s date of birth, and a completed CAPTCHA. These requirements apply when accessing an existing file. Initial notification is separate."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:c5a7c109-0d22-4e3c-b160-8cc8ac19c749",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:4cb4bbc9-7bc0-4b72-80f8-a2cd4427e1c9",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "WY-416",
+      "jurisdiction": "WY",
+      "text": "After the accident report, Medicaid asks the attorney for a representation letter and investigates the related benefits it paid. It sends a subrogation notice and HIPAA authorization. Sign and return the authorization with identification."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:2d0bc2ff-3769-47e8-ac96-99cffd261ec8",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:ced672ef-4757-459b-8ef4-501cf42b3628",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "AL-013",
+      "jurisdiction": "AL",
+      "text": "For personal injury, use the published lien-request page with the existing HMS reference and member information. You can use that request without waiting to see whether an initial figure arrives automatically. Keep the request and response. Check the date, amount, related services, and whether the figure is interim or final. Seek clarification if its status is unclear. Check later-request requirements and WC applicability separately."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:1e63e2f8-4ae3-41f3-b62f-f6fb83eea7ba",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:7c041282-71c5-46c6-9707-f2680330e32c",
+            "revision": 2
+          }
+        },
+        {
+          "assertionRef": {
+            "id": "assertion:3a507f02-2684-40d8-b665-b026bd488dba",
+            "revision": 2
+          },
+          "blockIndex": 1,
+          "instructionRef": {
+            "id": "instruction:7c041282-71c5-46c6-9707-f2680330e32c",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "AZ-035",
+      "jurisdiction": "AZ",
+      "text": "Complete the public Arizona Casualty Subrogation Recovery Information Form. Select “Work Related” for a WC claim. The form has fields for attorney and general submitter information."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:a1c2c774-672b-473b-9bd4-f86190d18325",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:f9d070d9-5146-4258-9e21-4016708bf483",
+            "revision": 2
+          }
+        },
+        {
+          "assertionRef": {
+            "id": "assertion:12c770ab-bd13-484c-9d3a-5d46db306f34",
+            "revision": 2
+          },
+          "blockIndex": 1,
+          "instructionRef": {
+            "id": "instruction:f9d070d9-5146-4258-9e21-4016708bf483",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "CA-039",
+      "jurisdiction": "CA",
+      "text": "Complete the WC fields online. Submit the form without attachments. DHCS says case updates should go through channels other than mail."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:e2f0c4b5-4229-4b91-ba31-80b5a1dedc28",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:bbf07cf2-414c-4965-b4a6-1869210ff411",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "CO-053",
+      "jurisdiction": "CO",
+      "text": "According to the practitioner, HMS assigns a case number when you complete an initial online report through SOLARIS or SOLARIS PLUS."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:c6bb7219-0c05-4d5b-b6c8-e3b10274cbb8",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:20ee8fad-fe62-43c7-a384-9715a9c8cb18",
+            "revision": 2
+          }
+        },
+        {
+          "assertionRef": {
+            "id": "assertion:28798a46-4d08-4cf3-bd2d-534172f2ffc0",
+            "revision": 2
+          },
+          "blockIndex": 1,
+          "instructionRef": {
+            "id": "instruction:20ee8fad-fe62-43c7-a384-9715a9c8cb18",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "CO-054",
+      "jurisdiction": "CO",
+      "text": "Send a letter of representation and a HIPAA-compliant authorization. In the letter, include the injured person’s name, Medicaid ID or SSN, date of birth, incident date and type, injuries, insurer contact and claim number, and the attorney’s contact details."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:ef981c15-8cb4-4fd5-8338-d2441f8f1a8d",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:fa0ddc41-b42f-4ef2-803a-bcf09013a67d",
+            "revision": 2
+          }
+        },
+        {
+          "assertionRef": {
+            "id": "assertion:bfaefbe8-d9a2-4a43-b380-cda0f691c892",
+            "revision": 2
+          },
+          "blockIndex": 1,
+          "instructionRef": {
+            "id": "instruction:fa0ddc41-b42f-4ef2-803a-bcf09013a67d",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "CO-058",
+      "jurisdiction": "CO",
+      "text": "The agency cites C.R.S. 25.5-4-301(6) and says notice of an action is due within 15 days."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:64ea218a-80f8-49d1-aadc-f25ce7489b64",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:07fc7859-cefa-4d65-9756-b25863770cd7",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "CO-060",
+      "jurisdiction": "CO",
+      "text": "Check the actual demand for the remittance instructions and reference values for this file. The published payee and dedicated payment address are documented. Which types of identifiers are mandatory remains unclear. Ask the recovery office for clarification if the demand omits a required reference or conflicts with the published instructions."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:0c296e8b-c471-4341-938a-8e643267ae13",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:ac139abc-074c-4841-b3de-a925df754d6f",
+            "revision": 2
+          }
+        },
+        {
+          "assertionRef": {
+            "id": "assertion:b1a89dbc-6195-4ac9-a888-29d00f8d4cda",
+            "revision": 2
+          },
+          "blockIndex": 1,
+          "instructionRef": {
+            "id": "instruction:ac139abc-074c-4841-b3de-a925df754d6f",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "FL-075",
+      "jurisdiction": "FL",
+      "text": "At settlement, request the file’s updated lien amount from the Florida TPL Recovery Unit. Providers may bill AHCA after the initial statement. Use the updated demand for the file and treat the early figure as preliminary."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:249b9457-8a73-4e66-95c5-b5317d4dc4b9",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:64d2692c-0ad3-4259-948e-a1f0b8108ef5",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "GA-079",
+      "jurisdiction": "GA",
+      "text": "The Subrogation Unit checks eligibility at the time of the accident or injury, determines DCH’s injury-related expenses, and prepares the related medical claims history."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:61511033-5039-4816-bcf8-4d35021a9133",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:59dd777e-fad6-41f0-911d-6143a79302ad",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "GA-081",
+      "jurisdiction": "GA",
+      "text": "Counsel can use the documented request process for the initial breakdown without waiting to see whether it arrives automatically. Automatic delivery remains unconfirmed. Keep the request and response. Check whether the response lists paid claims or gives a final demand. Match injury-related services to actual payer periods and account for each plan’s interest separately."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:b4302f67-b5fb-47e7-9790-066930e2f096",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:4a13848b-3185-45cd-a7c5-3bb05122885c",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "IL-113",
+      "jurisdiction": "IL",
+      "text": "For a YouthCare program inquiry, email ILYouthCare@centene.com or call 844-289-2264 and ask who handles casualty recovery. Keep the YouthCare program distinct from standard Meridian. A provider billing payer ID does not establish how counsel should give notice. DCFS.HealthPlan@illinois.gov and 800-232-3798 are for coverage and advocacy coordination. A subrogation desk at those contacts remains unverified."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:814d8aaf-76ac-4e76-b3de-ad0abed3c726",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:20dc80eb-0fdb-4502-824e-b0e1018c513e",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "KY-127",
+      "jurisdiction": "KY",
+      "text": "For coverage outside Ohio Medicaid, CareSource directs subrogation and WC recovery inquiries to Rawlings at CareSourceManualReferrals@rawlingscompany.com or 855-967-6617. This supports a shared PI and WC route for CareSource. Other Kentucky plans’ exceptions and Carelon’s acknowledgment of historical Anthem claims remain unconfirmed."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:83e6e752-24c8-4d70-a077-6ea8de2ffb3d",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:4fbfc882-a570-4bfa-9328-834c24cd6df6",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "LA-140",
+      "jurisdiction": "LA",
+      "text": "Louisiana’s current plan contacts are documented. For each file, confirm AmeriHealth’s attorney intake or LHCC’s WC route as applicable, along with the assigned handler, required documents, acknowledgment and covered service dates. For prior UHC-paid interests, use the user-confirmed Optum/Katch referral route and verify the file’s acceptance and assigned handler. The legacy UHC run-out contact remains available for backup."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:f41362d0-1d10-4119-a06e-ebc26caf8248",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:4aa3bcac-6729-48cb-a40d-2f4205d70c3b",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "LA-149",
+      "jurisdiction": "LA",
+      "text": "Send subrogation documentation and inquiries to subrogation@amerihealthcaritas.com. The manual lists this address for provider overpayment worksheets and related documents. Ask the department how counsel should give formal first notice or serve papers. The department’s inquiry and documentation contact is published. Formal new-case intake remains unconfirmed. The review did not test a submission or verify legal service, disclosure authority, a final lien or payment instructions."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:0447ebe9-e999-4ecf-a7b0-e1fce025ba0e",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "fixture:68747353-091f-4604-8416-700269aafa86",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "LA-151",
+      "jurisdiction": "LA",
+      "text": "The reviewer confirmed Optum as UHC’s operational subrogation contact. For a referral or case information, use https://subroreferrals.com/ or call Optum subrogation at 888-870-8842. The current Katch-branded FAQ describes One Healthcare ID and case setup. It lists PDF, DOC, DOCX and TIFF uploads, up to 3 files and 1.95 MB per file. Provide the pertinent member and accident details.\n\nIdentify UHC Louisiana, the member, and the relevant paid-claim or service periods. Confirm acceptance or reassignment for the individual file. UHC run-out at 866-675-1607 remains a backup for departmental escalation through the published September 30, 2027 support period. Check acceptance, lien figures and settlement instructions with the file’s handler.\n\nPublic sources independently verify Optum support and describe the portal functions. Appointment and acceptance of individual legacy Louisiana files still require confirmation. The review involved no filing, account creation, upload of protected health information or test transaction."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:9fa5a4fd-c80a-40ab-8850-c9cac5176693",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:4df0a1df-de26-4438-9487-784d55e1ea61",
+            "revision": 2
+          }
+        },
+        {
+          "assertionRef": {
+            "id": "assertion:fe5ad6d3-3bbd-42b5-b994-475232adb58d",
+            "revision": 2
+          },
+          "blockIndex": 1,
+          "instructionRef": {
+            "id": "instruction:4df0a1df-de26-4438-9487-784d55e1ea61",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "MD-156",
+      "jurisdiction": "MD",
+      "text": "After the prescribed notice, the Department’s rule requires written acknowledgment within 3 business days and the amount with an itemized charge list within 15 business days. It also describes written confirmation of Medicaid or MCO status. Issuance of a particular recovery-number format remains unconfirmed."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:504e20c1-b92d-434e-b7cd-ee974f23a6d5",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:f34aee60-723a-4345-bad6-e433bb105096",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "MD-157",
+      "jurisdiction": "MD",
+      "text": "Under COMAR .04E–G, written acknowledgment is required within 3 business days after notice. The claim amount and itemized charges are required within 15 business days after notice. Additional charges may update the claim."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:aaf772e3-da5a-4c87-8990-9815fa7ae050",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:93734706-d1da-460c-a86a-5184fd071ce9",
+            "revision": 2
+          }
+        },
+        {
+          "assertionRef": {
+            "id": "assertion:b888e8d9-0481-4242-9af4-1b67ee496f6f",
+            "revision": 2
+          },
+          "blockIndex": 1,
+          "instructionRef": {
+            "id": "instruction:93734706-d1da-460c-a86a-5184fd071ce9",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "ME-168",
+      "jurisdiction": "ME",
+      "text": "Send written Medicaid recovery claim notice to Director, MaineCare Services, DHHS, 11 State House Station, Augusta ME 04333-0011. The Department publishes this general notice address for the mail route. Identifying that route requires no portal account or records authorization. Follow section 14 claim or pleading notice timing where applicable."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:2e8b562e-acb2-4442-a2dc-f077a8b9d56b",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:0341e9c5-ec6e-43a9-8585-98806a4eaed1",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "MO-180",
+      "jurisdiction": "MO",
+      "text": "MHD needs a completed HIPAA release before discussing the case with anyone other than the participant. Obtain the current accident report form for the additional fields."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:090dc04c-3db9-42a1-934e-247e448b0a5e",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:32e52cee-d876-4d30-845f-36bad2bdfa80",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "NC-222",
+      "jurisdiction": "NC",
+      "text": "For an inquiry to Rawlings, email CenteneReferrals@rawlingscompany.com, call 888-285-1276, or fax 502-440-1100, attention Manual File Coordinator. The address at 4 Eden Parkway, La Grange, KY 40031 and the North Carolina assignment come from the August 2022 attorney directory. The reviewer endorses continued use of this inquiry lead. The current appointment after the merger has yet to be confirmed independently. WellCare NC Medicaid merged into Carolina Complete effective April 1, 2026. Count them as one current PHP."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:9c01ac69-2d1f-4395-9395-9aa22051ec0c",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:63b37a09-b8a0-4ce6-b641-d79d9cbd381a",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "NC-229",
+      "jurisdiction": "NC",
+      "text": "For an inquiry to Rawlings, email CenteneReferrals@rawlingscompany.com, call 888-285-1276, or fax 502-440-1100, attention Manual File Coordinator. The address at 4 Eden Parkway, La Grange, KY 40031 and the North Carolina assignment come from the August 2022 secondary attorney directory. The reviewer endorses continued use of this inquiry lead. The current appointment after the merger has yet to be confirmed independently. WellCare NC Medicaid merged into Carolina Complete effective April 1, 2026. Count them as one current PHP."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:66342707-a2b9-419a-a9f8-7ecf87ade871",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:835d1472-8d7c-4d0b-a3ac-4f08d9d0819e",
+            "revision": 2
+          }
+        },
+        {
+          "assertionRef": {
+            "id": "assertion:a071221a-917f-415f-8193-eaf4de270f1c",
+            "revision": 2
+          },
+          "blockIndex": 1,
+          "instructionRef": {
+            "id": "instruction:835d1472-8d7c-4d0b-a3ac-4f08d9d0819e",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "NJ-253",
+      "jurisdiction": "NJ",
+      "text": "The initial lien is expected after the first injury report. The reviewer reports a 60-day timeframe stated by HMS. Request an interim or updated amount or a final amount as needed. The stated timeframe for each of those requests is 30 days."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:bfa5eed9-fb1c-4ece-8c02-b173cac69707",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:8dc45595-366b-4eb7-8448-bd2fd1a69f01",
+            "revision": 2
+          }
+        },
+        {
+          "assertionRef": {
+            "id": "assertion:4921b189-e68c-4fe2-b1ef-0f06ab95110f",
+            "revision": 2
+          },
+          "blockIndex": 1,
+          "instructionRef": {
+            "id": "instruction:8dc45595-366b-4eb7-8448-bd2fd1a69f01",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "NJ-254",
+      "jurisdiction": "NJ",
+      "text": "The practitioner prefers SOLARIS for immediate issuance of the HMS case ID. Reporting by fax, email or phone is also used, with less certainty about immediate receipt. Obtain the HMS number before using the document upload page."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:780304db-13b3-49cc-a4be-33ad016b9e0f",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:d7454bf1-35d3-41c2-89b3-150affb405c8",
+            "revision": 2
+          }
+        },
+        {
+          "assertionRef": {
+            "id": "assertion:3a607a73-5172-4f6a-8ebf-fcad2cd3b308",
+            "revision": 2
+          },
+          "blockIndex": 1,
+          "instructionRef": {
+            "id": "instruction:d7454bf1-35d3-41c2-89b3-150affb405c8",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "NJ-256",
+      "jurisdiction": "NJ",
+      "text": "Submit the signed HMS authorization. SOLARIS collects the case information, so the reviewer considers a separate case information form (CIF) generally unnecessary on that route. For fax, email or other reporting outside SOLARIS, submit the CIF. To upload documents, use https://submissions.hms.com/submissions/documentUpload?ctx=CTSCASNJ with the existing HMS case ID, member’s date of birth and CAPTCHA."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:686870ee-d8b4-4305-830f-99ebffa5e998",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:4b8d6ae6-da5e-48af-860e-62092441ea49",
+            "revision": 2
+          }
+        },
+        {
+          "assertionRef": {
+            "id": "assertion:b53035c8-c5f8-4405-82ce-28464f6fa61e",
+            "revision": 2
+          },
+          "blockIndex": 1,
+          "instructionRef": {
+            "id": "instruction:4b8d6ae6-da5e-48af-860e-62092441ea49",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "NJ-258",
+      "jurisdiction": "NJ",
+      "text": "Request the final HMS lien amount. The reviewer supplies an HMS-stated timeframe of 30 days for the final figure. The stated timeframe is 30 days for claim disputes and 45 days for compromise requests."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:3013014b-85d6-4f6f-aec5-a13d6b230487",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:08cd0d5d-6fd0-4c43-bded-54e8791e00b8",
+            "revision": 2
+          }
+        },
+        {
+          "assertionRef": {
+            "id": "assertion:71bbc2b3-c3b5-4917-9f6b-7031d302c111",
+            "revision": 2
+          },
+          "blockIndex": 1,
+          "instructionRef": {
+            "id": "instruction:08cd0d5d-6fd0-4c43-bded-54e8791e00b8",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "NJ-259",
+      "jurisdiction": "NJ",
+      "text": "The initial HMS lien is expected after the first injury report. The reviewer reports a 60-day timeframe stated by HMS. Include the signed authorization in the reporting package."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:db214ba9-7f4a-4ce9-8f45-ceaa68fa327a",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:8fb0f2c6-086c-4168-a3cf-ef6683b1a236",
+            "revision": 2
+          }
+        },
+        {
+          "assertionRef": {
+            "id": "assertion:5b090aa8-2045-41ac-9b1e-0b8a9edff339",
+            "revision": 2
+          },
+          "blockIndex": 1,
+          "instructionRef": {
+            "id": "instruction:8fb0f2c6-086c-4168-a3cf-ef6683b1a236",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "NJ-260",
+      "jurisdiction": "NJ",
+      "text": "The state page describes prompt notice of an action or settlement."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:3a74a7a0-6766-4cfe-952f-9dd46456e0be",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:1e93ebd6-6ad8-4d58-92c9-633d54bb6ac0",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "NY-284",
+      "jurisdiction": "NY",
+      "text": "Notify HMS as soon as possible. In the reviewer’s NY practice, early notice is intended to protect the client and counsel and start lien development before Medicaid recovery issues can delay resolution."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:96452892-3d69-4ab6-be06-8e8ae5df22a4",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:8259572f-7fcf-4f59-b96b-e262c67a237f",
+            "revision": 2
+          }
+        },
+        {
+          "assertionRef": {
+            "id": "assertion:f249672a-c597-440f-927f-d1e4afa97e3f",
+            "revision": 2
+          },
+          "blockIndex": 1,
+          "instructionRef": {
+            "id": "instruction:8259572f-7fcf-4f59-b96b-e262c67a237f",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "NY-287",
+      "jurisdiction": "NY",
+      "text": "Send written notice of the Medicaid injury claim to HMS New York Casualty / Gainwell at nysubro@gainwelltechnologies.com, by fax to 877-476-9126, or by mail to HMS Casualty Recovery Unit, PO Box 22053, Albany, NY 12201-2055. The program’s preferred phone number is available for intake assistance. This is the published program notice route. Check formal lawsuit service separately and verify file opening for the individual case. The reviewer sends NY reports outside the portal and uses the portal for later requests on existing files."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:f301d768-3df1-4569-891a-10aee4bf3b85",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:f0b07265-5836-436d-9ca3-5344782988cc",
+            "revision": 2
+          }
+        },
+        {
+          "assertionRef": {
+            "id": "assertion:1342f651-5a02-4be0-bc08-80808b69105a",
+            "revision": 2
+          },
+          "blockIndex": 1,
+          "instructionRef": {
+            "id": "instruction:f0b07265-5836-436d-9ca3-5344782988cc",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "OH-289",
+      "jurisdiction": "OH",
+      "text": "After receiving the signed referral and release package, HMS enters the file and sends a recovery letter. It sends a related claims printout about two to three weeks later. The printout may be interim or final."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:189027cc-1239-4149-88fa-8cdaa4c6b66e",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:65946669-af8c-48e2-ae47-bdb77a37bf18",
+            "revision": 2
+          }
+        },
+        {
+          "assertionRef": {
+            "id": "assertion:5803722d-eaee-4e95-8d5b-dacf614854b1",
+            "revision": 2
+          },
+          "blockIndex": 1,
+          "instructionRef": {
+            "id": "instruction:65946669-af8c-48e2-ae47-bdb77a37bf18",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "OH-296",
+      "jurisdiction": "OH",
+      "text": "After the referral and release package and the recovery letter, Ohio HMS sends a claims printout that may be interim or final. Ask the Tort Recovery Unit for the file’s current statement and check whether further bills may affect it."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:b2fb8cfb-903c-450a-822e-40b7943b7bad",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:4fe71ac6-f7c3-4e5f-954f-b2c520af1d95",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "OH-301",
+      "jurisdiction": "OH",
+      "text": "When the settlement amount is final and the Ohio lien is still pending, call Ohio Tort Recovery at 888-245-9019 to request a compromise form. The unit’s FAQ says the completed form needs written assurances that the stated amount covers the total settlement or judgment across all parties and that no recovery against another party is being or will be pursued. The FAQ gives a settlement statement or offer as evidence of the total."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:2731eed3-f867-48fc-80b2-164a3f026a06",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:433c7164-7327-4c33-822e-730e4b1aff1f",
+            "revision": 2
+          }
+        },
+        {
+          "assertionRef": {
+            "id": "assertion:ee99a17b-c7ca-4e9f-a6f4-b0bbc747a010",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:c30d0f3c-6b8c-4ea2-b1bd-c58c57e1be2f",
+            "revision": 2
+          }
+        },
+        {
+          "assertionRef": {
+            "id": "assertion:6a9bebb2-080b-475e-948f-7c7fb0d67781",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:f09c1fd3-dd57-4a3c-8241-dfcf27570e56",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "TN-341",
+      "jurisdiction": "TN",
+      "text": "Complete the current TennCare Subrogation Interest Inquiry Form and HIPAA release. Fax both to TennCare c/o Benefit Recovery at 615-734-5097. Send both to the patient’s MCO by its currently published fax or by certified mail, return receipt requested. Current MCO faxes are BlueCare/TennCare Select 423-535-1979, UHC/Katch 877-200-0207, and Wellpoint/Carelon 844-634-2520. These directions cover the published initial subrogation-interest inquiry. Formal litigation service and final-demand procedures fall outside the scope of this source."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:956952cc-7845-46b2-aa67-0093ecefde27",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:45f5c149-753a-405f-8044-9b9c4dc7987b",
+            "revision": 2
+          }
+        },
+        {
+          "assertionRef": {
+            "id": "assertion:632f16c2-6cf4-4921-a9e5-d763333b2dce",
+            "revision": 2
+          },
+          "blockIndex": 1,
+          "instructionRef": {
+            "id": "instruction:45f5c149-753a-405f-8044-9b9c4dc7987b",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "TX-345",
+      "jurisdiction": "TX",
+      "text": "Give the name, date of birth, Medicaid ID or SSN, injury date and representation details. HMA-6700 authorization is required for itemization."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:a1b5e5ff-635f-40e8-af0a-3bb5dfee3d52",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:c2c1c9a4-20d7-49e2-ba73-77f56ff115e0",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "TX-347",
+      "jurisdiction": "TX",
+      "text": "The Texas outline describes attaching to the Medicaid notice an authorization signed by the recipient or by someone authorized under a power of attorney. The outline also directs use of the Medicaid ID on later correspondence."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:f658d411-5c40-48fa-88ce-34a00671a9ba",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:70466a85-36a4-48fd-b8a1-51b0f9481f99",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "UT-359",
+      "jurisdiction": "UT",
+      "text": "Healthy U’s UMIC SFY2023–27 contract, amended effective July 1, 2024, requires notice to ORS of potential PI cases. Recovery may be assigned to the plan at discretion, and any assignment must be in writing. Listed conditions include the absence of other FFS, PMHP or health-plan claims in the recovery action and of an ORS action already underway. The contract states automatic termination on June 30, 2027. Verify the file’s written assignment, any later amendments, and the terms for other plans or programs."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:3376691d-1a02-4a20-a108-2cbd7fbdb8c4",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:32b68141-b44d-43d8-abc0-5ecdf786f123",
+            "revision": 2
+          }
+        },
+        {
+          "assertionRef": {
+            "id": "assertion:d027bf56-6b46-4630-9b6a-99a220267f14",
+            "revision": 2
+          },
+          "blockIndex": 1,
+          "instructionRef": {
+            "id": "instruction:32b68141-b44d-43d8-abc0-5ecdf786f123",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "WI-391",
+      "jurisdiction": "WI",
+      "text": "After receiving the information form and signed release, HMS enters the file and sends a Subrogation/Recovery letter. For a claims response, the recovery page estimates about 10 business days and the FAQ says typically two to three weeks. The sources describe related claims and interim or final statements."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:cd4be716-aabf-4395-a98e-74235efd4972",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:24a32bf8-9391-4d77-8662-da8153e99ffa",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "WI-396",
+      "jurisdiction": "WI",
+      "text": "According to the practitioner, HMS assigns a case number when you complete an initial online report through SOLARIS or SOLARIS PLUS."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:288cb1ab-6e30-4d95-8b61-7ae7c0c535ec",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:bbeb974b-e909-43d7-87b2-a558dd05ac1e",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "WI-402",
+      "jurisdiction": "WI",
+      "text": "HMS says it reviews each request to identify who will provide the lien amount. This may be an agency or county, an HMO or MCO, or both. Separate plan interests may still apply."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:c7cc6f7b-a5ff-4c81-b65d-140e831c970c",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:091f93db-afc3-4962-96e5-dc23861ecd00",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "WV-408",
+      "jurisdiction": "WV",
+      "text": "According to the practitioner, HMS assigns a case number when you complete an initial online report through SOLARIS or SOLARIS PLUS."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:5ac36551-c9da-44a5-9089-347cc24e46a9",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:3b7a47f4-b754-4472-8eea-82a10081ac84",
+            "revision": 2
+          }
+        },
+        {
+          "assertionRef": {
+            "id": "assertion:0daf00c2-712d-4d2b-9518-644cbaa2a2e3",
+            "revision": 2
+          },
+          "blockIndex": 1,
+          "instructionRef": {
+            "id": "instruction:3b7a47f4-b754-4472-8eea-82a10081ac84",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "AR-023",
+      "jurisdiction": "AR",
+      "text": "Under the Arkansas PASSE agreement, DHS classifies casualty cases. The PASSE may pursue recovery in a total-plan case and must notify DHS before negotiating a settlement so DHS can check for fee-for-service or reinsurance payments. For joint or mass-tort cases, the PASSE refers the case to DHS, which investigates and negotiates recovery. Identify any separately paid fee-for-service interests.\n\nSend CareSource PASSE subrogation or WC inquiries to Rawlings at CareSourceManualReferrals@rawlingscompany.com or call 855-967-6617. The 2026 Arkansas Total Care manual assigns motor vehicle, casualty, tortfeasor liability, restitution, and WC subrogation to Rawlings at 888-285-1276.\n\nFor Empower, call Member Services at 866-261-1286 or Provider Services at 855-429-1028 and ask who handles the case. The reviewer approved those general inquiry contacts. A dedicated subrogation unit remains unconfirmed.\n\nFor Summit, email ARProviderQuestions@Summitcommunitycare.com or call 844-462-0022 and ask who handles casualty or subrogation. DHS also lists 844-405-4295 as a general member contact. The 2019 provider TPL update covers claims and coordination of benefits. The designated casualty recipient and the holder of any earlier paid claims still need file-specific confirmation."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:d923cc3d-6868-4dda-a01e-9e28144c47c4",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:b7397a1b-367c-40f9-8b31-69dd1c797e59",
+            "revision": 2
+          }
+        },
+        {
+          "assertionRef": {
+            "id": "assertion:454085d9-a8f6-4f5f-9daf-af0f4cde3c0c",
+            "revision": 2
+          },
+          "blockIndex": 1,
+          "instructionRef": {
+            "id": "instruction:b7397a1b-367c-40f9-8b31-69dd1c797e59",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "AR-029",
+      "jurisdiction": "AR",
+      "text": "For state notice, report by mail or fax to the Arkansas Medicaid TPL Unit. The state route has no portal.\n\nFor CareSource plan-paid claims, send subrogation or WC inquiries to Rawlings at CareSourceManualReferrals@rawlingscompany.com or call 855-967-6617. CareSource’s published instruction excludes Ohio Medicaid. The 2026 Arkansas Total Care manual assigns motor vehicle, casualty, tortfeasor liability, restitution, and WC subrogation matters to Rawlings at 888-285-1276.\n\nFor Empower, call Member Services at 866-261-1286 or Provider Services at 855-429-1028 and ask who handles the injury or subrogation matter. The reviewer approved these general inquiry contacts. A dedicated subrogation unit remains unconfirmed.\n\nFor Summit, email ARProviderQuestions@Summitcommunitycare.com or call 844-462-0022 and ask for the plan’s casualty or subrogation recipient. DHS also lists 844-405-4295 as a general member contact. The 2019 provider TPL update covers claims and coordination of benefits. The designated casualty recipient and the holder of any earlier paid claims still need file-specific confirmation."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:e558f9a4-6a14-459f-850a-cff3e0e01ef4",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:7fd46aa9-1db9-473f-bfa6-254f81b27f6c",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "CO-057",
+      "jurisdiction": "CO",
+      "text": "For personal injury, use the published lien-request page with the existing HMS reference and member information. You can use that request without waiting to see whether an initial figure arrives automatically. Keep the request and response. Check the response date, amount, related services, and whether the figure is interim or final. Seek clarification if its status is unclear. Check later-request requirements and WC applicability separately."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:2657ea1a-52f3-4f10-8d95-01d13de13d82",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:adf138c0-ebce-43b1-80d9-d11448cdfdf8",
+            "revision": 2
+          }
+        },
+        {
+          "assertionRef": {
+            "id": "assertion:da4bbc1b-6988-463a-b412-3bea7a7fd784",
+            "revision": 2
+          },
+          "blockIndex": 1,
+          "instructionRef": {
+            "id": "instruction:adf138c0-ebce-43b1-80d9-d11448cdfdf8",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "FL-071",
+      "jurisdiction": "FL",
+      "text": "For the Florida agency-paid personal-injury procedure, the program enters the case after receiving the Tort Information Form or representation letter and the signed medical release. A Recovery Specialist reviews the related claims. The program may send an initial lien, ask for missing information, or report that it could not identify the member.\n\nThe program FAQ measures its 21-day estimate for the initial lien from receipt of the completed Tort Information Form or representation letter. The program requires a completed medical release on file for claims itemization. Request an updated amount at settlement."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:5e6b32b7-d5f3-4d6a-9dbc-dc9cfdc13209",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:e22f54c3-60ac-465b-b5b9-c1fc1c27dcb9",
+            "revision": 2
+          }
+        },
+        {
+          "assertionRef": {
+            "id": "assertion:2c030e81-b12c-4932-856e-9bf5290bbd4f",
+            "revision": 2
+          },
+          "blockIndex": 1,
+          "instructionRef": {
+            "id": "instruction:e22f54c3-60ac-465b-b5b9-c1fc1c27dcb9",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "FL-074",
+      "jurisdiction": "FL",
+      "text": "For the Florida agency-paid personal-injury procedure, the program enters the case after receiving the Tort Information Form or representation letter and the signed medical release. A Recovery Specialist reviews the related claims. The program may send an initial lien, ask for missing information, or report that it could not identify the member.\n\nThe program FAQ measures its 21-day estimate for the initial lien from receipt of the completed Tort Information Form or representation letter. The program requires a completed medical release on file for claims itemization."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:0cf5f2a6-09a6-4046-805f-47d903fcfef4",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:41a2b876-c699-42db-88a2-fba6843cb6e0",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "GA-085",
+      "jurisdiction": "GA",
+      "text": "Check whether the client has managed-care coverage. Ask the appropriate plan directly for its lien amount."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:0a21fd8f-8f7d-4259-a03c-da05bbeb3496",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:c30f08ed-720f-4a0c-a4b1-b0a11c6a55d5",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "IA-090",
+      "jurisdiction": "IA",
+      "text": "For a fee-for-service injury on or after April 1, 2016, report to the Iowa Medicaid Revenue Collections Unit. For the managed-care branch, counsel or the carrier works directly with the plan. If both fee-for-service and managed care paid for treatment, check whether both have liens."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:5e7ecb9f-2dd7-4168-b2cd-48d23f44b4bc",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:27e1d44b-7e4d-4665-87dd-acc3ec36dcee",
+            "revision": 2
+          }
+        },
+        {
+          "assertionRef": {
+            "id": "assertion:8b167a42-29c6-415e-b832-e5ec77ccc522",
+            "revision": 2
+          },
+          "blockIndex": 1,
+          "instructionRef": {
+            "id": "instruction:27e1d44b-7e4d-4665-87dd-acc3ec36dcee",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "IL-100",
+      "jurisdiction": "IL",
+      "text": "Include a signed HIPAA release and representation letter. Give the injured person’s name, birth date, last four Social Security digits, and the Illinois Medicaid case and recipient numbers when available. Include the accident date and type, affected body area, and treatment end date. For a minor, also provide the guardian’s full name, birth date, and last four Social Security digits."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:3f50a51a-e8bb-464a-89fa-9d0928037c30",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:bab44c94-b40f-423f-8023-182a7e61bb91",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "IL-104",
+      "jurisdiction": "IL",
+      "text": "Call BCCHP at 877-860-2837 for a plan or third-party liability inquiry and ask who handles injury recovery. The published provider article covers other-insurance checks and claims disputes. A dedicated casualty unit and Medicaid use of the parent 800-582-6418 line remain unconfirmed. The reviewer approved the published plan inquiry contact for follow-through. Attorney intake, service of process, acknowledgment of a new file, final demands, and payment each require separate confirmation."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:041c018e-4aff-4a92-bb22-928a076e5e05",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:12d1ed65-6a2c-4fd2-998d-bfceec5b2bf4",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "IL-112",
+      "jurisdiction": "IL",
+      "text": "If the recovery vendor is unknown, email ABHILProviderRelations@aetna.com or call 866-329-4701 for plan assistance and ask who handles the file. The April 2026 notice provides this contact for provider third-party liability assistance. Attorney filing remains unconfirmed. The cited court case documents Optum handling an Aetna Illinois lien and identifies PO Box 182643, Columbus, OH 43218 as the payment address for that lien. The reviewer approved the published plan inquiry contact for follow-through. Confirm attorney intake, service of process, new-file acknowledgment, final demands, and payment for the individual file."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:2d1b38d2-b126-4a2d-aa20-83fa41f8dedb",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:403f33bf-a3f3-4120-adb3-ee2204e4f57d",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "IL-114",
+      "jurisdiction": "IL",
+      "text": "Call Meridian Medicaid at 866-606-3700 to identify the assigned subrogation handler. Its official page directs legal correspondence to Attn: Legal, Centene Plaza, 7700 Forsyth Boulevard, St. Louis, MO 63105. The Medicaid payment-code crosswalk names Rawlings and First Recovery Group. The cited court record documents Meridian Medicaid liens involving Equian and Rawlings. Confirm the current file’s handler. The reviewer approved the published inquiry and legal-correspondence contacts for follow-through. Attorney intake, service of process, new-file acknowledgment, final demands, and payment each require separate confirmation."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:8f113709-081c-487e-90dd-a686f65916e1",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:15ef7577-b30b-40ae-8c96-b9758948ab39",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "IL-115",
+      "jurisdiction": "IL",
+      "text": "Email countycareproviderservices@cookcountyhhs.org or call 312-864-8200, option 3, to ask for the CountyCare TPL/Finance recovery handler. The October 2026 guide lists these shared provider contacts. A dedicated subrogation endpoint and service instructions for counsel remain unconfirmed. Treat CountyCare plan recovery and a Cook County Health hospital lien as separate interests. The reviewer approved this provider inquiry contact for follow-through. Confirm attorney intake, service of process, acknowledgment, final demands, and payment for the individual file."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:7d4faa77-3ebe-44fb-9332-7500a152e7cd",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:13ed56a4-e1df-400f-a88f-a11a92b6ff2e",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "IL-118",
+      "jurisdiction": "IL",
+      "text": "For a YouthCare program inquiry, email ILYouthCare@centene.com or call 844-289-2264 and ask who handles casualty recovery. Use the YouthCare program identity when making this inquiry. Provider payer ID instructions address claims and leave attorney notice unresolved. DCFS.HealthPlan@illinois.gov and 800-232-3798 are coverage and advocacy contacts. A casualty desk at those contacts remains unverified. The reviewer approved the published program inquiry contact for follow-through. Confirm attorney intake, service of process, acknowledgment, final demands, and payment for the individual file."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:3e080bbc-b1ce-463e-bed2-16c2ad153dfa",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:225e302b-4bc1-4805-876f-58d43e2c9eb6",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "KY-128",
+      "jurisdiction": "KY",
+      "text": "The published email for Humana Kentucky Medicaid casualty notice is medicaid_subrogation@humana.com. The agency lists portal links for reference only. Login, account eligibility, and submission were untested. The published postal city and ZIP conflict, so this record gives no mailing address. Confirm separately any use for WC, other programs or states, and procedures for disclosure, demands, and payment. State fee-for-service routing does not establish the plan’s WC route."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:e9e77826-5e1d-418f-bbf7-cd419a947c3d",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:00cf1398-2d48-43ea-b742-300873b2146e",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "KY-131",
+      "jurisdiction": "KY",
+      "text": "For historical Anthem Kentucky Medicaid benefits, report through Carelon Subrogation’s current case-referral form, fax 844-634-2520, or its published San Antonio address. Identify Anthem Kentucky Managed Care Plan, Inc., Kentucky Medicaid, and the relevant service and payment dates. Ask Carelon to confirm file acceptance and acknowledge receipt. Address any separate Kentucky state interest.\n\nThe reviewer approved this route on November 8, 2026. The historical Kentucky Medicaid records corroborate Carelon’s current fax and postal destination and Anthem’s phone. Carelon’s assignment to a specific legacy file remains unconfirmed, including for first referrals after termination. Current use of the historical subrogation@anthem.com mailbox remains unverified. File opening, claims disclosure, final demands, and payment each require separate confirmation."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:4cda8d87-10d3-4cfc-a3e1-e3a192e7e5a5",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:361a87e0-6547-4130-a5d8-ac0bb8a2cec1",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "KY-135",
+      "jurisdiction": "KY",
+      "text": "The published casualty notice email is subrogationreferrals@katchiq.com. The agency lists portal links for reference only. Login, account eligibility, and submission were untested. Confirm separately any use for WC, other programs or states, and procedures for disclosure, demands, and payment. State fee-for-service routing does not establish the plan’s WC route."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:18433923-11e8-4c3e-a0ce-665c86fd7fc7",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:eca54d98-6c2e-4c2c-9c82-c0510599a0a9",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "MD-162",
+      "jurisdiction": "MD",
+      "text": "The Department may assign its subrogation rights to a managed-care organization. If it does, the Department must notify the recipient or the recipient’s attorney."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:a350180f-0acc-4931-90ba-83e55c4f357d",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:ff8ef7c6-e3d2-44b9-86e9-5221d32703a8",
+            "revision": 2
+          }
+        },
+        {
+          "assertionRef": {
+            "id": "assertion:af8abc82-6325-46d5-9834-acb0404924eb",
+            "revision": 2
+          },
+          "blockIndex": 1,
+          "instructionRef": {
+            "id": "instruction:ff8ef7c6-e3d2-44b9-86e9-5221d32703a8",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "MS-197",
+      "jurisdiction": "MS",
+      "text": "Use the separate contact for the applicable plan. The historical UnitedHealthcare branch covers eligible UHC-enrolled members’ dates of service before July 1, 2025. See Managed-care contacts for current and historical routes."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:16366b36-8081-4f6c-a4a2-07a1417ddb13",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:c0b64314-7d24-4437-8f56-3d3b9d3e095d",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "MS-200",
+      "jurisdiction": "MS",
+      "text": "The reviewer confirmed the reporting contact on November 8, 2026. The plan’s 2026 Medicaid manual directs provider referrals for suspected or known third-party liability to Katch IQ at submitreferrals@katchiq.com. This replaces the earlier Equian phone and fax in the state archive for this route. A complete attorney package and authenticated portal submission remain untested. Use the Mississippi plan’s listed contact. The source covers reporting. Confirm later claims, settlement, and payment procedures separately."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:d9322270-66bf-4552-a8c4-64f60c6b02f9",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:336e1b06-6518-45b4-ad03-7fd7deb8d5dd",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "MS-201",
+      "jurisdiction": "MS",
+      "text": "The published casualty notice email is TrueCareManualReferrals@rawlingscompany.com. The agency lists portal links for reference only. Login, account eligibility, and submission were untested. Confirm separately procedures for other programs or states, disclosure, demands, and payment."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:4c208391-77c9-4dc2-b0c2-a97c1963a33a",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:9fe8b47e-5ea6-44cb-acb4-9dffbfe26527",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "MS-203",
+      "jurisdiction": "MS",
+      "text": "The reviewer confirmed the reporting contact on November 8, 2026. The May 18, 2026 state archive lists The Rawlings Group’s fax at 502-753-6888. Current delivery remains untested. Magnolia separately lists 866-912-6285 for member injury notification. A Magnolia Medicaid-specific referral email or portal remains unverified. The Rawlings fax is the listed reporting route. Confirm later claims, settlement, and payment procedures separately."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:8995259c-8529-41db-9b7b-a1eb5b283f72",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:8256fd6e-545c-4950-9b22-f0ae8e0e2813",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "NC-217",
+      "jurisdiction": "NC",
+      "text": "The August 2022 directory lists NCCompliance@healthybluenc.com, phone 844-916-3651, fax 844-634-2520, and PO Box 659940, San Antonio, TX 78265-9939 for a subrogation inquiry. The reviewer endorsed the dated inquiry lead. A current plan source has yet to confirm the appointment independently. For separately published provider escalation, email nc_provider@healthybluenc.com or call 844-594-5072."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:3378d751-f503-4d3d-82ba-b24395834b08",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:0205a3d3-86d1-4a2b-917a-bd9b02eb28b1",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "NC-221",
+      "jurisdiction": "NC",
+      "text": "Ask Trillium plan administration for the assigned injury-recovery handler at 866-998-2597 or info@TrilliumNC.org. Effective July 20, 2026, the published incoming paper-mail address is PO Box 12797, Durham, NC 27709, replacing 201 W First Street. The August 2022 directory lists Trillium@gainwelltechnologies.com and 877-695-1296 as legacy Gainwell leads. The October 2026 provider claims-platform change leaves casualty assignment unresolved. The reviewer recommends copying plan administration as a practical follow-up. Confirm file assignment, the required package, acknowledgment, and the final demand."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:69aabfd0-f079-4ce4-9d75-9f851f4082f9",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:65d7d319-4813-49d1-ba38-6b7f4a4c85f6",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "NC-223",
+      "jurisdiction": "NC",
+      "text": "Call Optum’s corporate subrogation line at 888-870-8842 or use the referral link on its corporate support page. The August 2022 directory lists the North Carolina inquiry email subrogationreferrals@optum.com, fax 800-842-8810, and the postal contact. The corporate support page leaves assignment to a particular North Carolina Medicaid plan and service period unconfirmed. Ask about the file’s assignment, required package, acknowledgment, and final demand."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:6a59f889-126a-4a37-b001-1e30eb10725b",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:0f533a46-018a-404e-ae53-27b1a848e553",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "NC-224",
+      "jurisdiction": "NC",
+      "text": "For a CareTogether program inquiry, call 833-777-3698 or email nc_provider@healthybluenc.com. The Member Services number is 833-777-3611. Ask for the assigned casualty or subrogation handler. CareTogether is a separate specialty program. The August 2022 standard Healthy Blue directory contact leaves the CareTogether route unconfirmed. Confirm the file’s assignment, required package, acknowledgment, and final demand."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:2c501d17-32bc-4715-a7d0-c3fbb86e5833",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:64b99e59-77c4-4422-a612-e5a68e9ed85a",
+            "revision": 2
+          }
+        },
+        {
+          "assertionRef": {
+            "id": "assertion:1df516d2-d5a2-4aeb-bcfe-a724fd713ea1",
+            "revision": 2
+          },
+          "blockIndex": 1,
+          "instructionRef": {
+            "id": "instruction:64b99e59-77c4-4422-a612-e5a68e9ed85a",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "NC-225",
+      "jurisdiction": "NC",
+      "text": "The preferred HMS contact remains available. For the published written state alternative, complete DHB-2043. Select Work for a work-related injury. Mail it to NC DHHS, Division of Health Benefits, Third Party Recovery Section, 2508 Mail Service Center, Raleigh, NC 27699-2508, or fax 919-831-1812.\n\nFor Alliance Health Tailored Plan referrals, use Alliancehealth@gainwelltechnologies.com. The phone is 877-814-4612 and fax is 855-287-1688. Include the representation letter, Alliance release of information, and member and injury identifiers. For Vaya Partners Medicaid lien and subrogation inquiries, email subrogation@vayapartners.org or call 800-893-6246, ext. 5280. The other plan entries distinguish current general inquiries from dated-directory contacts."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:9cd37a51-0ed4-4a6a-892c-289c4ccd958d",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:4c4508f3-c5c2-4e4e-8fea-437bc32bacc2",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "NC-226",
+      "jurisdiction": "NC",
+      "text": "For a North Carolina inquiry, the August 2022 directory lists subrogation@amerihealthcaritas.com, phone 215-863-5837, fax 215-863-5221, and Attn: Subrogation Unit, 200 Stevens Drive, Philadelphia, PA 19113. A newer Louisiana manual corroborates the corporate mailbox. A current North Carolina referral appointment remains independently unconfirmed. The reviewer endorsed the dated contact for inquiries."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:4cbca327-b3ed-4d52-8644-25cd41255d11",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:07e91ff2-2d28-4931-bc47-afcaf0561d47",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "NC-227",
+      "jurisdiction": "NC",
+      "text": "Send Medicaid lien and subrogation inquiries to subrogation@vayapartners.org. The Office of General Counsel lists 800-893-6246, ext. 5280, fax 704-884-2713, and 901 S. New Hope Road, Gastonia, NC 28054. Its secondary legal and compliance email is legalandcompliance@vayapartners.org. Vaya and Partners merged effective October 1, 2026. The shared contact covers inquiries for the former plans, subject to the file’s service-period allocation. Confirm the assigned handler, required package, acknowledgment, and final demand."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:bc70e836-7b70-4305-9af4-e384bad7887b",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:a926df4c-d9a1-49a0-8b0a-cc94d4df840a",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "NC-228",
+      "jurisdiction": "NC",
+      "text": "For Alliance-paid claims, send attorney subrogation referrals to Alliancehealth@gainwelltechnologies.com. The listed phone is 877-814-4612 and fax is 855-287-1688. Include the representation letter, completed Alliance release of information, member name and Medicaid ID, health payer, and injury type and date. The listed route covers Alliance-paid claims. Submission, legal service, disclosure authority, and the final demand and payment process remain unverified. Follow up for file-specific document requirements and acknowledgment."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:b660c339-4126-4980-b5eb-a8127396c3d0",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:2048c018-176c-41d4-8985-61a93d7f4148",
+            "revision": 2
+          }
+        },
+        {
+          "assertionRef": {
+            "id": "assertion:16e89ef1-3993-48bb-bac1-1976506d8157",
+            "revision": 2
+          },
+          "blockIndex": 1,
+          "instructionRef": {
+            "id": "instruction:2048c018-176c-41d4-8985-61a93d7f4148",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "NE-240",
+      "jurisdiction": "NE",
+      "text": "Complete the TPL Incident Information Form for personal injury or workers’ compensation. Send it to Medicaid Casualty by email or the fax listed on the form. Also notify the managed-care plan. Use the plan’s own entry for its published contact and check whether it covers the transaction you need."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:6002336f-6ed9-4026-b00f-879b6007b041",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:9546cd87-8c3f-4f7b-ac87-8bc13a9f6134",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "NH-244",
+      "jurisdiction": "NH",
+      "text": "For NH Medicaid Accident and Trauma subrogation on claims WellSense paid, including workplace-accident inquiries, call 617-748-6188. The September 2019 NH notice listed option 2 and the fax. The WellSense Massachusetts manual also lists the department phone. The archived index preserves the NH notice text after the PDF link returned 404. The reviewer approved operational use on November 15, 2026. A completed referral, the current menu, and fax delivery remain unverified. Confirm any WC-specific package, disclosure authority, acknowledgment, demand, and payment for the file."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:1660d1b5-0db8-469f-8f28-52ff43bf953a",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:034ec3f0-733b-419b-9395-aaaaaafc6c11",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "NH-249",
+      "jurisdiction": "NH",
+      "text": "For NH Medicaid Accident and Trauma subrogation on claims AmeriHealth Caritas NH paid, including workplace-accident inquiries, call 866-401-6061. The questionnaire portal lists the same phone and requires an existing questionnaire case number. Use the phone for a new inquiry. The September 2019 NH notice supplies the fax and the plan designation. Its archived index preserves the text after the PDF link returned 404. The reviewer approved operational use on November 15, 2026. A completed referral, the current menu, and fax delivery remain unverified. Confirm the WC package, disclosure authority, acknowledgment, demand, and payment for the file."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:124ae05b-2309-4e45-82e5-79ddb284784c",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:7cbe4188-b97c-48fb-8e67-f4e71901b09c",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "NH-250",
+      "jurisdiction": "NH",
+      "text": "For NH Medicaid Accident and Trauma subrogation on claims NH Healthy Families paid, including workplace-accident inquiries, call the attorney line at 888-285-1276. The September 2019 NH notice supplies the plan designation. Its archived index preserves the text after the PDF link returned 404. South Carolina publishes the same vendor phone and fax for a different Centene plan, which corroborates the numbers. A renewed NH appointment, completed referral, current menu, and fax delivery remain unverified. The reviewer approved operational use on November 15, 2026. Confirm the WC package, disclosure authority, acknowledgment, demand, and payment for the file."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:0fbcc084-3550-4c9f-95b0-81776139c959",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:9bf185a5-2427-4550-ae6b-b6be438e94df",
+            "revision": 2
+          }
+        },
+        {
+          "assertionRef": {
+            "id": "assertion:c92cb36e-609e-49c9-8749-b75931dab9d6",
+            "revision": 2
+          },
+          "blockIndex": 1,
+          "instructionRef": {
+            "id": "instruction:9bf185a5-2427-4550-ae6b-b6be438e94df",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "NH-251",
+      "jurisdiction": "NH",
+      "text": "Identify who paid for the injury-related care. For plan-paid claims, contact the plan’s subrogation office. WellSense lists 617-748-6188, with option 2 identified in the 2019 NH notice. Call the NH Healthy Families/Rawlings attorney line at 888-285-1276 or AmeriHealth Caritas NH/Discovery Health Partners at 866-401-6061 for the respective payer.\n\nFor claims NH Medicaid paid directly, contact NH DHHS, Bureau of Program Integrity, TPL Unit, 129 Pleasant Street, Thayer Building, Concord, NH 03301. The 2019 transition notice keeps cases already opened with DHHS there and directs new cases for plan-paid claims to the plan, even for earlier accident or service dates."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:1b6541ca-b071-4fdc-982f-b73c19e12bb9",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:c2304066-b239-429b-9279-1440f17efb6c",
+            "revision": 2
+          }
+        },
+        {
+          "assertionRef": {
+            "id": "assertion:550a9e74-1bca-4165-8e3f-ac9e583d8662",
+            "revision": 2
+          },
+          "blockIndex": 1,
+          "instructionRef": {
+            "id": "instruction:c2304066-b239-429b-9279-1440f17efb6c",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "NJ-262",
+      "jurisdiction": "NJ",
+      "text": "NJ FamilyCare has managed-care plans. In the reviewer’s ordinary Medicaid injury practice, HMS handles recovery and the reviewer proceeds without obtaining separate plan liens."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:4c597ec8-2e02-4501-a7c2-19d825a9a709",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:9f5dc718-f4fc-4bed-97ce-a7e83dcc1c94",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "NY-286",
+      "jurisdiction": "NY",
+      "text": "OMIG says the lien for a member enrolled through a managed-care organization must include capitation payments for months with injury-related treatment."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:78277ba8-0f57-44b1-8cf2-4825e8a02b23",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:aa19c8ca-fe1f-437e-8fe6-b7dff88c9d74",
+            "revision": 2
+          }
+        },
+        {
+          "assertionRef": {
+            "id": "assertion:ae7a361d-5fd2-4032-a394-367e91973ae0",
+            "revision": 2
+          },
+          "blockIndex": 1,
+          "instructionRef": {
+            "id": "instruction:aa19c8ca-fe1f-437e-8fe6-b7dff88c9d74",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "OH-303",
+      "jurisdiction": "OH",
+      "text": "When the settlement amount is final and the Ohio lien is still pending, call Ohio Tort Recovery at 888-245-9019 to request a compromise form. The unit’s FAQ requires written assurances with the completed form that the stated amount covers the total settlement or judgment across all parties and that no recovery against another party is being or will be pursued. The FAQ gives a settlement statement or offer as evidence of the total. This expedited reduction procedure is separate from general settlement reporting and release of insurer proceeds."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:8e8664ee-d1d0-47d1-81f2-dcc2587fb748",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:2551ce4d-7a8f-489e-9c30-52ba035b296a",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "SC-324",
+      "jurisdiction": "SC",
+      "text": "The published email for casualty notice is CenteneReferrals@rawlingscompany.com. The agency lists portal links for reference only. Login, account eligibility, and submission were untested. Confirm separately any use for other programs or states and procedures for disclosure, demands, and payment."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:eb275a0a-a4f6-4b02-be28-fd9ab62694bc",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:502f3a4c-6c71-43f1-86b5-542d87a304e4",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "SC-328",
+      "jurisdiction": "SC",
+      "text": "The published email for casualty notice is Subrofax@multiplan.com. The agency lists portal links for reference only. Login, account eligibility, and submission were untested. Confirm separately any use for other programs or states and procedures for disclosure, demands, and payment."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:b91be609-4498-47f4-b7fd-7287c913864b",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:ba2504b1-0c63-46c0-b6e2-de9c2bbeeeb2",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "TN-337",
+      "jurisdiction": "TN",
+      "text": "For TennCare Wellpoint’s fax route, send the current inquiry form and HIPAA release to Carelon at 844-634-2520. Send both forms separately to TennCare c/o Benefit Recovery at 615-734-5097. TennCare also lists certified mail with return receipt for the plan. This entry covers the fax option. Confirm first-notice requirements for any email, portal, or other listed route separately."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:ec645c88-9dff-4d63-b7a5-f0e40b8820b0",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:2d05c14e-b68b-4ec0-a030-31306abbd87c",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "TN-338",
+      "jurisdiction": "TN",
+      "text": "For the BlueCare or TennCare Select fax route, send the current inquiry form and HIPAA release to VSHP at 423-535-1979. Send both forms separately to TennCare c/o Benefit Recovery at 615-734-5097. TennCare also lists certified mail with return receipt for the plan. This entry covers the fax option. Confirm first-notice requirements for any email, portal, or other listed route separately."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:64198c19-ad06-4a1e-a3f5-97b6cf33b7e7",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:58e55d07-a40e-4340-801b-ccbb0475b6d9",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "TN-340",
+      "jurisdiction": "TN",
+      "text": "For TennCare UnitedHealthcare’s fax route, send the current inquiry form and HIPAA release to Katch at 877-200-0207. Send both forms separately to TennCare c/o Benefit Recovery at 615-734-5097. TennCare also lists certified mail with return receipt for the plan. This entry covers the fax option. Confirm first-notice requirements for any email, portal, or other listed route separately."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:6d4a4797-f022-4868-aa0b-906fc1e617aa",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:38c58139-4013-4881-8f43-118a20afe5dd",
+            "revision": 2
+          }
+        },
+        {
+          "assertionRef": {
+            "id": "assertion:1a9657bf-1a51-4e2a-a2b9-ed264108e9a3",
+            "revision": 2
+          },
+          "blockIndex": 1,
+          "instructionRef": {
+            "id": "instruction:38c58139-4013-4881-8f43-118a20afe5dd",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "UT-361",
+      "jurisdiction": "UT",
+      "text": "Send written notice of the Medicaid medical-cost claim by certified mail to the Director, Office of Recovery Services, ORS Medical Collections, PO Box 45025, Salt Lake City, UT 84145-0025. The published postal route applies to personal injury and work-related injury recovery. No portal account or separate authorization is needed to identify the route. Follow section 26B-3-1011 for the notice content and timing."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:620e69ac-bc20-47ef-8927-938ec5737591",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:3107b443-d1a5-4e78-80c9-bc5d7210f66f",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "VA-365",
+      "jurisdiction": "VA",
+      "text": "The published DMAS form covers new liens, updates, and follow-up inquiries. For an update, it directs the requester to the assigned analyst or Attorney General representative. The July 2024 Attorney General communication directs all lien updates and reduction requests to tplcasualty@dmas.virginia.gov and says DMAS forwards circumstance-based reduction requests to the Attorney General. The published directions identify different recipients, so current update routing remains unresolved. Initial and interim requests are distinct from the statutory final-resolution procedure."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:e7c0b361-9fa9-4ec8-9856-1ea2802b7ddf",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:78d15edd-c35f-4fb2-b59b-a4214c4eaacf",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "VT-373",
+      "jurisdiction": "VT",
+      "text": "For a member attributed to an accountable care organization, DVHA says its claim includes both fee-for-service paid claims and the amounts in the ACO “Would Have Paid Provider” column."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:5bc2f3bd-ae94-4671-9fe0-0537b227cf80",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:0bea230b-e36b-4edb-bb58-7c4310641156",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "WA-384",
+      "jurisdiction": "WA",
+      "text": "HCA may hold a fee-for-service lien alongside a managed-care plan lien. Contact each plan directly about its own interest. If HCA and a plan each have a lien, pay them separately."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:d0f81b47-e42a-4d98-9fd7-040deac631b0",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:e53bc6db-c7ca-40cf-9499-a85e7fcdd596",
+            "revision": 2
+          }
+        },
+        {
+          "assertionRef": {
+            "id": "assertion:96eb2ecf-bdd3-4ed0-a6e0-fd0b56ec7cf3",
+            "revision": 2
+          },
+          "blockIndex": 1,
+          "instructionRef": {
+            "id": "instruction:e53bc6db-c7ca-40cf-9499-a85e7fcdd596",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "WA-389",
+      "jurisdiction": "WA",
+      "text": "For personal injury or workers’ compensation, send the notice or inquiry to the HCA Casualty Unit using its published email or written contact information."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:ef231459-dd53-46cf-af74-f1015424b6c7",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:71c8ab0e-ab64-4c11-b754-41e0723fe05f",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "WI-404",
+      "jurisdiction": "WI",
+      "text": "The state handbook requires a separate accident or injury report to the member’s enrolled HMO or managed-care organization. Reporting to central recovery leaves that separate plan notice requirement in place."
+    },
+    {
+      "bindings": [
+        {
+          "assertionRef": {
+            "id": "assertion:7d3cd21e-b4aa-4d29-9154-32e11a645d2a",
+            "revision": 2
+          },
+          "blockIndex": 0,
+          "instructionRef": {
+            "id": "instruction:f3b237fc-3aa5-424b-9a1f-9f1d8a7e47ab",
+            "revision": 2
+          }
+        }
+      ],
+      "id": "WV-412",
+      "jurisdiction": "WV",
+      "text": "For personal injury, use the published lien-request page with the existing HMS reference and member information. You can use that request without waiting to see whether an initial figure arrives automatically. Keep the request and response. Check the response date, amount, related services, and whether the figure is interim or final. Seek clarification if its status is unclear. Check later-request requirements and WC applicability separately."
     }
   ]
 }

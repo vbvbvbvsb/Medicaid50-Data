@@ -4,10 +4,10 @@
   "hosted_runtime_database_included": false,
   "input_git_commit": "5f15531c0a0efd2fd81400d4e279eb814f5732c6",
   "input_sha256": "98597c6938aab71ac5dabcc7a88442160083b64d0886b049cce8ae0f7136b9ce",
-  "normalized_sha256": "50c11c9c55d7ad58d69bf1b862a9692203e70ff2e3fd7c4319982f3a81567c12",
-  "previous_public_release": "2.0.2",
-  "release_version": "2.0.3",
+  "normalized_sha256": "7963233a8aa13f5971634a4aa31e8d296cc261acf03addca6b77e402e91b1d0f",
+  "previous_public_release": "2.0.3",
+  "release_version": "2.0.4",
   "selection": "Frozen public research and explicit website display fields from pinned v1.0.2",
   "snapshot_date": "2026-11-16",
-  "wording_edition": "2026-12-02.ar-wording"
+  "wording_edition": "2026-12-05.migration-wording"
 }
