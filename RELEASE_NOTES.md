@@ -1,9 +1,13 @@
-# Medicaid50 Data 2.0.3
+# Medicaid50 Data 2.0.4
 
-This patch clarifies four Arkansas plan notes covering Arkansas Total Care,
-Empower Healthcare Solutions, CareSource PASSE, and Summit Community Care.
-The wording retains the existing contact information, route qualifications,
-and open questions.
+This release adds 156 reviewed display passages tied to 211 public instruction
+and assertion bindings. The changes cover 35 jurisdiction pages and clarify
+reporting, lien requests, settlement procedures, and managed-care plan notes.
 
-The November 16, 2026 research snapshot, sources, verification dates, and
-CSV table contents carry forward from 2.0.2.
+The public reference site adds managed-care summaries in Arkansas, Iowa,
+Mississippi, and Washington. It also updates the existing summaries and shows
+their evidence labels in Georgia, Maryland, New Jersey, New York, Vermont, and
+Wisconsin.
+
+The November 16, 2026 research snapshot, original assertion text, source
+records, structured contacts, and all 57 CSV table contents carry forward.
